@@ -32,6 +32,72 @@ posts:
       thumb_offset: 0
     tiktok:
       cover_timestamp_ms: 0
+  - id: 2026-12-12-mosquito-bite
+    video: videos/2026-12-12-mosquito-bite.mp4
+    publish_at: "2026-12-12 10:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    caption: |
+      A mosquito bite itches for days, and the reason is your own immune system. We zoomed in x500 to see what happens inside your skin, stage by stage.
+
+      Stage 1, the bite: only female mosquitoes bite. Her mouthpart holds 6 thin needles that slide into your skin and hunt for a tiny blood vessel, and her spit stops your blood from clotting while she drinks. Stage 2, histamine alarm: your mast cells spot the spit and dump histamine. Stage 3, the itchy bump: within about 20 minutes fluid leaks out of the vessels, a bump swells up and itch nerves fire to your brain. Stage 4, healing: over 3 to 4 days your body clears the spit, and most bites are gone in about a week.
+
+      First aid: don't scratch, wash it with soap and water and put an ice pack on it. See a doctor if you get a fever, a headache or the spot gets red and hot.
+
+      Which bite should we zoom into next? Comment below.
+
+      #mosquito #mosquitobite #humanbody #immunesystem #biology
+    youtube:
+      title: "What a Mosquito Bite Does Inside Your Skin #shorts"
+      privacy: public
+      tags: [mosquito bite, why mosquito bites itch, histamine, human body, what happens inside your body, immune system, biology, science shorts]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
+  - id: 2026-12-12-splinter
+    video: videos/2026-12-12-splinter.mp4
+    publish_at: "2026-12-12 12:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    caption: |
+      A splinter is tiny, but your body treats it like an invasion. We zoomed in x400 to see what happens inside your finger if you leave it in.
+
+      Stage 1, it's in: a 1 cm splinter rips into your fingertip, and germs from the wood ride in with it. Stage 2, pain alarm: pain nerves fire in under 1 second and the signal races up your spine to your brain. Stage 3, defense: white blood cells rush in to eat the germs, and within 1 or 2 days dead cells and germs can pile up as pus. Stage 4, push out: the pus pocket slowly pushes the splinter up toward the surface while new skin grows underneath. Small splinters often work their way out in a few days.
+
+      First aid: wash it, pull it out with clean tweezers at the same angle it went in, and see a doctor if it's red and swollen after 2 days, it's deep, or your last tetanus shot was over 5 years ago.
+
+      What should we zoom into next? Comment below.
+
+      #splinter #firstaid #humanbody #immunesystem #biology
+    youtube:
+      title: "What a Splinter Does Inside Your Finger #shorts"
+      privacy: public
+      tags: [splinter, splinter removal, what happens if you leave a splinter in, pus, human body, immune system, first aid, science shorts]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
+  - id: 2026-12-12-goosebumps
+    video: videos/2026-12-12-goosebumps.mp4
+    publish_at: "2026-12-12 18:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    caption: |
+      Goosebumps are your body trying to grow a fur coat you don't have. We zoomed in x500 to see what happens inside your skin when it gets cold.
+
+      Stage 1, cold alarm: cold air hits your skin, tiny cold sensors fire and the alarm runs up to your brain. Your brain sends a signal straight back down. Stage 2, muscles pull: you have about 5 million hairs, and most of them have a tiny muscle called the arrector pili. In about 1 second they all pull tight. Stage 3, goosebumps: the hairs stand up and push the skin into little bumps. In 1872 Charles Darwin wrote that furry animals do this to trap a layer of warm air. Stage 4, relax: warm up and the muscles let go.
+
+      Fun fact: fear and a song you love can trigger goosebumps too, because adrenaline sends the same signal.
+
+      Which body reaction should we zoom into next? Comment below.
+
+      #goosebumps #humanbody #skin #biology #science
+    youtube:
+      title: "Why Your Skin Gets Goosebumps (Inside View) #shorts"
+      privacy: public
+      tags: [goosebumps, why do we get goosebumps, arrector pili, human body, skin, what happens inside your body, biology, science shorts]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
 
 # Beispiel (zum Benutzen die Zeilen ohne "# " unter "posts:" einfügen
 # und "posts: []" durch "posts:" ersetzen):
