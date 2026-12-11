@@ -391,10 +391,16 @@ def post_tiktok(post, video_path: pathlib.Path, creds: dict) -> dict:
     opts = post.get("tiktok") or {}
 
     info = _tiktok_json(http.post(f"{TIKTOK_API}/v2/post/publish/creator_info/query/", headers=headers, timeout=60))
-    privacy = opts.get("privacy") or creds.get("privacy") or os.environ.get("TIKTOK_PRIVACY") or "SELF_ONLY"
+    privacy = opts.get("privacy") or creds.get("privacy") or os.environ.get("TIKTOK_PRIVACY") or "PUBLIC_TO_EVERYONE"
     allowed = info.get("privacy_level_options") or []
     if allowed and privacy not in allowed:
-        raise PostError(f"TikTok: Sichtbarkeit '{privacy}' nicht erlaubt, möglich: {', '.join(allowed)}")
+        if privacy == "PUBLIC_TO_EVERYONE" and "SELF_ONLY" in allowed:
+            # Solange TikTok die App nicht geprüft hat, ist nur "privat" erlaubt.
+            # Dann privat posten statt gar nicht; nach dem Audit automatisch öffentlich.
+            print("  Hinweis: TikTok erlaubt noch keine öffentlichen Posts (App-Audit fehlt), poste privat.")
+            privacy = "SELF_ONLY"
+        else:
+            raise PostError(f"TikTok: Sichtbarkeit '{privacy}' nicht erlaubt, möglich: {', '.join(allowed)}")
 
     size = video_path.stat().st_size
     chunk_size, count = tiktok_chunks(size)

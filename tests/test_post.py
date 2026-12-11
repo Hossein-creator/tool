@@ -195,8 +195,28 @@ def test_tiktok_rejects_privacy_not_allowed(monkeypatch, video):
         ("POST", "/v2/oauth/token/", FakeResponse(data={"access_token": "at"})),
         ("POST", "creator_info", FakeResponse(data={"data": {"privacy_level_options": ["SELF_ONLY"]}, "error": {"code": "ok"}})),
     ]))
-    with pytest.raises(post.PostError, match="PUBLIC_TO_EVERYONE"):
-        post.post_tiktok(make_post(tiktok={"privacy": "PUBLIC_TO_EVERYONE"}), video, TT)
+    with pytest.raises(post.PostError, match="FOLLOWER_OF_CREATOR"):
+        post.post_tiktok(make_post(tiktok={"privacy": "FOLLOWER_OF_CREATOR"}), video, TT)
+
+
+def test_tiktok_public_after_audit_private_before(monkeypatch, video):
+    ok = {"code": "ok", "message": ""}
+
+    def fake(options):
+        return FakeHttp([
+            ("POST", "/v2/oauth/token/", FakeResponse(data={"access_token": "at"})),
+            ("POST", "creator_info", FakeResponse(data={"data": {"privacy_level_options": options}, "error": ok})),
+            ("POST", "video/init", FakeResponse(data={"data": {"publish_id": "p", "upload_url": "https://up.tiktok/x"}, "error": ok})),
+            ("PUT", "up.tiktok", FakeResponse(201)),
+            ("POST", "status/fetch", FakeResponse(data={"data": {"status": "PUBLISH_COMPLETE"}, "error": ok})),
+        ])
+
+    # Vor dem Audit: nur privat erlaubt -> privat statt Fehler
+    monkeypatch.setattr(post, "http", fake(["SELF_ONLY"]))
+    assert post.post_tiktok(make_post(), video, TT)["privacy"] == "SELF_ONLY"
+    # Nach dem Audit: öffentlich, ohne etwas umzustellen
+    monkeypatch.setattr(post, "http", fake(["PUBLIC_TO_EVERYONE", "SELF_ONLY"]))
+    assert post.post_tiktok(make_post(), video, TT)["privacy"] == "PUBLIC_TO_EVERYONE"
 
 
 def test_youtube_flow(monkeypatch, video):

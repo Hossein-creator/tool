@@ -50,7 +50,7 @@ posts:
 #      tags: [körper, gesundheit]
 #    # Optionen pro Plattform gelten für alle Konten dieser Plattform:
 #    tiktok:
-#      privacy: SELF_ONLY        # bis TikTok die App geprüft hat, geht nur SELF_ONLY
+#      privacy: PUBLIC_TO_EVERYONE   # vor dem TikTok-App-Audit wird automatisch privat gepostet
 #      cover_timestamp_ms: 0     # Vorschaubild = Bild bei Millisekunde 0 (Standard: 1000)
 #    instagram:
 #      share_to_feed: true

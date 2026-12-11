@@ -130,12 +130,10 @@ Limit von Instagram: höchstens 50 API-Posts pro Konto und 24 Stunden.
    Schritt 6 mit anderem Kontonamen wiederholen. Solange die App im Sandbox-Modus ist,
    musst du jedes Konto im Developer-Portal als Testnutzer („Target users“) eintragen.
 
-> **Hinweis:** Solange TikTok deine App nicht geprüft hat („Audit“), dürfen Videos nur als
-> **privat** (`SELF_ONLY`) gepostet werden, und dein Konto muss dafür eventuell vorübergehend
-> auf privat stehen. Du kannst die Videos danach in der TikTok-App auf öffentlich stellen.
-> Nach bestandenem Audit setzt du in `accounts.yml` beim Konto `privacy: PUBLIC_TO_EVERYONE`
-> (oder für alle Konten unter **Settings → Secrets and variables → Actions → Variables** die
-> Variable `TIKTOK_PRIVACY`).
+> **Hinweis:** Solange TikTok deine App nicht geprüft hat („Audit“), erlaubt TikTok nur
+> **private** Posts. Das Tool versucht immer öffentlich (`PUBLIC_TO_EVERYONE`) zu posten und
+> fällt bis zum Audit automatisch auf privat zurück. Nach bestandenem Audit sind die Posts
+> von selbst öffentlich, ohne dass du etwas umstellen musst.
 
 ### 4. Testen
 

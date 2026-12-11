@@ -16,7 +16,7 @@ accounts:
   bodyfromtheinside_tt:
     platform: tiktok
     name: "@bodyfromtheinside"
-    privacy: SELF_ONLY
+    privacy: PUBLIC_TO_EVERYONE   # fällt automatisch auf privat zurück, solange TikTok die App nicht geprüft hat
 
 # Beispiel:
 #
@@ -26,7 +26,7 @@ accounts:
 #  bodyfromtheinside_tt:
 #    platform: tiktok
 #    name: "@bodyfromtheinside"
-#    privacy: SELF_ONLY          # TikTok-Sichtbarkeit für dieses Konto (Standard)
+#    privacy: PUBLIC_TO_EVERYONE   # TikTok-Sichtbarkeit (Standard; vor dem App-Audit automatisch privat)
 #  bodyfromtheinside_yt:
 #    platform: youtube
 #    name: "Body From The Inside"
