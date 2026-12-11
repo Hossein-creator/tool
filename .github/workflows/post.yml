@@ -2,7 +2,7 @@ name: Videos posten
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # alle 15 Minuten (GitHub kann sich um einige Minuten verspäten)
+    - cron: "7,22,37,52 * * * *"   # alle 15 Minuten, nicht zur vollen Stunde (dann ist GitHub überlastet)
   workflow_dispatch:
     inputs:
       dry_run:
