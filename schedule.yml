@@ -9,7 +9,29 @@ timezone: Europe/Berlin
 # statt nachträglich gepostet.
 max_delay_hours: 12
 
-posts: []
+posts:
+  - id: 2026-12-11-test-scorpion
+    video: videos/2026-12-11-test-scorpion.mp4
+    publish_at: "2026-12-11 22:05"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    caption: |
+      A scorpion sting burns for hours, and the reason sits inside your nerves. We zoomed in x500 to see how the human body handles the venom, stage by stage.
+
+      Stage 1, the sting: the stinger stabs into your foot and pumps venom into the skin. Stage 2, nerve alarm: toxins block the sodium channels in your nerve cells so they keep firing, which is why it burns, tingles or goes numb. Stage 3, defense: within the first 2 to 3 hours the spot swells and gets warm while immune cells and your blood clear the venom. Stage 4, healing: the nerves calm down and the tiny hole seals. Out of roughly 2,500 scorpion species, only about 25 carry venom strong enough to seriously harm people, and in the US that's just the Arizona bark scorpion. Most stings fade within 24 hours.
+
+      First aid: wash it with soap and water and put a cool, wet cloth on it. Get medical help fast if you have trouble breathing, muscle twitching or feel sick, and always call poison control for a stung child.
+
+      Which animal should we zoom into next? Comment below.
+
+      #scorpion #scorpionsting #humanbody #venom #biology
+    youtube:
+      title: "What Scorpion Venom Does Inside Your Foot #shorts"
+      privacy: unlisted
+      tags: [scorpion, scorpion sting, human body, venom, biology]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
 
 # Beispiel (zum Benutzen die Zeilen ohne "# " unter "posts:" einfügen
 # und "posts: []" durch "posts:" ersetzen):
