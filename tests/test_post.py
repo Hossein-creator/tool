@@ -229,8 +229,8 @@ def setup_files(monkeypatch, tmp_path, video):
         monkeypatch.setattr(post.load_accounts, "__defaults__", (acc,))
         monkeypatch.setattr(post.load_state, "__defaults__", (state_file,))
         monkeypatch.setattr(post.save_state, "__defaults__", (state_file,))
-        monkeypatch.setenv("SECRETS_JSON", json.dumps(secrets))
-        monkeypatch.setattr(post, "_secrets_cache", None)
+        for name, value in secrets.items():
+            monkeypatch.setenv(name, value)
         return state_file
 
     return make
@@ -293,3 +293,15 @@ def test_run_retries_then_gives_up(monkeypatch, setup_files):
         post.run(dry_run=False, now=now)
     entry = json.loads(state_file.read_text())["p1"]["k"]
     assert entry["status"] == "failed" and entry["attempts"] == 3
+
+
+def test_workflow_must_pass_every_account_secret(tmp_path):
+    wf = tmp_path / "post.yml"
+    wf.write_text("env:\n  YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}\n"
+                  "  YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}\n", encoding="utf-8")
+    accounts = {"a_yt": {"platform": "youtube"}}
+    assert post.workflow_missing_secrets(accounts, wf) == ["A_YT_REFRESH_TOKEN"]
+
+
+def test_real_workflow_covers_real_accounts():
+    assert post.workflow_missing_secrets(post.load_accounts()) == []

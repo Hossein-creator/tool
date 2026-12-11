@@ -33,9 +33,19 @@ jobs:
 
       - name: Fällige Videos posten
         env:
-          # Alle Secrets als JSON, damit beliebig viele Konten ohne Änderung
-          # dieser Datei funktionieren. GitHub schwärzt die Werte im Log.
-          SECRETS_JSON: ${{ toJSON(secrets) }}
+          # Jedes benötigte Secret einzeln. Bei einem neuen Konto hier ergänzen;
+          # `python scripts/post.py --check` meldet fehlende Einträge.
+          # GitHub schwärzt die Werte im Log.
+          # --- secrets:start ---
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          BODYFROMTHEINSIDE_YT_REFRESH_TOKEN: ${{ secrets.BODYFROMTHEINSIDE_YT_REFRESH_TOKEN }}
+          BODYFROMTHEINSIDE_IG_USER_ID: ${{ secrets.BODYFROMTHEINSIDE_IG_USER_ID }}
+          BODYFROMTHEINSIDE_IG_ACCESS_TOKEN: ${{ secrets.BODYFROMTHEINSIDE_IG_ACCESS_TOKEN }}
+          BODYFROMTHEINSIDE_TT_REFRESH_TOKEN: ${{ secrets.BODYFROMTHEINSIDE_TT_REFRESH_TOKEN }}
+          # --- secrets:end ---
           TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then

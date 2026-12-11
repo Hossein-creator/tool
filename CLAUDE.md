@@ -29,7 +29,9 @@ Mit dem Nutzer auf Deutsch sprechen.
 
 1. Eintrag in `accounts.yml` mit `platform` (instagram | tiktok | youtube) und `name`.
    Kontoname nur a-z, 0-9, _; Konvention `<marke>_ig`, `<marke>_tt`, `<marke>_yt`.
-2. Dem Nutzer sagen, welche Secrets anzulegen sind (`--accounts` zeigt die Namen) und
+2. Die Secrets des Kontos in `.github/workflows/post.yml` zwischen `secrets:start` und
+   `secrets:end` ergänzen (je Zeile `NAME: ${{ secrets.NAME }}`). `--check` meldet fehlende.
+3. Dem Nutzer sagen, welche Secrets anzulegen sind (`--accounts` zeigt die Namen) und
    welches `scripts/setup_*.py` dafür auf dem eigenen PC auszuführen ist (Details im README).
 
 ## Regeln

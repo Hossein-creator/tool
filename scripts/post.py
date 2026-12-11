@@ -7,7 +7,7 @@ Aufrufe:
     python scripts/post.py                # fällige Posts wirklich posten
 
 Die Konten stehen in accounts.yml. Zugangsdaten kommen ausschließlich aus
-GitHub Secrets (im Workflow als SECRETS_JSON übergeben) oder Umgebungsvariablen.
+GitHub Secrets (im Workflow einzeln als Umgebungsvariablen übergeben).
 Der Status jedes Posts pro Konto steht in state/posted.json, damit nichts
 doppelt gepostet wird.
 """
@@ -192,18 +192,28 @@ def is_open(entry: dict) -> bool:
     return entry.get("attempts", 0) < MAX_ATTEMPTS
 
 
-_secrets_cache = None
+WORKFLOW_FILE = ROOT / ".github" / "workflows" / "post.yml"
 
 
 def secret(name: str) -> str | None:
-    """Liest ein Secret aus SECRETS_JSON (GitHub Actions) oder der Umgebung."""
-    global _secrets_cache
-    if _secrets_cache is None:
-        try:
-            _secrets_cache = json.loads(os.environ.get("SECRETS_JSON") or "{}")
-        except ValueError:
-            _secrets_cache = {}
-    return _secrets_cache.get(name) or os.environ.get(name) or None
+    """Liest ein Secret aus der Umgebung (im Workflow aus GitHub Secrets gesetzt)."""
+    return os.environ.get(name) or None
+
+
+def workflow_missing_secrets(accounts: dict, path=WORKFLOW_FILE) -> list[str]:
+    """Secret-Namen, die ein Konto braucht, die der Workflow aber nicht übergibt."""
+    try:
+        text = path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return []
+    passed = set(re.findall(r"^\s*([A-Z0-9_]+):\s*\$\{\{\s*secrets\.\1\s*\}\}", text, re.M))
+    needed = []
+    for aid, acc in accounts.items():
+        if isinstance(acc, dict) and acc.get("platform") in PLATFORMS:
+            for name in secret_names(aid, acc["platform"]).values():
+                if name not in passed and name not in needed:
+                    needed.append(name)
+    return needed
 
 
 def secret_names(account_id: str, platform: str) -> dict:
@@ -610,6 +620,9 @@ def main(argv=None) -> int:
         tz, _, posts = load_schedule()
         accounts = load_accounts()
         errors = validate(posts, tz, accounts)
+        if not errors:
+            errors += [f"Secret {n} fehlt in .github/workflows/post.yml (Zeile '{n}: ${{{{ secrets.{n} }}}}' ergänzen)"
+                       for n in workflow_missing_secrets(accounts)]
         for e in errors:
             print(f"Fehler: {e}")
         if not errors:
