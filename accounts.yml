@@ -6,7 +6,17 @@
 # Die setup-Skripte geben dir die passenden Secret-Namen fertig aus.
 # Welche Konten bereit sind, zeigt: python scripts/post.py --accounts
 
-accounts: {}
+accounts:
+  bodyfromtheinside_yt:
+    platform: youtube
+    name: "bodyfromtheinside"
+  bodyfromtheinside_ig:
+    platform: instagram
+    name: "@bodyfromtheinside"
+  bodyfromtheinside_tt:
+    platform: tiktok
+    name: "@bodyfromtheinside"
+    privacy: SELF_ONLY
 
 # Beispiel:
 #
