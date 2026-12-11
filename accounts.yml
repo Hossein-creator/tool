@@ -1,0 +1,25 @@
+# Alle Social-Media-Konten, auf die gepostet werden kann.
+#
+# Der Name links (z. B. bodyfromtheinside_ig) ist frei wählbar: nur a-z, 0-9 und _.
+# Daraus ergeben sich die Namen der GitHub Secrets für das Konto, z. B.
+#   bodyfromtheinside_ig  →  BODYFROMTHEINSIDE_IG_USER_ID, BODYFROMTHEINSIDE_IG_ACCESS_TOKEN
+# Die setup-Skripte geben dir die passenden Secret-Namen fertig aus.
+# Welche Konten bereit sind, zeigt: python scripts/post.py --accounts
+
+accounts: {}
+
+# Beispiel:
+#
+#  bodyfromtheinside_ig:
+#    platform: instagram
+#    name: "@bodyfromtheinside"        # nur zur Anzeige
+#  bodyfromtheinside_tt:
+#    platform: tiktok
+#    name: "@bodyfromtheinside"
+#    privacy: SELF_ONLY          # TikTok-Sichtbarkeit für dieses Konto (Standard)
+#  bodyfromtheinside_yt:
+#    platform: youtube
+#    name: "Body From The Inside"
+#  stickman_ig:
+#    platform: instagram
+#    name: "@stickman"

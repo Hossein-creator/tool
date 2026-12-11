@@ -1,0 +1,63 @@
+name: Videos posten
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # alle 15 Minuten (GitHub kann sich um einige Minuten verspäten)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Nur anzeigen, nichts posten"
+        type: boolean
+        default: false
+
+# Nie zwei Läufe gleichzeitig, sonst könnte doppelt gepostet werden.
+concurrency:
+  group: post-videos
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Fällige Videos posten
+        env:
+          # Alle Secrets als JSON, damit beliebig viele Konten ohne Änderung
+          # dieser Datei funktionieren. GitHub schwärzt die Werte im Log.
+          SECRETS_JSON: ${{ toJSON(secrets) }}
+          TIKTOK_PRIVACY: ${{ vars.TIKTOK_PRIVACY }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/post.py --accounts
+            python scripts/post.py --dry-run
+          else
+            python scripts/post.py
+          fi
+
+      - name: Status speichern
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/
+          if git diff --cached --quiet; then
+            echo "Kein neuer Status."
+            exit 0
+          fi
+          git commit -m "Status: Posts aktualisiert"
+          for i in 1 2 3 4; do
+            git pull --rebase && git push && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

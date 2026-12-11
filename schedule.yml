@@ -1,0 +1,35 @@
+# Posting-Plan. Jeder Eintrag unter "posts" ist ein Video.
+# GitHub Actions prüft alle 15 Minuten und postet, was fällig ist.
+# Bereits Gepostetes steht in state/posted.json und wird nie doppelt gepostet.
+# Die Konten (Instagram, TikTok, YouTube, beliebig viele) stehen in accounts.yml.
+
+timezone: Europe/Berlin
+
+# Posts, die mehr als so viele Stunden überfällig sind, werden übersprungen
+# statt nachträglich gepostet.
+max_delay_hours: 12
+
+posts: []
+
+# Beispiel (zum Benutzen die Zeilen ohne "# " unter "posts:" einfügen
+# und "posts: []" durch "posts:" ersetzen):
+#
+#  - id: 2026-12-15-herz               # eindeutiger Name, nie doppelt
+#    video: https://raw.githubusercontent.com/Hossein-creator/<video-repo>/main/2026-12/2026-12-15-herz.mp4
+#    # oder eine Datei in diesem Repo: videos/2026-12-15-herz.mp4
+#    publish_at: "2026-12-15 18:00"         # Uhrzeit in Europe/Berlin
+#    accounts: [bodyfromtheinside_ig, bodyfromtheinside_tt, bodyfromtheinside_yt]   # Namen aus accounts.yml
+#    caption: |
+#      Was dein Herz an einem Tag leistet ...
+#      #körper #gesundheit #shorts
+#    youtube:
+#      title: "Was dein Herz an einem Tag leistet ... #shorts"   # max. 100 Zeichen
+#      privacy: public                          # public | unlisted | private
+#      tags: [körper, gesundheit]
+#    # Optionen pro Plattform gelten für alle Konten dieser Plattform:
+#    tiktok:
+#      privacy: SELF_ONLY        # bis TikTok die App geprüft hat, geht nur SELF_ONLY
+#    instagram:
+#      share_to_feed: true
+#      thumb_offset: 1000        # Vorschaubild bei Millisekunde 1000
+#    # enabled: false            # Post vorübergehend pausieren

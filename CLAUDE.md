@@ -1,0 +1,43 @@
+# Anleitung für Claude: Videos einplanen
+
+Dieses Repo postet Videos automatisch auf mehrere Instagram-, TikTok- und YouTube-Konten.
+Die Konten stehen in `accounts.yml`; `python scripts/post.py --accounts` zeigt, welche
+bereit sind (Secrets vorhanden). Lokal fehlen die Secrets immer, dort ist das normal.
+GitHub Actions liest alle 15 Minuten `schedule.yml` und postet alles, was fällig ist.
+Mit dem Nutzer auf Deutsch sprechen.
+
+## Einen Post einplanen
+
+1. Das Video muss öffentlich erreichbar sein, also eins von beiden:
+   - als Datei unter `videos/` in diesem Repo (Name `JJJJ-MM-TT-thema.mp4`, unter 100 MB), oder
+   - als `https://raw.githubusercontent.com/...`-Link auf ein öffentliches Repo,
+     z. B. ein eigenes Video-Repo von Hossein-creator.
+   Format: MP4 (H.264/AAC), 9:16; 3–90 Sekunden Länge funktioniert auf allen drei Plattformen sicher.
+2. Einen Eintrag unter `posts:` in `schedule.yml` ergänzen (Beispiel und alle Optionen
+   stehen als Kommentar in der Datei). Pflichtfelder: `id`, `video`, `publish_at`,
+   `accounts` (Namen aus `accounts.yml`), `caption`.
+   - Andere Sprache oder Caption pro Konto: eigener Eintrag mit eigener `id`.
+   - `id` muss eindeutig sein und darf nie wiederverwendet werden, auch nicht nach dem Löschen.
+   - `publish_at` ist Ortszeit Europe/Berlin, Format `"2026-12-15 18:00"`, und muss in der
+     Zukunft liegen (mehr als 12 h überfällige Posts werden übersprungen).
+   - `caption`: max. 2200 Zeichen und max. 30 Hashtags.
+   - `youtube.title`: max. 100 Zeichen, für Shorts `#shorts` anhängen.
+3. Prüfen: `python scripts/post.py --check` und `python -m pytest -q`.
+4. Committen und auf `main` pushen. Nur `main` wird vom Zeitplan gelesen.
+
+## Ein Konto hinzufügen
+
+1. Eintrag in `accounts.yml` mit `platform` (instagram | tiktok | youtube) und `name`.
+   Kontoname nur a-z, 0-9, _; Konvention `<marke>_ig`, `<marke>_tt`, `<marke>_yt`.
+2. Dem Nutzer sagen, welche Secrets anzulegen sind (`--accounts` zeigt die Namen) und
+   welches `scripts/setup_*.py` dafür auf dem eigenen PC auszuführen ist (Details im README).
+
+## Regeln
+
+- `state/posted.json` nie von Hand ändern; das macht der Workflow.
+- Einen bereits geposteten Eintrag nicht umbenennen, sonst wird er erneut gepostet.
+- Vor dem Löschen eines Videos prüfen, dass es in `state/posted.json` auf allen
+  Konten `done` (oder `skipped`/`failed`) ist.
+- Keine Zugangsdaten in Dateien schreiben; sie liegen nur als GitHub Secrets vor.
+- Wenn der Nutzer fragt, was geplant oder gepostet ist: `schedule.yml` und
+  `state/posted.json` lesen (dort stehen auch die Links und Fehlermeldungen).
