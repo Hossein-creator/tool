@@ -29,7 +29,8 @@ posts: []
 #    # Optionen pro Plattform gelten für alle Konten dieser Plattform:
 #    tiktok:
 #      privacy: SELF_ONLY        # bis TikTok die App geprüft hat, geht nur SELF_ONLY
+#      cover_timestamp_ms: 0     # Vorschaubild = Bild bei Millisekunde 0 (Standard: 1000)
 #    instagram:
 #      share_to_feed: true
-#      thumb_offset: 1000        # Vorschaubild bei Millisekunde 1000
+#      thumb_offset: 0           # Vorschaubild = Bild bei Millisekunde 0
 #    # enabled: false            # Post vorübergehend pausieren
