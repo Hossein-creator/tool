@@ -46,7 +46,7 @@ und seine Secrets beginnen mit diesem Namen in Großbuchstaben:
 | Plattform | Secrets einmal pro App | Secrets pro Konto (Beispiel `bodyfromtheinside_yt`) |
 |---|---|---|
 | Instagram | – | `BODYFROMTHEINSIDE_IG_USER_ID`, `BODYFROMTHEINSIDE_IG_ACCESS_TOKEN` |
-| TikTok | `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET` | `BODYFROMTHEINSIDE_TT_REFRESH_TOKEN` |
+| TikTok | `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `GH_SECRETS_TOKEN` | `BODYFROMTHEINSIDE_TT_REFRESH_TOKEN` |
 | YouTube | `YT_CLIENT_ID`, `YT_CLIENT_SECRET` | `BODYFROMTHEINSIDE_YT_REFRESH_TOKEN` |
 
 Die Setup-Skripte geben dir die fertigen Namen und Werte aus. Danach kommt das Konto in
@@ -130,10 +130,18 @@ Limit von Instagram: höchstens 50 API-Posts pro Konto und 24 Stunden.
    Schritt 6 mit anderem Kontonamen wiederholen. Solange die App im Sandbox-Modus ist,
    musst du jedes Konto im Developer-Portal als Testnutzer („Target users“) eintragen.
 
-> **Hinweis:** Solange TikTok deine App nicht geprüft hat („Audit“), erlaubt TikTok nur
-> **private** Posts. Das Tool versucht immer öffentlich (`PUBLIC_TO_EVERYONE`) zu posten und
-> fällt bis zum Audit automatisch auf privat zurück. Nach bestandenem Audit sind die Posts
-> von selbst öffentlich, ohne dass du etwas umstellen musst.
+9. **`GH_SECRETS_TOKEN` (einmalig):** TikTok ersetzt den Refresh-Token bei jeder Erneuerung
+   und macht den alten ungültig. Das Tool schreibt den neuen deshalb selbst in die GitHub
+   Secrets. Dafür: GitHub → Profilbild → **Settings → Developer settings → Personal access
+   tokens → Fine-grained tokens → Generate new token**. Repository access: **Only select
+   repositories → tool**. Permissions: **Secrets → Read and write**. Ablaufdatum möglichst
+   lang. Den Token als Secret `GH_SECRETS_TOKEN` eintragen.
+
+> **Entwurf oder direkt?** In `accounts.yml` steht beim TikTok-Konto `mode: draft`: Das Video
+> landet als Entwurf in deinem TikTok-Postfach (Benachrichtigung in der App). Dort Text,
+> Cover und Sichtbarkeit wählen und veröffentlichen. Mit `mode: direct` postet das Tool selbst,
+> das erlaubt TikTok aber erst nach einem App-Audit für öffentliche Konten
+> (vorher Fehler `unaudited_client_can_only_post_to_private_accounts`).
 
 ### 4. Testen
 

@@ -14,6 +14,7 @@ doppelt gepostet wird.
 from __future__ import annotations
 
 import argparse
+import base64
 import struct
 import datetime as dt
 import json
@@ -54,6 +55,9 @@ SECRET_NAMES = {
         "client_key": "TIKTOK_CLIENT_KEY",
         "client_secret": "TIKTOK_CLIENT_SECRET",
         "refresh_token": "{A}_REFRESH_TOKEN",
+        # TikTok ersetzt den Refresh-Token bei jeder Erneuerung. Mit diesem
+        # GitHub-Token schreibt das Tool den neuen direkt in die GitHub Secrets.
+        "secrets_token": "GH_SECRETS_TOKEN",
     },
     "youtube": {
         "client_id": "YT_CLIENT_ID",
@@ -97,6 +101,8 @@ def validate_accounts(accounts: dict) -> list[str]:
             errors.append(f"Konto '{aid}': darf nicht mit 'github' beginnen (GitHub verbietet solche Secret-Namen)")
         if not isinstance(acc, dict) or acc.get("platform") not in PLATFORMS:
             errors.append(f"Konto '{aid}': 'platform' muss instagram, tiktok oder youtube sein")
+        elif acc.get("mode", "direct") not in ("direct", "draft"):
+            errors.append(f"Konto '{aid}': 'mode' muss direct oder draft sein")
     return errors
 
 
@@ -191,9 +197,8 @@ def cover_bytes(post) -> tuple[bytes, str] | None:
     return data, "image/png" if ext == ".png" else "image/jpeg"
 
 
-def cover_public_url(post) -> str | None:
-    """Öffentlicher Link aufs Cover (Instagram lädt es selbst herunter)."""
-    src = cover_path(post)
+def public_url(src: str | None) -> str | None:
+    """Öffentlicher raw-Link für eine Datei aus diesem (öffentlichen) Repo."""
     if not src:
         return None
     if is_url(src):
@@ -201,6 +206,18 @@ def cover_public_url(post) -> str | None:
     repo = os.environ.get("GITHUB_REPOSITORY") or DEFAULT_REPO
     ref = os.environ.get("GITHUB_SHA") or "main"
     return f"https://raw.githubusercontent.com/{repo}/{ref}/{urllib.parse.quote(src)}"
+
+
+def cover_public_url(post) -> str | None:
+    """Öffentlicher Link aufs Cover (Instagram lädt es selbst herunter)."""
+    return public_url(cover_path(post))
+
+
+def url_status(url: str):
+    try:
+        return http.head(url, allow_redirects=True, timeout=30).status_code
+    except requests.RequestException as e:
+        return str(e)[:100]
 
 
 def validate(posts, tz, accounts: dict) -> list[str]:
@@ -393,20 +410,25 @@ def post_instagram(post, video_path: pathlib.Path, creds: dict) -> dict:
     uid = creds["user_id"]
     opts = post.get("instagram") or {}
 
+    # Bevorzugt holt Instagram das Video selbst über den öffentlichen Link
+    # (Standardweg der API); nur ohne erreichbaren Link wird direkt hochgeladen.
+    video_url = public_url(str(post["video"]))
+    if video_url and url_status(video_url) != 200:
+        video_url = None
     params = {
         "media_type": "REELS",
-        "upload_type": "resumable",
         "caption": str(opts.get("caption") or post.get("caption") or ""),
         "share_to_feed": "true" if opts.get("share_to_feed", True) else "false",
         "access_token": token,
     }
+    if video_url:
+        params["video_url"] = video_url
+    else:
+        params["upload_type"] = "resumable"
     thumb = {}
     cover = cover_public_url(post)
     if cover:
-        try:
-            code = http.head(cover, allow_redirects=True, timeout=30).status_code
-        except requests.RequestException as e:
-            code = str(e)[:100]
+        code = url_status(cover)
         if code == 200:
             params["cover_url"] = cover
             thumb = {"thumbnail": "done", "cover_url": cover}
@@ -417,19 +439,19 @@ def post_instagram(post, video_path: pathlib.Path, creds: dict) -> dict:
         params["thumb_offset"] = str(int(opts.get("thumb_offset", 0)))
     container = _graph_json(http.post(f"{base}/{uid}/media", data=params, timeout=60))
     cid = container["id"]
-    upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
-
-    size = video_path.stat().st_size
-    with open(video_path, "rb") as f:
-        r = http.post(
-            upload_uri,
-            headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)},
-            data=f,
-            timeout=600,
-        )
-    up = _graph_json(r)
-    if up.get("success") is False:
-        raise PostError(f"Instagram: Upload fehlgeschlagen: {up}")
+    if not video_url:
+        upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
+        size = video_path.stat().st_size
+        with open(video_path, "rb") as f:
+            r = http.post(
+                upload_uri,
+                headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)},
+                data=f,
+                timeout=600,
+            )
+        up = _graph_json(r)
+        if up.get("success") is False:
+            raise PostError(f"Instagram: Upload fehlgeschlagen: {up}")
 
     deadline = time.monotonic() + POLL_TIMEOUT
     while True:
@@ -481,7 +503,35 @@ def tiktok_chunks(size: int) -> tuple[int, int]:
     return chunk, size // chunk
 
 
+_tiktok_access = {}  # Secret-Name des Refresh-Tokens -> Access-Token (gilt für diesen Lauf)
+
+
+def update_github_secret(name: str, value: str, token: str | None) -> None:
+    """Schreibt ein Secret verschlüsselt in die GitHub Secrets dieses Repos."""
+    if not token:
+        raise PostError("GH_SECRETS_TOKEN fehlt")
+    from nacl import encoding, public
+
+    repo = os.environ.get("GITHUB_REPOSITORY") or DEFAULT_REPO
+    headers = {"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+               "X-GitHub-Api-Version": "2022-11-28"}
+    r = http.get(f"https://api.github.com/repos/{repo}/actions/secrets/public-key", headers=headers, timeout=30)
+    if r.status_code != 200:
+        raise PostError(f"Schlüssel für GitHub Secrets nicht lesbar ({r.status_code}): {r.text[:200]}")
+    key = r.json()
+    box = public.SealedBox(public.PublicKey(key["key"].encode(), encoding.Base64Encoder()))
+    encrypted = base64.b64encode(box.encrypt(value.encode())).decode()
+    r = http.put(f"https://api.github.com/repos/{repo}/actions/secrets/{name}", headers=headers,
+                 json={"encrypted_value": encrypted, "key_id": key["key_id"]}, timeout=30)
+    if r.status_code not in (201, 204):
+        raise PostError(f"GitHub Secret {name} nicht gespeichert ({r.status_code}): {r.text[:200]}")
+
+
 def tiktok_access_token(creds: dict) -> str:
+    """Erneuert das Access-Token und speichert den neuen Refresh-Token in GitHub."""
+    name = creds.get("token_name") or "TIKTOK_REFRESH_TOKEN"
+    if name in _tiktok_access:
+        return _tiktok_access[name]
     r = http.post(
         f"{TIKTOK_API}/v2/oauth/token/",
         data={
@@ -495,49 +545,26 @@ def tiktok_access_token(creds: dict) -> str:
     )
     data = r.json() if r.content else {}
     if "access_token" not in data:
-        raise PostError(f"TikTok: Token konnte nicht erneuert werden: {data.get('error_description') or data}")
+        raise PostError(f"TikTok: Token konnte nicht erneuert werden: {data.get('error_description') or data}. "
+                        "TikTok neu verbinden: scripts/setup_tiktok.py ausführen und das Secret ersetzen.")
+    new = data.get("refresh_token")
+    if new and new != creds["refresh_token"]:
+        try:
+            update_github_secret(name, new, creds.get("secrets_token"))
+        except Exception as e:  # noqa: BLE001
+            print(f"  WARNUNG: neuer TikTok-Refresh-Token nicht gespeichert ({e}). "
+                  "Beim nächsten Lauf muss TikTok eventuell neu verbunden werden.")
+    _tiktok_access[name] = data["access_token"]
     return data["access_token"]
 
 
-def post_tiktok(post, video_path: pathlib.Path, creds: dict) -> dict:
-    token = tiktok_access_token(creds)
-    headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"}
-    opts = post.get("tiktok") or {}
-
-    info = _tiktok_json(http.post(f"{TIKTOK_API}/v2/post/publish/creator_info/query/", headers=headers, timeout=60))
-    privacy = opts.get("privacy") or creds.get("privacy") or os.environ.get("TIKTOK_PRIVACY") or "PUBLIC_TO_EVERYONE"
-    allowed = info.get("privacy_level_options") or []
-    if allowed and privacy not in allowed:
-        if privacy == "PUBLIC_TO_EVERYONE" and "SELF_ONLY" in allowed:
-            # Solange TikTok die App nicht geprüft hat, ist nur "privat" erlaubt.
-            # Dann privat posten statt gar nicht; nach dem Audit automatisch öffentlich.
-            print("  Hinweis: TikTok erlaubt noch keine öffentlichen Posts (App-Audit fehlt), poste privat.")
-            privacy = "SELF_ONLY"
-        else:
-            raise PostError(f"TikTok: Sichtbarkeit '{privacy}' nicht erlaubt, möglich: {', '.join(allowed)}")
-
-    cover_ms = int(opts.get("cover_timestamp_ms", 0))
+def _tiktok_upload(headers: dict, init_url: str, body: dict, video_path: pathlib.Path, done: tuple) -> dict:
+    """Video bei TikTok anmelden, in Teilen hochladen und auf den Status warten."""
     size = video_path.stat().st_size
     chunk_size, count = tiktok_chunks(size)
-    body = {
-        "post_info": {
-            "title": str(opts.get("caption") or post.get("caption") or "")[:2200],
-            "privacy_level": privacy,
-            "disable_duet": bool(opts.get("disable_duet", False)),
-            "disable_stitch": bool(opts.get("disable_stitch", False)),
-            "disable_comment": bool(opts.get("disable_comment", False)),
-            # Eigenes Bild erlaubt TikTok nicht, nur ein Bild aus dem Video.
-            # Unsere Videos zeigen das Cover bei 0 ms.
-            "video_cover_timestamp_ms": cover_ms,
-        },
-        "source_info": {
-            "source": "FILE_UPLOAD",
-            "video_size": size,
-            "chunk_size": chunk_size,
-            "total_chunk_count": count,
-        },
-    }
-    init = _tiktok_json(http.post(f"{TIKTOK_API}/v2/post/publish/video/init/", headers=headers, json=body, timeout=60))
+    body = dict(body, source_info={"source": "FILE_UPLOAD", "video_size": size,
+                                   "chunk_size": chunk_size, "total_chunk_count": count})
+    init = _tiktok_json(http.post(f"{TIKTOK_API}{init_url}", headers=headers, json=body, timeout=60))
     publish_id, upload_url = init["publish_id"], init["upload_url"]
 
     with open(video_path, "rb") as f:
@@ -564,14 +591,55 @@ def post_tiktok(post, video_path: pathlib.Path, creds: dict) -> dict:
     deadline = time.monotonic() + POLL_TIMEOUT
     status = "PROCESSING_UPLOAD"
     while time.monotonic() < deadline:
-        st = _tiktok_json(http.post(f"{TIKTOK_API}/v2/post/publish/status/fetch/", headers=headers, json={"publish_id": publish_id}, timeout=60))
+        st = _tiktok_json(http.post(f"{TIKTOK_API}/v2/post/publish/status/fetch/", headers=headers,
+                                    json={"publish_id": publish_id}, timeout=60))
         status = st.get("status", status)
-        if status == "PUBLISH_COMPLETE":
+        if status in done:
             break
         if status == "FAILED":
             raise PostError(f"TikTok: Veröffentlichung fehlgeschlagen: {st.get('fail_reason')}")
         time.sleep(POLL_SECONDS)
-    return {"id": publish_id, "status": status, "privacy": privacy, "thumbnail": "done", "cover_timestamp_ms": cover_ms}
+    return {"id": publish_id, "status": status}
+
+
+def post_tiktok(post, video_path: pathlib.Path, creds: dict) -> dict:
+    token = tiktok_access_token(creds)
+    headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"}
+    opts = post.get("tiktok") or {}
+
+    if (opts.get("mode") or creds.get("mode") or "direct") == "draft":
+        # Entwurf: landet im TikTok-Postfach des Kontos, dort wird er von Hand
+        # veröffentlicht (Text, Cover und Sichtbarkeit wählt man in der App).
+        res = _tiktok_upload(headers, "/v2/post/publish/inbox/video/init/", {}, video_path,
+                             done=("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"))
+        return {**res, "mode": "draft", "thumbnail": "in der App wählen (erstes Bild)"}
+
+    info = _tiktok_json(http.post(f"{TIKTOK_API}/v2/post/publish/creator_info/query/", headers=headers, timeout=60))
+    privacy = opts.get("privacy") or creds.get("privacy") or os.environ.get("TIKTOK_PRIVACY") or "PUBLIC_TO_EVERYONE"
+    allowed = info.get("privacy_level_options") or []
+    if allowed and privacy not in allowed:
+        if privacy == "PUBLIC_TO_EVERYONE" and "SELF_ONLY" in allowed:
+            # Solange TikTok die App nicht geprüft hat, ist nur "privat" erlaubt.
+            print("  Hinweis: TikTok erlaubt noch keine öffentlichen Posts (App-Audit fehlt), poste privat.")
+            privacy = "SELF_ONLY"
+        else:
+            raise PostError(f"TikTok: Sichtbarkeit '{privacy}' nicht erlaubt, möglich: {', '.join(allowed)}")
+
+    cover_ms = int(opts.get("cover_timestamp_ms", 0))
+    body = {
+        "post_info": {
+            "title": str(opts.get("caption") or post.get("caption") or "")[:2200],
+            "privacy_level": privacy,
+            "disable_duet": bool(opts.get("disable_duet", False)),
+            "disable_stitch": bool(opts.get("disable_stitch", False)),
+            "disable_comment": bool(opts.get("disable_comment", False)),
+            # Eigenes Bild erlaubt TikTok nicht, nur ein Bild aus dem Video.
+            # Unsere Videos zeigen das Cover bei 0 ms.
+            "video_cover_timestamp_ms": cover_ms,
+        },
+    }
+    res = _tiktok_upload(headers, "/v2/post/publish/video/init/", body, video_path, done=("PUBLISH_COMPLETE",))
+    return {**res, "privacy": privacy, "thumbnail": "done", "cover_timestamp_ms": cover_ms}
 
 
 # --------------------------------------------------------------------------
@@ -712,6 +780,10 @@ def run(dry_run: bool, now: dt.datetime | None = None) -> int:
             creds, missing = credentials(aid, platform)
             if accounts[aid].get("privacy"):
                 creds["privacy"] = accounts[aid]["privacy"]
+            if platform == "tiktok":
+                creds["token_name"] = secret_names(aid, platform)["refresh_token"]
+                if accounts[aid].get("mode"):
+                    creds["mode"] = accounts[aid]["mode"]
             if missing:
                 print(f"[wartet] {label}: Secrets fehlen ({', '.join(missing)})")
                 continue

@@ -16,7 +16,8 @@ accounts:
   bodyfromtheinside_tt:
     platform: tiktok
     name: "@bodyfromtheinside"
-    privacy: PUBLIC_TO_EVERYONE   # fällt automatisch auf privat zurück, solange TikTok die App nicht geprüft hat
+    mode: draft                   # als Entwurf ins TikTok-Postfach, dort von Hand veröffentlichen (direct = sofort posten)
+    privacy: PUBLIC_TO_EVERYONE   # nur für mode: direct; vor dem TikTok-App-Audit automatisch privat
 
 # Beispiel:
 #

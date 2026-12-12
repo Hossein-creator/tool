@@ -58,6 +58,11 @@ class FakeHttp:
         return self._handle("HEAD", url, **kw)
 
 
+@pytest.fixture(autouse=True)
+def fresh_tiktok_cache(monkeypatch):
+    monkeypatch.setattr(post, "_tiktok_access", {})
+
+
 @pytest.fixture
 def video(tmp_path):
     f = tmp_path / "v.mp4"
@@ -148,6 +153,7 @@ def test_youtube_title_defaults_to_first_caption_line():
 
 def test_instagram_flow(monkeypatch, video):
     fake = FakeHttp([
+        ("HEAD", "example.com", FakeResponse(404)),  # kein öffentlicher Link -> direkter Upload
         ("POST", "/17841/media_publish", FakeResponse(data={"id": "m9"})),
         ("POST", "/17841/media", FakeResponse(data={"id": "c1", "uri": "https://rupload.facebook.com/ig-api-upload/v23.0/c1"})),
         ("POST", "rupload.facebook.com", FakeResponse(data={"success": True})),
@@ -157,14 +163,15 @@ def test_instagram_flow(monkeypatch, video):
     monkeypatch.setattr(post, "http", fake)
     res = post.post_instagram(make_post(), video, {"user_id": "17841", "access_token": "tok"})
     assert res == {"id": "m9", "url": "https://instagram.com/reel/abc"}
-    create = fake.calls[0][2]["data"]
+    create = fake.calls[1][2]["data"]
     assert create["media_type"] == "REELS" and create["upload_type"] == "resumable"
-    upload = fake.calls[1][2]
+    upload = fake.calls[2][2]
     assert upload["headers"]["file_size"] == "1000" and upload["data"] == b"x" * 1000
 
 
 def test_instagram_error_message(monkeypatch, video):
     monkeypatch.setattr(post, "http", FakeHttp([
+        ("HEAD", "example.com", FakeResponse(200)),
         ("POST", "/media", FakeResponse(400, data={"error": {"message": "Invalid token"}})),
     ]))
     with pytest.raises(post.PostError, match="Invalid token"):
@@ -292,10 +299,10 @@ def test_credentials_and_account_privacy(monkeypatch, setup_files):
     setup_files(
         "  - id: p1\n    video: {video}\n    publish_at: '2026-12-15 18:00'\n    accounts: [tt]\n",
         "  tt: {platform: tiktok, privacy: MUTUAL_FOLLOW_FRIENDS}\n",
-        {"TIKTOK_CLIENT_KEY": "k", "TIKTOK_CLIENT_SECRET": "s", "TT_REFRESH_TOKEN": "r"},
+        {"TIKTOK_CLIENT_KEY": "k", "TIKTOK_CLIENT_SECRET": "s", "TT_REFRESH_TOKEN": "r", "GH_SECRETS_TOKEN": "gh"},
     )
     creds, missing = post.credentials("tt", "tiktok")
-    assert missing == [] and creds == {"client_key": "k", "client_secret": "s", "refresh_token": "r"}
+    assert missing == [] and creds == {"client_key": "k", "client_secret": "s", "refresh_token": "r", "secrets_token": "gh"}
     seen = {}
     monkeypatch.setitem(post.UPLOADERS, "tiktok", lambda p, v, c: seen.update(c) or {"id": "x"})
     post.run(dry_run=False, now=dt.datetime(2026, 12, 15, 18, 10, tzinfo=TZ))
@@ -382,6 +389,7 @@ def test_validate_reports_bad_cover(monkeypatch, tmp_path):
 
 
 IG_ROUTES = [
+    ("HEAD", "example.com", FakeResponse(200)),
     ("POST", "/17841/media_publish", FakeResponse(data={"id": "m9"})),
     ("POST", "/17841/media", FakeResponse(data={"id": "c1", "uri": "https://rupload.facebook.com/x/c1"})),
     ("POST", "rupload.facebook.com", FakeResponse(data={"success": True})),
@@ -472,3 +480,73 @@ def test_set_thumbnail_command(monkeypatch, setup_files, tmp_path):
     assert call[2]["params"]["videoId"] == "piU4u2PtT3M"
     quer = jpg(tmp_path / "q.jpg", 1920, 1080)
     assert post.main(["--set-thumbnail", "piU4u2PtT3M", str(quer)]) == 1
+
+
+def test_instagram_uses_public_video_url(monkeypatch, video):
+    fake = FakeHttp(IG_ROUTES)
+    monkeypatch.setattr(post, "http", fake)
+    res = post.post_instagram(make_post(), video, {"user_id": "17841", "access_token": "tok"})
+    create = next(c for c in fake.calls if c[1].endswith("/17841/media"))[2]["data"]
+    assert create["video_url"] == "https://example.com/v.mp4" and "upload_type" not in create
+    assert not any("rupload" in c[1] for c in fake.calls)
+    assert res["id"] == "m9"
+
+
+def test_public_url_for_repo_file(monkeypatch):
+    monkeypatch.setenv("GITHUB_REPOSITORY", "Hossein-creator/tool")
+    monkeypatch.setenv("GITHUB_SHA", "abc")
+    assert post.public_url("videos/a b.mp4") == "https://raw.githubusercontent.com/Hossein-creator/tool/abc/videos/a%20b.mp4"
+
+
+# ---------------- TikTok: Entwurf und Token-Erneuerung ----------------
+
+def test_tiktok_draft_goes_to_inbox(monkeypatch, video):
+    ok = {"code": "ok", "message": ""}
+    fake = FakeHttp([
+        ("POST", "/v2/oauth/token/", FakeResponse(data={"access_token": "at"})),
+        ("POST", "inbox/video/init", FakeResponse(data={"data": {"publish_id": "d1", "upload_url": "https://up.tiktok/x"}, "error": ok})),
+        ("PUT", "up.tiktok", FakeResponse(201)),
+        ("POST", "status/fetch", FakeResponse(data={"data": {"status": "SEND_TO_USER_INBOX"}, "error": ok})),
+    ])
+    monkeypatch.setattr(post, "http", fake)
+    res = post.post_tiktok(make_post(), video, dict(TT, mode="draft"))
+    assert res["id"] == "d1" and res["status"] == "SEND_TO_USER_INBOX" and res["mode"] == "draft"
+    init = next(c for c in fake.calls if "inbox/video/init" in c[1])[2]["json"]
+    assert "post_info" not in init and init["source_info"]["source"] == "FILE_UPLOAD"
+    assert not any("creator_info" in c[1] for c in fake.calls)
+
+
+def test_tiktok_new_refresh_token_is_written_to_github_secret(monkeypatch):
+    from nacl import encoding, public
+    key = public.PrivateKey.generate()
+    pub = key.public_key.encode(encoding.Base64Encoder()).decode()
+    fake = FakeHttp([
+        ("POST", "/v2/oauth/token/", FakeResponse(data={"access_token": "at", "refresh_token": "neu"})),
+        ("GET", "/actions/secrets/public-key", FakeResponse(data={"key": pub, "key_id": "k1"})),
+        ("PUT", "/actions/secrets/A_TT_REFRESH_TOKEN", FakeResponse(204)),
+    ])
+    monkeypatch.setattr(post, "http", fake)
+    creds = dict(TT, token_name="A_TT_REFRESH_TOKEN", secrets_token="gh")
+    assert post.tiktok_access_token(creds) == "at"
+    put = next(c for c in fake.calls if c[0] == "PUT")[2]
+    assert put["headers"]["Authorization"] == "Bearer gh" and put["json"]["key_id"] == "k1"
+    import base64
+    assert public.SealedBox(key).decrypt(base64.b64decode(put["json"]["encrypted_value"])) == b"neu"
+    # Im selben Lauf wird nicht noch einmal erneuert (der alte Token ist jetzt ungültig)
+    assert post.tiktok_access_token(creds) == "at"
+    assert sum("/oauth/token/" in c[1] for c in fake.calls) == 1
+
+
+def test_tiktok_secret_update_failure_does_not_stop_post(monkeypatch, capsys):
+    fake = FakeHttp([
+        ("POST", "/v2/oauth/token/", FakeResponse(data={"access_token": "at", "refresh_token": "neu"})),
+        ("GET", "/actions/secrets/public-key", FakeResponse(403, data={"message": "no"})),
+    ])
+    monkeypatch.setattr(post, "http", fake)
+    assert post.tiktok_access_token(dict(TT, secrets_token="gh")) == "at"
+    assert "WARNUNG" in capsys.readouterr().out
+
+
+def test_account_mode_is_validated():
+    assert post.validate_accounts({"a_tt": {"platform": "tiktok", "mode": "draft"}}) == []
+    assert "mode" in post.validate_accounts({"a_tt": {"platform": "tiktok", "mode": "egal"}})[0]
