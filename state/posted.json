@@ -15,6 +15,18 @@
       "url": "https://youtube.com/shorts/LZ6Em7LYqf0"
     }
   },
+  "2026-12-12-goosebumps": {
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-12T17:02:47+00:00",
+      "attempts": 1,
+      "id": "xBlTJhSDX1I",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/xBlTJhSDX1I"
+    }
+  },
   "2026-12-12-mosquito-bite": {
     "bodyfromtheinside_ig": {
       "at": "2026-12-12T12:03:44+00:00",
