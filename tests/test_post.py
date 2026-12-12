@@ -516,6 +516,37 @@ def test_tiktok_draft_goes_to_inbox(monkeypatch, video):
     assert not any("creator_info" in c[1] for c in fake.calls)
 
 
+def test_tiktok_auto_falls_back_to_draft_when_unaudited(monkeypatch, video, tmp_path):
+    ok = {"code": "ok", "message": ""}
+    summary = tmp_path / "summary.md"
+    monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(summary))
+    fake = FakeHttp([
+        ("POST", "/v2/oauth/token/", FakeResponse(data={"access_token": "at"})),
+        ("POST", "creator_info", FakeResponse(data={"data": {"privacy_level_options": ["SELF_ONLY"]}, "error": ok})),
+        ("POST", "/publish/video/init", FakeResponse(403, data={"error": {"code": "unaudited_client_can_only_post_to_private_accounts", "message": "x"}})),
+        ("POST", "inbox/video/init", FakeResponse(data={"data": {"publish_id": "d1", "upload_url": "https://up.tiktok/x"}, "error": ok})),
+        ("PUT", "up.tiktok", FakeResponse(201)),
+        ("POST", "status/fetch", FakeResponse(data={"data": {"status": "SEND_TO_USER_INBOX"}, "error": ok})),
+    ])
+    monkeypatch.setattr(post, "http", fake)
+    p = make_post()
+    res = post.post_tiktok(p, video, dict(TT, mode="auto"))
+    assert res["mode"] == "draft" and res["status"] == "SEND_TO_USER_INBOX"
+    assert p["caption"] in summary.read_text()
+
+
+def test_tiktok_direct_does_not_fall_back(monkeypatch, video):
+    ok = {"code": "ok", "message": ""}
+    fake = FakeHttp([
+        ("POST", "/v2/oauth/token/", FakeResponse(data={"access_token": "at"})),
+        ("POST", "creator_info", FakeResponse(data={"data": {"privacy_level_options": ["SELF_ONLY"]}, "error": ok})),
+        ("POST", "/publish/video/init", FakeResponse(403, data={"error": {"code": "unaudited_client_can_only_post_to_private_accounts", "message": "x"}})),
+    ])
+    monkeypatch.setattr(post, "http", fake)
+    with pytest.raises(post.PostError, match="unaudited"):
+        post.post_tiktok(make_post(), video, dict(TT, mode="direct"))
+
+
 def test_tiktok_new_refresh_token_is_written_to_github_secret(monkeypatch):
     from nacl import encoding, public
     key = public.PrivateKey.generate()
@@ -550,3 +581,4 @@ def test_tiktok_secret_update_failure_does_not_stop_post(monkeypatch, capsys):
 def test_account_mode_is_validated():
     assert post.validate_accounts({"a_tt": {"platform": "tiktok", "mode": "draft"}}) == []
     assert "mode" in post.validate_accounts({"a_tt": {"platform": "tiktok", "mode": "egal"}})[0]
+    assert post.validate_accounts({"a_tt": {"platform": "tiktok", "mode": "auto"}}) == []

@@ -101,8 +101,8 @@ def validate_accounts(accounts: dict) -> list[str]:
             errors.append(f"Konto '{aid}': darf nicht mit 'github' beginnen (GitHub verbietet solche Secret-Namen)")
         if not isinstance(acc, dict) or acc.get("platform") not in PLATFORMS:
             errors.append(f"Konto '{aid}': 'platform' muss instagram, tiktok oder youtube sein")
-        elif acc.get("mode", "direct") not in ("direct", "draft"):
-            errors.append(f"Konto '{aid}': 'mode' muss direct oder draft sein")
+        elif acc.get("mode", "direct") not in ("direct", "draft", "auto"):
+            errors.append(f"Konto '{aid}': 'mode' muss direct, draft oder auto sein")
     return errors
 
 
@@ -607,13 +607,35 @@ def post_tiktok(post, video_path: pathlib.Path, creds: dict) -> dict:
     headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"}
     opts = post.get("tiktok") or {}
 
-    if (opts.get("mode") or creds.get("mode") or "direct") == "draft":
-        # Entwurf: landet im TikTok-Postfach des Kontos, dort wird er von Hand
-        # veröffentlicht (Text, Cover und Sichtbarkeit wählt man in der App).
-        res = _tiktok_upload(headers, "/v2/post/publish/inbox/video/init/", {}, video_path,
-                             done=("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"))
-        return {**res, "mode": "draft", "thumbnail": "in der App wählen (erstes Bild)"}
+    mode = opts.get("mode") or creds.get("mode") or "direct"
+    if mode == "draft":
+        return _tiktok_draft(post, headers, video_path)
+    try:
+        return _tiktok_direct(post, video_path, headers, opts, creds)
+    except PostError as e:
+        # "auto": solange TikTok die App nicht geprüft hat, lehnt es Direkt-Posts
+        # auf öffentliche Konten ab; dann als Entwurf schicken.
+        if mode == "auto" and "unaudited" in str(e):
+            print("  Hinweis: TikTok-App noch nicht geprüft, Text/Hashtags gehen nicht mit, schicke als Entwurf.")
+            return _tiktok_draft(post, headers, video_path)
+        raise
 
+
+def _tiktok_draft(post, headers: dict, video_path: pathlib.Path) -> dict:
+    """Entwurf: landet im TikTok-Posteingang, dort von Hand veröffentlichen.
+    TikTok nimmt dabei keinen Text an, daher die Caption ins Protokoll schreiben."""
+    res = _tiktok_upload(headers, "/v2/post/publish/inbox/video/init/", {}, video_path,
+                         done=("SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"))
+    caption = str((post.get("tiktok") or {}).get("caption") or post.get("caption") or "")
+    print("  Text zum Einfügen in TikTok:\n" + caption)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write(f"### TikTok-Entwurf {post.get('id')}: Text zum Kopieren\n\n```\n{caption}\n```\n\n")
+    return {**res, "mode": "draft", "thumbnail": "in der App wählen (erstes Bild)"}
+
+
+def _tiktok_direct(post, video_path: pathlib.Path, headers: dict, opts: dict, creds: dict) -> dict:
     info = _tiktok_json(http.post(f"{TIKTOK_API}/v2/post/publish/creator_info/query/", headers=headers, timeout=60))
     privacy = opts.get("privacy") or creds.get("privacy") or os.environ.get("TIKTOK_PRIVACY") or "PUBLIC_TO_EVERYONE"
     allowed = info.get("privacy_level_options") or []

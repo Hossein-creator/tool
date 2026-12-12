@@ -16,7 +16,7 @@ accounts:
   bodyfromtheinside_tt:
     platform: tiktok
     name: "@bodyfromtheinside"
-    mode: draft                   # als Entwurf ins TikTok-Postfach, dort von Hand veröffentlichen (direct = sofort posten)
+    mode: auto                    # auto = direkt mit Text posten; solange TikTok die App nicht geprüft hat, als Entwurf (draft = immer Entwurf, direct = immer direkt)
     privacy: PUBLIC_TO_EVERYONE   # nur für mode: direct; vor dem TikTok-App-Audit automatisch privat
 
 # Beispiel:

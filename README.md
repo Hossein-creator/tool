@@ -137,11 +137,12 @@ Limit von Instagram: höchstens 50 API-Posts pro Konto und 24 Stunden.
    repositories → tool**. Permissions: **Secrets → Read and write**. Ablaufdatum möglichst
    lang. Den Token als Secret `GH_SECRETS_TOKEN` eintragen.
 
-> **Entwurf oder direkt?** In `accounts.yml` steht beim TikTok-Konto `mode: draft`: Das Video
-> landet als Entwurf in deinem TikTok-Postfach (Benachrichtigung in der App). Dort Text,
-> Cover und Sichtbarkeit wählen und veröffentlichen. Mit `mode: direct` postet das Tool selbst,
-> das erlaubt TikTok aber erst nach einem App-Audit für öffentliche Konten
-> (vorher Fehler `unaudited_client_can_only_post_to_private_accounts`).
+> **Entwurf oder direkt?** In `accounts.yml` steht beim TikTok-Konto `mode: auto`: Das Tool
+> versucht, direkt mit Text und Hashtags zu posten. Solange TikTok die App nicht geprüft hat
+> (Fehler `unaudited_client_can_only_post_to_private_accounts`), schickt es das Video stattdessen
+> als Entwurf in deinen TikTok-Posteingang. TikTok nimmt bei Entwürfen keinen Text an; der Text
+> zum Kopieren steht dann in der Zusammenfassung des Workflow-Laufs (Actions → Lauf öffnen).
+> `mode: draft` = immer Entwurf, `mode: direct` = immer direkt.
 
 ### 4. Testen
 
