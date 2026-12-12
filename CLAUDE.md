@@ -45,6 +45,10 @@ Mit dem Nutzer auf Deutsch sprechen.
 - Vor dem Löschen eines Videos prüfen, dass es in `state/posted.json` auf allen
   Konten `done` (oder `skipped`/`failed`) ist.
 - Keine Zugangsdaten in Dateien schreiben; sie liegen nur als GitHub Secrets vor.
+- Ein Konto mit `enabled: false` in `accounts.yml` wird vom Tool nicht bespielt; seine
+  Einträge in `schedule.yml` bleiben trotzdem gültig. `bodyfromtheinside_tt` ist so
+  ausgeschaltet: TikTok-Posts macht Claude über TikTok Studio im Browser (mit Beschreibung,
+  Hashtags und Cover). Nur wieder einschalten, wenn der Nutzer es ausdrücklich will.
 - Vorschaubild für ein schon gepostetes YouTube-Video: Workflow „YouTube-Vorschaubild setzen“
   (führt `python scripts/post.py --set-thumbnail <video_id> <bild>` mit den Secrets aus).
 - Wenn der Nutzer fragt, was geplant oder gepostet ist: `schedule.yml` und

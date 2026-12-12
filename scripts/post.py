@@ -103,7 +103,14 @@ def validate_accounts(accounts: dict) -> list[str]:
             errors.append(f"Konto '{aid}': 'platform' muss instagram, tiktok oder youtube sein")
         elif acc.get("mode", "direct") not in ("direct", "draft", "auto"):
             errors.append(f"Konto '{aid}': 'mode' muss direct, draft oder auto sein")
+        if isinstance(acc, dict) and not isinstance(acc.get("enabled", True), bool):
+            errors.append(f"Konto '{aid}': 'enabled' muss true oder false sein")
     return errors
+
+
+def account_enabled(acc) -> bool:
+    """Konten mit `enabled: false` in accounts.yml werden vom Tool nicht bespielt."""
+    return not (isinstance(acc, dict) and acc.get("enabled", True) is False)
 
 
 def parse_time(value, tz) -> dt.datetime:
@@ -778,6 +785,7 @@ def run(dry_run: bool, now: dt.datetime | None = None) -> int:
     state = load_state()
     now = now or now_utc()
     jobs = due_jobs(posts, state, tz, now, max_delay)
+    jobs = [j for j in jobs if account_enabled(accounts[j[1]])]  # ausgeschaltete Konten bleiben offen
     if not jobs:
         print("Nichts fällig.")
         return 0
@@ -841,6 +849,8 @@ def show_accounts() -> int:
             continue
         _, missing = credentials(aid, acc["platform"])
         status = "bereit" if not missing else "Secrets fehlen: " + ", ".join(missing)
+        if not account_enabled(acc):
+            status = "ausgeschaltet (enabled: false)"
         label = f" ({acc['name']})" if acc.get("name") else ""
         print(f"{aid}{label} [{acc['platform']}]: {status}")
     for e in errors:

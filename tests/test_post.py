@@ -295,6 +295,29 @@ def test_run_two_youtube_channels_once_each(monkeypatch, setup_files):
     assert "tt_konto" not in state["p1"]  # ohne Secrets bleibt das Konto offen
 
 
+def test_disabled_account_is_not_posted(monkeypatch, setup_files):
+    state_file = setup_files(
+        "  - id: p1\n    video: {video}\n    publish_at: '2026-12-15 18:00'\n"
+        "    accounts: [kanal_a, tt_konto]\n",
+        "  kanal_a: {platform: youtube}\n  tt_konto: {platform: tiktok, enabled: false}\n",
+        {**YT_SECRETS, "KANAL_A_REFRESH_TOKEN": "ra", "TIKTOK_CLIENT_KEY": "k",
+         "TIKTOK_CLIENT_SECRET": "s", "TT_KONTO_REFRESH_TOKEN": "rt", "GH_SECRETS_TOKEN": "gh"},
+    )
+    posted = []
+    monkeypatch.setitem(post.UPLOADERS, "youtube", lambda p, v, c: posted.append("yt") or {"id": "v1"})
+    monkeypatch.setitem(post.UPLOADERS, "tiktok", lambda p, v, c: posted.append("tt") or {"id": "t1"})
+
+    assert post.run(dry_run=False, now=dt.datetime(2026, 12, 15, 18, 10, tzinfo=TZ)) == 0
+    assert posted == ["yt"]
+    assert "tt_konto" not in json.loads(state_file.read_text())["p1"]
+
+
+def test_enabled_must_be_true_or_false():
+    errors = post.validate_accounts({"tt": {"platform": "tiktok", "enabled": "nein"}})
+    assert any("enabled" in e for e in errors)
+    assert post.validate_accounts({"tt": {"platform": "tiktok", "enabled": False}}) == []
+
+
 def test_credentials_and_account_privacy(monkeypatch, setup_files):
     setup_files(
         "  - id: p1\n    video: {video}\n    publish_at: '2026-12-15 18:00'\n    accounts: [tt]\n",

@@ -16,7 +16,8 @@ accounts:
   bodyfromtheinside_tt:
     platform: tiktok
     name: "@bodyfromtheinside"
-    mode: auto                    # auto = direkt mit Text posten; solange TikTok die App nicht geprüft hat, als Entwurf (draft = immer Entwurf, direct = immer direkt)
+    enabled: false                # ausgeschaltet: TikTok postet Claude über TikTok Studio (mit Beschreibung, Hashtags, Cover); true = das Tool postet wieder
+    mode: auto                  # auto = direkt mit Text posten; solange TikTok die App nicht geprüft hat, als Entwurf (draft = immer Entwurf, direct = immer direkt)
     privacy: PUBLIC_TO_EVERYONE   # nur für mode: direct; vor dem TikTok-App-Audit automatisch privat
 
 # Beispiel:
