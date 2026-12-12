@@ -605,3 +605,22 @@ def test_account_mode_is_validated():
     assert post.validate_accounts({"a_tt": {"platform": "tiktok", "mode": "draft"}}) == []
     assert "mode" in post.validate_accounts({"a_tt": {"platform": "tiktok", "mode": "egal"}})[0]
     assert post.validate_accounts({"a_tt": {"platform": "tiktok", "mode": "auto"}}) == []
+
+
+def test_platform_status_does_not_overwrite_done():
+    assert not post.is_open({"status": "SEND_TO_USER_INBOX", "attempts": 1})
+    assert post.is_open({"status": "retry", "attempts": 1})
+
+
+def test_run_keeps_done_when_uploader_returns_status(monkeypatch, setup_files):
+    state_file = setup_files(
+        "  - id: p1\n    video: {video}\n    publish_at: '2026-12-15 18:00'\n    accounts: [yt]\n",
+        "  yt: {platform: youtube}\n",
+        dict(YT_SECRETS, YT_REFRESH_TOKEN="r"),
+    )
+    monkeypatch.setitem(post.UPLOADERS, "youtube", lambda p, v, c: {"id": "x", "status": "SEND_TO_USER_INBOX"})
+    assert post.run(dry_run=False, now=dt.datetime(2026, 12, 15, 18, 10, tzinfo=TZ)) == 0
+    entry = json.loads(state_file.read_text())["p1"]["yt"]
+    assert entry["status"] == "done" and entry["platform_status"] == "SEND_TO_USER_INBOX"
+    assert post.run(dry_run=False, now=dt.datetime(2026, 12, 15, 18, 25, tzinfo=TZ)) == 0
+    assert json.loads(state_file.read_text())["p1"]["yt"]["attempts"] == 1

@@ -309,7 +309,9 @@ def account_status(state, pid, account) -> dict:
 def is_open(entry: dict) -> bool:
     """True, wenn diese Plattform für diesen Post noch gepostet werden soll."""
     status = entry.get("status")
-    if status in ("done", "skipped", "failed"):
+    # SEND_TO_USER_INBOX/PUBLISH_COMPLETE: ältere TikTok-Einträge, bei denen der
+    # Plattform-Status "done" überschrieben hatte. Sie sind gepostet.
+    if status in ("done", "skipped", "failed", "SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"):
         return False
     return entry.get("attempts", 0) < MAX_ATTEMPTS
 
@@ -832,6 +834,9 @@ def run(dry_run: bool, now: dt.datetime | None = None) -> int:
                 entry["status"] = "failed" if attempts >= MAX_ATTEMPTS else "retry"
                 print(f"[fehler] {label} (Versuch {attempts}/{MAX_ATTEMPTS}): {e}")
             else:
+                # "status" der Plattform (z. B. TikTok SEND_TO_USER_INBOX) darf "done" nicht überschreiben.
+                if "status" in result:
+                    result = {k: v for k, v in result.items() if k != "status"} | {"platform_status": result["status"]}
                 entry = {"status": "done", "at": stamp, "attempts": entry.get("attempts", 0) + 1, **result}
                 print(f"[fertig] {label}: {result.get('url') or result.get('id')}")
             state.setdefault(pid, {})[aid] = entry
