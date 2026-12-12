@@ -54,6 +54,28 @@ posts:
       thumb_offset: 0
     tiktok:
       cover_timestamp_ms: 0
+  - id: 2026-12-12-mosquito-bite-tt
+    video: videos/2026-12-12-mosquito-bite.mp4
+    publish_at: "2026-12-12 13:20"
+    accounts: [bodyfromtheinside_tt]
+    caption: |
+      A mosquito bite itches for days, and the reason is your own immune system. We zoomed in x500 to see what happens inside your skin, stage by stage.
+
+      Stage 1, the bite: only female mosquitoes bite. Her mouthpart holds 6 thin needles that slide into your skin and hunt for a tiny blood vessel, and her spit stops your blood from clotting while she drinks. Stage 2, histamine alarm: your mast cells spot the spit and dump histamine. Stage 3, the itchy bump: within about 20 minutes fluid leaks out of the vessels, a bump swells up and itch nerves fire to your brain. Stage 4, healing: over 3 to 4 days your body clears the spit, and most bites are gone in about a week.
+
+      First aid: don't scratch, wash it with soap and water and put an ice pack on it. See a doctor if you get a fever, a headache or the spot gets red and hot.
+
+      Which bite should we zoom into next? Comment below.
+
+      #mosquito #mosquitobite #humanbody #immunesystem #biology
+    youtube:
+      title: "What a Mosquito Bite Does Inside Your Skin #shorts"
+      privacy: public
+      tags: [mosquito bite, why mosquito bites itch, histamine, human body, what happens inside your body, immune system, biology, science shorts]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
   - id: 2026-12-12-splinter
     video: videos/2026-12-12-splinter.mp4
     publish_at: "2026-12-12 14:00"
