@@ -34,8 +34,8 @@ posts:
       cover_timestamp_ms: 0
   - id: 2026-12-12-mosquito-bite
     video: videos/2026-12-12-mosquito-bite.mp4
-    publish_at: "2026-12-12 10:00"
-    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    publish_at: "2026-12-12 13:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
     caption: |
       A mosquito bite itches for days, and the reason is your own immune system. We zoomed in x500 to see what happens inside your skin, stage by stage.
 
@@ -56,8 +56,8 @@ posts:
       cover_timestamp_ms: 0
   - id: 2026-12-12-splinter
     video: videos/2026-12-12-splinter.mp4
-    publish_at: "2026-12-12 12:00"
-    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    publish_at: "2026-12-12 14:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
     caption: |
       A splinter is tiny, but your body treats it like an invasion. We zoomed in x400 to see what happens inside your finger if you leave it in.
 
