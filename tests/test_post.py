@@ -54,6 +54,9 @@ class FakeHttp:
     def put(self, url, **kw):
         return self._handle("PUT", url, **kw)
 
+    def head(self, url, **kw):
+        return self._handle("HEAD", url, **kw)
+
 
 @pytest.fixture
 def video(tmp_path):
@@ -183,8 +186,10 @@ def test_tiktok_flow(monkeypatch, video):
     ])
     monkeypatch.setattr(post, "http", fake)
     res = post.post_tiktok(make_post(), video, TT)
-    assert res == {"id": "pub1", "status": "PUBLISH_COMPLETE", "privacy": "SELF_ONLY"}
+    assert res == {"id": "pub1", "status": "PUBLISH_COMPLETE", "privacy": "SELF_ONLY",
+                   "thumbnail": "done", "cover_timestamp_ms": 0}
     init = next(c for c in fake.calls if "video/init" in c[1])[2]["json"]
+    assert init["post_info"]["video_cover_timestamp_ms"] == 0  # Cover ist das erste Bild
     assert init["source_info"] == {"source": "FILE_UPLOAD", "video_size": 1000, "chunk_size": 1000, "total_chunk_count": 1}
     put = next(c for c in fake.calls if c[0] == "PUT")[2]
     assert put["headers"]["Content-Range"] == "bytes 0-999/1000"
@@ -325,3 +330,145 @@ def test_workflow_must_pass_every_account_secret(tmp_path):
 
 def test_real_workflow_covers_real_accounts():
     assert post.workflow_missing_secrets(post.load_accounts()) == []
+    assert post.workflow_missing_secrets(post.load_accounts(), post.THUMBNAIL_WORKFLOW_FILE, ("youtube",)) == []
+
+
+# ---------------- Cover / Vorschaubild ----------------
+
+def png(path, w, h, extra=0):
+    path.write_bytes(b"\x89PNG\r\n\x1a\n" + b"\x00\x00\x00\rIHDR" + w.to_bytes(4, "big") + h.to_bytes(4, "big")
+                     + b"\x08\x02\x00\x00\x00" + b"\x00" * extra)
+    return path
+
+
+def jpg(path, w, h):
+    app0 = b"\xff\xe0\x00\x10JFIF\x00\x01\x01\x00\x00\x01\x00\x01\x00\x00"
+    sof = b"\xff\xc0\x00\x11\x08" + h.to_bytes(2, "big") + w.to_bytes(2, "big") + b"\x03" + b"\x00" * 9
+    path.write_bytes(b"\xff\xd8" + app0 + sof + b"\xff\xd9")
+    return path
+
+
+def test_image_size(tmp_path):
+    assert post.image_size(jpg(tmp_path / "a.jpg", 1080, 1920)) == (1080, 1920)
+    assert post.image_size(png(tmp_path / "a.png", 720, 1280)) == (720, 1280)
+
+
+def test_check_cover_file(tmp_path):
+    assert post.check_cover_file(jpg(tmp_path / "ok.jpg", 1080, 1920)) == []
+    assert "9:16" in post.check_cover_file(jpg(tmp_path / "quer.jpg", 1920, 1080))[0]
+    assert "2 MB" in post.check_cover_file(png(tmp_path / "gross.png", 1080, 1920, extra=3 * MB))[0]
+    assert "nicht gefunden" in post.check_cover_file(tmp_path / "fehlt.jpg")[0]
+    assert ".jpg oder .png" in post.check_cover_file(tmp_path / "x.gif")[0]
+
+
+def test_cover_path_explicit_and_automatic(monkeypatch, tmp_path):
+    monkeypatch.setattr(post, "ROOT", tmp_path)
+    (tmp_path / "videos").mkdir()
+    assert post.cover_path({"id": "p1"}) is None
+    jpg(tmp_path / "videos" / "p1.jpg", 1080, 1920)
+    assert post.cover_path({"id": "p1"}) == "videos/p1.jpg"
+    assert post.cover_path({"id": "p1", "cover": "videos/anders.png"}) == "videos/anders.png"
+    monkeypatch.setenv("GITHUB_REPOSITORY", "Hossein-creator/tool")
+    monkeypatch.setenv("GITHUB_SHA", "abc123")
+    assert post.cover_public_url({"id": "p1"}) == "https://raw.githubusercontent.com/Hossein-creator/tool/abc123/videos/p1.jpg"
+
+
+def test_validate_reports_bad_cover(monkeypatch, tmp_path):
+    monkeypatch.setattr(post, "ROOT", tmp_path)
+    jpg(tmp_path / "quer.jpg", 1920, 1080)
+    errors = post.validate([make_post(cover="quer.jpg")], TZ, {"a_ig": {"platform": "instagram"},
+                                                             "a_tt": {"platform": "tiktok"}, "a_yt": {"platform": "youtube"}})
+    assert any("9:16" in e for e in errors)
+
+
+IG_ROUTES = [
+    ("POST", "/17841/media_publish", FakeResponse(data={"id": "m9"})),
+    ("POST", "/17841/media", FakeResponse(data={"id": "c1", "uri": "https://rupload.facebook.com/x/c1"})),
+    ("POST", "rupload.facebook.com", FakeResponse(data={"success": True})),
+    ("GET", "/c1", FakeResponse(data={"status_code": "FINISHED"})),
+    ("GET", "/m9", FakeResponse(data={"permalink": "https://instagram.com/reel/abc"})),
+]
+
+
+def test_instagram_sends_cover_url(monkeypatch, video):
+    cover = "https://raw.githubusercontent.com/Hossein-creator/tool/main/videos/p1.jpg"
+    fake = FakeHttp([("HEAD", "raw.githubusercontent.com", FakeResponse(200))] + IG_ROUTES)
+    monkeypatch.setattr(post, "http", fake)
+    res = post.post_instagram(make_post(cover=cover), video, {"user_id": "17841", "access_token": "tok"})
+    create = next(c for c in fake.calls if c[1].endswith("/17841/media"))[2]["data"]
+    assert create["cover_url"] == cover and "thumb_offset" not in create
+    assert res["thumbnail"] == "done"
+
+
+def test_instagram_unreachable_cover_falls_back_to_frame(monkeypatch, video):
+    cover = "https://raw.githubusercontent.com/Hossein-creator/tool/main/videos/p1.jpg"
+    fake = FakeHttp([("HEAD", "raw.githubusercontent.com", FakeResponse(404))] + IG_ROUTES)
+    monkeypatch.setattr(post, "http", fake)
+    res = post.post_instagram(make_post(cover=cover), video, {"user_id": "17841", "access_token": "tok"})
+    create = next(c for c in fake.calls if c[1].endswith("/17841/media"))[2]["data"]
+    assert "cover_url" not in create and create["thumb_offset"] == "0"
+    assert res["thumbnail"] == "failed" and "404" in res["thumbnail_error"]
+    assert res["id"] == "m9"  # Post selbst ist trotzdem durch
+
+
+YT = {"client_id": "i", "client_secret": "s", "refresh_token": "r"}
+
+
+def yt_routes(thumb_response):
+    return [
+        ("POST", "oauth2.googleapis.com", FakeResponse(data={"access_token": "at"})),
+        ("POST", "youtube/v3/thumbnails/set", thumb_response),
+        ("POST", "upload/youtube/v3/videos", FakeResponse(200, data={}, headers={"Location": "https://upload.yt/s1"})),
+        ("PUT", "upload.yt/s1", FakeResponse(200, data={"id": "vid1", "status": {"privacyStatus": "public"}})),
+    ]
+
+
+def test_youtube_uploads_cover_as_thumbnail(monkeypatch, video, tmp_path):
+    cover = jpg(tmp_path / "c.jpg", 1080, 1920)
+    fake = FakeHttp(yt_routes(FakeResponse(200, data={})))
+    monkeypatch.setattr(post, "http", fake)
+    res = post.post_youtube(make_post(cover=str(cover)), video, YT)
+    assert res["thumbnail"] == "done"
+    call = next(c for c in fake.calls if "thumbnails/set" in c[1])
+    assert call[2]["params"]["videoId"] == "vid1"
+    assert call[2]["headers"]["Content-Type"] == "image/jpeg" and call[2]["data"] == cover.read_bytes()
+
+
+def test_youtube_thumbnail_error_keeps_post_done(monkeypatch, video, tmp_path):
+    cover = jpg(tmp_path / "c.jpg", 1080, 1920)
+    monkeypatch.setattr(post, "http", FakeHttp(yt_routes(FakeResponse(403, data={"error": {"message": "forbidden"}}))))
+    res = post.post_youtube(make_post(cover=str(cover)), video, YT)
+    assert res["id"] == "vid1" and res["thumbnail"] == "failed"
+    assert "403" in res["thumbnail_error"] and "youtube.com/verify" in res["thumbnail_error"]
+
+
+def test_youtube_without_cover_sets_no_thumbnail(monkeypatch, video):
+    fake = FakeHttp(yt_routes(FakeResponse(200, data={})))
+    monkeypatch.setattr(post, "http", fake)
+    res = post.post_youtube(make_post(), video, YT)
+    assert "thumbnail" not in res and not any("thumbnails/set" in c[1] for c in fake.calls)
+
+
+def test_run_records_thumbnail_status(monkeypatch, setup_files, tmp_path):
+    cover = jpg(tmp_path / "c.jpg", 1080, 1920)
+    state_file = setup_files(
+        f"  - id: p1\n    video: {{video}}\n    cover: {cover}\n    publish_at: '2026-12-15 18:00'\n    accounts: [yt]\n",
+        "  yt: {platform: youtube}\n",
+        dict(YT_SECRETS, YT_REFRESH_TOKEN="r"),
+    )
+    monkeypatch.setattr(post, "http", FakeHttp(yt_routes(FakeResponse(403, data={}))))
+    assert post.run(dry_run=False, now=dt.datetime(2026, 12, 15, 18, 10, tzinfo=TZ)) == 0
+    entry = json.loads(state_file.read_text())["p1"]["yt"]
+    assert entry["status"] == "done" and entry["thumbnail"] == "failed" and "thumbnail_error" in entry
+
+
+def test_set_thumbnail_command(monkeypatch, setup_files, tmp_path):
+    cover = jpg(tmp_path / "c.jpg", 1080, 1920)
+    setup_files("  []\n", "  yt: {platform: youtube}\n", dict(YT_SECRETS, YT_REFRESH_TOKEN="r"))
+    fake = FakeHttp(yt_routes(FakeResponse(200, data={})))
+    monkeypatch.setattr(post, "http", fake)
+    assert post.main(["--set-thumbnail", "piU4u2PtT3M", str(cover)]) == 0
+    call = next(c for c in fake.calls if "thumbnails/set" in c[1])
+    assert call[2]["params"]["videoId"] == "piU4u2PtT3M"
+    quer = jpg(tmp_path / "q.jpg", 1920, 1080)
+    assert post.main(["--set-thumbnail", "piU4u2PtT3M", str(quer)]) == 1

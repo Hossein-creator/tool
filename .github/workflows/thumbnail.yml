@@ -1,0 +1,43 @@
+name: YouTube-Vorschaubild setzen
+
+# Für schon gepostete YouTube-Videos: Actions → "YouTube-Vorschaubild setzen"
+# → Run workflow → Video-ID und Bilddatei eintragen.
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "YouTube-Video-ID (z. B. piU4u2PtT3M)"
+        required: true
+      image:
+        description: "Bilddatei im Repo (z. B. videos/2026-12-12-mosquito-bite.jpg)"
+        required: true
+      account:
+        description: "YouTube-Konto aus accounts.yml"
+        default: bodyfromtheinside_yt
+
+permissions:
+  contents: read
+
+jobs:
+  thumbnail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Vorschaubild hochladen
+        env:
+          VIDEO_ID: ${{ inputs.video_id }}
+          IMAGE: ${{ inputs.image }}
+          ACCOUNT: ${{ inputs.account }}
+          # Jedes YouTube-Secret einzeln; bei einem neuen YouTube-Konto hier ergänzen.
+          # --- secrets:start ---
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          BODYFROMTHEINSIDE_YT_REFRESH_TOKEN: ${{ secrets.BODYFROMTHEINSIDE_YT_REFRESH_TOKEN }}
+          # --- secrets:end ---
+        run: python scripts/post.py --set-thumbnail "$VIDEO_ID" "$IMAGE" --account "$ACCOUNT"

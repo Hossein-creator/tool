@@ -14,6 +14,7 @@ doppelt gepostet wird.
 from __future__ import annotations
 
 import argparse
+import struct
 import datetime as dt
 import json
 import os
@@ -37,6 +38,9 @@ PLATFORMS = ("instagram", "tiktok", "youtube")
 MAX_ATTEMPTS = 3
 DEFAULT_MAX_DELAY_HOURS = 12
 POLL_SECONDS = 10
+COVER_EXTENSIONS = (".jpg", ".jpeg", ".png")
+COVER_MAX_BYTES = 2 * 1024 * 1024  # YouTube-Grenze für Vorschaubilder
+DEFAULT_REPO = "Hossein-creator/tool"  # für den öffentlichen raw-Link außerhalb von GitHub Actions
 POLL_TIMEOUT = 15 * 60
 
 ACCOUNT_ID = re.compile(r"^[a-z][a-z0-9_]{0,40}$")
@@ -110,6 +114,95 @@ def is_url(video: str) -> bool:
     return video.startswith(("http://", "https://"))
 
 
+# --------------------------------------------------------------------------
+# Cover / Vorschaubild
+# --------------------------------------------------------------------------
+
+def image_size(path: pathlib.Path) -> tuple[int, int] | None:
+    """(Breite, Höhe) einer JPG- oder PNG-Datei, ohne Zusatzbibliothek."""
+    with open(path, "rb") as f:
+        head = f.read(26)
+        if head[:8] == b"\x89PNG\r\n\x1a\n":
+            return struct.unpack(">II", head[16:24])
+        if head[:2] != b"\xff\xd8":
+            return None
+        f.seek(2)
+        while True:
+            byte = f.read(1)
+            while byte and byte != b"\xff":
+                byte = f.read(1)
+            while byte == b"\xff":
+                byte = f.read(1)
+            if not byte:
+                return None
+            marker = byte[0]
+            if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
+                continue
+            length = struct.unpack(">H", f.read(2))[0]
+            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                height, width = struct.unpack(">xHH", f.read(5))
+                return width, height
+            f.seek(length - 2, 1)
+
+
+def cover_path(post) -> str | None:
+    """Cover aus dem Feld 'cover', sonst automatisch videos/<id>.jpg|.jpeg|.png."""
+    if post.get("cover"):
+        return str(post["cover"])
+    for ext in COVER_EXTENSIONS:
+        candidate = f"videos/{post.get('id')}{ext}"
+        if (ROOT / candidate).is_file():
+            return candidate
+    return None
+
+
+def check_cover_file(path: pathlib.Path) -> list[str]:
+    """Fehler für eine lokale Cover-Datei (Format, Größe, 9:16)."""
+    if path.suffix.lower() not in COVER_EXTENSIONS:
+        return [f"Cover '{path.name}' muss .jpg oder .png sein"]
+    if not path.is_file():
+        return [f"Cover '{path}' nicht gefunden"]
+    errors = []
+    if path.stat().st_size > COVER_MAX_BYTES:
+        errors.append(f"Cover '{path.name}' ist größer als 2 MB (YouTube-Grenze)")
+    size = image_size(path)
+    if size is None:
+        errors.append(f"Cover '{path.name}' ist kein lesbares JPG/PNG")
+    else:
+        w, h = size
+        if abs(w * 16 - h * 9) > max(w, h) // 100:
+            errors.append(f"Cover '{path.name}' ist {w}x{h}, erwartet 9:16 (1080x1920)")
+    return errors
+
+
+def cover_bytes(post) -> tuple[bytes, str] | None:
+    """(Bilddaten, MIME-Typ) des Covers oder None."""
+    src = cover_path(post)
+    if not src:
+        return None
+    if is_url(src):
+        r = http.get(src, timeout=120)
+        if r.status_code != 200:
+            raise PostError(f"Cover konnte nicht geladen werden ({r.status_code}): {src}")
+        data = r.content
+    else:
+        data = (ROOT / src).read_bytes()
+    ext = pathlib.Path(urllib.parse.urlparse(src).path).suffix.lower()
+    return data, "image/png" if ext == ".png" else "image/jpeg"
+
+
+def cover_public_url(post) -> str | None:
+    """Öffentlicher Link aufs Cover (Instagram lädt es selbst herunter)."""
+    src = cover_path(post)
+    if not src:
+        return None
+    if is_url(src):
+        return src
+    repo = os.environ.get("GITHUB_REPOSITORY") or DEFAULT_REPO
+    ref = os.environ.get("GITHUB_SHA") or "main"
+    return f"https://raw.githubusercontent.com/{repo}/{ref}/{urllib.parse.quote(src)}"
+
+
 def validate(posts, tz, accounts: dict) -> list[str]:
     errors = validate_accounts(accounts)
     seen = set()
@@ -131,6 +224,11 @@ def validate(posts, tz, accounts: dict) -> list[str]:
             errors.append(f"{where}: 'video' fehlt")
         elif not is_url(str(video)) and not (ROOT / str(video)).is_file():
             errors.append(f"{where}: Videodatei '{video}' nicht gefunden")
+        cover = cover_path(p)
+        if cover and not is_url(cover):
+            errors += [f"{where}: {e}" for e in check_cover_file(ROOT / cover)]
+        elif cover and pathlib.Path(urllib.parse.urlparse(cover).path).suffix.lower() not in COVER_EXTENSIONS:
+            errors.append(f"{where}: Cover muss .jpg oder .png sein")
         try:
             parse_time(p.get("publish_at"), tz)
         except (TypeError, ValueError):
@@ -200,7 +298,10 @@ def secret(name: str) -> str | None:
     return os.environ.get(name) or None
 
 
-def workflow_missing_secrets(accounts: dict, path=WORKFLOW_FILE) -> list[str]:
+THUMBNAIL_WORKFLOW_FILE = ROOT / ".github" / "workflows" / "thumbnail.yml"
+
+
+def workflow_missing_secrets(accounts: dict, path=WORKFLOW_FILE, platforms=PLATFORMS) -> list[str]:
     """Secret-Namen, die ein Konto braucht, die der Workflow aber nicht übergibt."""
     try:
         text = path.read_text(encoding="utf-8")
@@ -209,7 +310,7 @@ def workflow_missing_secrets(accounts: dict, path=WORKFLOW_FILE) -> list[str]:
     passed = set(re.findall(r"^\s*([A-Z0-9_]+):\s*\$\{\{\s*secrets\.\1\s*\}\}", text, re.M))
     needed = []
     for aid, acc in accounts.items():
-        if isinstance(acc, dict) and acc.get("platform") in PLATFORMS:
+        if isinstance(acc, dict) and acc.get("platform") in platforms:
             for name in secret_names(aid, acc["platform"]).values():
                 if name not in passed and name not in needed:
                     needed.append(name)
@@ -299,8 +400,21 @@ def post_instagram(post, video_path: pathlib.Path, creds: dict) -> dict:
         "share_to_feed": "true" if opts.get("share_to_feed", True) else "false",
         "access_token": token,
     }
-    if "thumb_offset" in opts:
-        params["thumb_offset"] = str(int(opts["thumb_offset"]))
+    thumb = {}
+    cover = cover_public_url(post)
+    if cover:
+        try:
+            code = http.head(cover, allow_redirects=True, timeout=30).status_code
+        except requests.RequestException as e:
+            code = str(e)[:100]
+        if code == 200:
+            params["cover_url"] = cover
+            thumb = {"thumbnail": "done", "cover_url": cover}
+        else:
+            thumb = {"thumbnail": "failed", "thumbnail_error": f"Cover-Link nicht erreichbar ({code}): {cover}"}
+            print(f"  Hinweis: {thumb['thumbnail_error']}, nehme Bild aus dem Video")
+    if "cover_url" not in params:
+        params["thumb_offset"] = str(int(opts.get("thumb_offset", 0)))
     container = _graph_json(http.post(f"{base}/{uid}/media", data=params, timeout=60))
     cid = container["id"]
     upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ver}/{cid}"
@@ -336,7 +450,7 @@ def post_instagram(post, video_path: pathlib.Path, creds: dict) -> dict:
         link = _graph_json(http.get(f"{base}/{media_id}", params={"fields": "permalink", "access_token": token}, timeout=60)).get("permalink")
     except PostError:
         pass
-    return {"id": media_id, "url": link}
+    return {"id": media_id, "url": link, **thumb}
 
 
 # --------------------------------------------------------------------------
@@ -402,6 +516,7 @@ def post_tiktok(post, video_path: pathlib.Path, creds: dict) -> dict:
         else:
             raise PostError(f"TikTok: Sichtbarkeit '{privacy}' nicht erlaubt, möglich: {', '.join(allowed)}")
 
+    cover_ms = int(opts.get("cover_timestamp_ms", 0))
     size = video_path.stat().st_size
     chunk_size, count = tiktok_chunks(size)
     body = {
@@ -411,7 +526,9 @@ def post_tiktok(post, video_path: pathlib.Path, creds: dict) -> dict:
             "disable_duet": bool(opts.get("disable_duet", False)),
             "disable_stitch": bool(opts.get("disable_stitch", False)),
             "disable_comment": bool(opts.get("disable_comment", False)),
-            "video_cover_timestamp_ms": int(opts.get("cover_timestamp_ms", 1000)),
+            # Eigenes Bild erlaubt TikTok nicht, nur ein Bild aus dem Video.
+            # Unsere Videos zeigen das Cover bei 0 ms.
+            "video_cover_timestamp_ms": cover_ms,
         },
         "source_info": {
             "source": "FILE_UPLOAD",
@@ -454,7 +571,7 @@ def post_tiktok(post, video_path: pathlib.Path, creds: dict) -> dict:
         if status == "FAILED":
             raise PostError(f"TikTok: Veröffentlichung fehlgeschlagen: {st.get('fail_reason')}")
         time.sleep(POLL_SECONDS)
-    return {"id": publish_id, "status": status, "privacy": privacy}
+    return {"id": publish_id, "status": status, "privacy": privacy, "thumbnail": "done", "cover_timestamp_ms": cover_ms}
 
 
 # --------------------------------------------------------------------------
@@ -518,7 +635,33 @@ def post_youtube(post, video_path: pathlib.Path, creds: dict) -> dict:
     if r.status_code not in (200, 201):
         raise PostError(f"YouTube: Upload fehlgeschlagen ({r.status_code}): {r.text[:300]}")
     vid = r.json()["id"]
-    return {"id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": r.json().get("status", {}).get("privacyStatus")}
+    result = {"id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": r.json().get("status", {}).get("privacyStatus")}
+    # Das Video ist oben. Ein Fehler beim Vorschaubild darf den Post nicht
+    # scheitern lassen, sonst würde es beim nächsten Lauf doppelt hochgeladen.
+    try:
+        cover = cover_bytes(post)
+        if cover:
+            youtube_set_thumbnail(token, vid, *cover)
+            result["thumbnail"] = "done"
+    except Exception as e:  # noqa: BLE001
+        result.update(thumbnail="failed", thumbnail_error=str(e)[:500])
+        print(f"  Hinweis: YouTube-Vorschaubild nicht gesetzt: {e}")
+    return result
+
+
+def youtube_set_thumbnail(token: str, video_id: str, data: bytes, mime: str) -> None:
+    r = http.post(
+        "https://www.googleapis.com/upload/youtube/v3/thumbnails/set",
+        params={"videoId": video_id, "uploadType": "media"},
+        headers={"Authorization": f"Bearer {token}", "Content-Type": mime, "Content-Length": str(len(data))},
+        data=data,
+        timeout=120,
+    )
+    if r.status_code != 200:
+        hint = ""
+        if r.status_code == 403:
+            hint = " (Kanal unter youtube.com/verify per Telefon bestätigen)"
+        raise PostError(f"YouTube-Vorschaubild ({r.status_code}){hint}: {r.text[:300]}")
 
 
 UPLOADERS = {"instagram": post_instagram, "tiktok": post_tiktok, "youtube": post_youtube}
@@ -611,24 +754,62 @@ def show_accounts() -> int:
     return 1 if errors else 0
 
 
+def set_thumbnail(video_id: str, image: str, account: str | None = None) -> int:
+    """Vorschaubild eines schon hochgeladenen YouTube-Videos setzen."""
+    accounts = load_accounts()
+    yt = [a for a, acc in accounts.items() if isinstance(acc, dict) and acc.get("platform") == "youtube"]
+    if account is None and len(yt) == 1:
+        account = yt[0]
+    if account not in yt:
+        print(f"YouTube-Konto angeben mit --account, möglich: {', '.join(yt) or '(keins)'}")
+        return 1
+    path = pathlib.Path(image)
+    if not path.is_absolute():
+        path = ROOT / path
+    errors = check_cover_file(path)
+    if errors:
+        print("\n".join(f"Fehler: {e}" for e in errors))
+        return 1
+    creds, missing = credentials(account, "youtube")
+    if missing:
+        print(f"Secrets fehlen: {', '.join(missing)} (läuft nur in GitHub Actions)")
+        return 1
+    data = path.read_bytes()
+    mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
+    try:
+        youtube_set_thumbnail(youtube_access_token(creds), video_id, data, mime)
+    except PostError as e:
+        print(f"[fehler] {video_id}: {e}")
+        return 1
+    print(f"[fertig] Vorschaubild gesetzt: https://youtube.com/shorts/{video_id} ← {image}")
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true", help="nur schedule.yml und accounts.yml prüfen")
     ap.add_argument("--accounts", action="store_true", help="Konten und fehlende Secrets anzeigen")
     ap.add_argument("--dry-run", action="store_true", help="nichts posten, nur anzeigen")
+    ap.add_argument("--set-thumbnail", nargs=2, metavar=("VIDEO_ID", "BILD"),
+                    help="Vorschaubild eines schon geposteten YouTube-Videos setzen")
+    ap.add_argument("--account", help="YouTube-Konto für --set-thumbnail (bei nur einem Konto unnötig)")
     ap.add_argument("--now", help="Zeitpunkt simulieren, z. B. '2026-12-15 18:05' (Zeitzone aus schedule.yml)")
     args = ap.parse_args(argv)
 
     if args.accounts:
         return show_accounts()
 
+    if args.set_thumbnail:
+        return set_thumbnail(*args.set_thumbnail, account=args.account)
+
     if args.check:
         tz, _, posts = load_schedule()
         accounts = load_accounts()
         errors = validate(posts, tz, accounts)
         if not errors:
-            errors += [f"Secret {n} fehlt in .github/workflows/post.yml (Zeile '{n}: ${{{{ secrets.{n} }}}}' ergänzen)"
-                       for n in workflow_missing_secrets(accounts)]
+            for wf, platforms in ((WORKFLOW_FILE, PLATFORMS), (THUMBNAIL_WORKFLOW_FILE, ("youtube",))):
+                errors += [f"Secret {n} fehlt in .github/workflows/{wf.name} (Zeile '{n}: ${{{{ secrets.{n} }}}}' ergänzen)"
+                           for n in workflow_missing_secrets(accounts, wf, platforms)]
         for e in errors:
             print(f"Fehler: {e}")
         if not errors:

@@ -105,6 +105,7 @@ posts:
 #  - id: 2026-12-15-herz               # eindeutiger Name, nie doppelt
 #    video: https://raw.githubusercontent.com/Hossein-creator/<video-repo>/main/2026-12/2026-12-15-herz.mp4
 #    # oder eine Datei in diesem Repo: videos/2026-12-15-herz.mp4
+#    # cover: videos/2026-12-15-herz.jpg   # Vorschaubild; ohne Angabe automatisch videos/<id>.jpg
 #    publish_at: "2026-12-15 18:00"         # Uhrzeit in Europe/Berlin
 #    accounts: [bodyfromtheinside_ig, bodyfromtheinside_tt, bodyfromtheinside_yt]   # Namen aus accounts.yml
 #    caption: |
@@ -117,8 +118,8 @@ posts:
 #    # Optionen pro Plattform gelten für alle Konten dieser Plattform:
 #    tiktok:
 #      privacy: PUBLIC_TO_EVERYONE   # vor dem TikTok-App-Audit wird automatisch privat gepostet
-#      cover_timestamp_ms: 0     # Vorschaubild = Bild bei Millisekunde 0 (Standard: 1000)
+#      cover_timestamp_ms: 0     # Vorschaubild = Bild bei Millisekunde 0 (Standard: 0)
 #    instagram:
 #      share_to_feed: true
-#      thumb_offset: 0           # Vorschaubild = Bild bei Millisekunde 0
+#      thumb_offset: 0           # nur ohne Cover-Bild: Bild bei Millisekunde 0 (Standard)
 #    # enabled: false            # Post vorübergehend pausieren

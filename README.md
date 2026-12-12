@@ -166,6 +166,26 @@ jederzeit ändern, löschen oder mit `enabled: false` pausieren.
 Für verschiedene Konten mit unterschiedlichen Captions (z. B. deutsch und englisch)
 einfach zwei Einträge mit eigener `id` anlegen.
 
+### Vorschaubild (Cover)
+
+Liegt neben dem Video ein Bild `videos/<id>.jpg` (oder `.png`), wird es automatisch als
+Vorschaubild benutzt. Ein anderes Bild gibst du mit `cover: videos/bild.jpg` an.
+Format: JPG oder PNG, 9:16 (1080x1920), unter 2 MB. `--check` prüft das.
+
+| Plattform | Was passiert |
+|---|---|
+| YouTube | Bild wird nach dem Upload als Vorschaubild gesetzt. Der Kanal muss dafür unter [youtube.com/verify](https://www.youtube.com/verify) per Telefon bestätigt sein. |
+| Instagram | Bild wird als Reel-Cover mitgeschickt (öffentlicher Link aus diesem Repo). Ohne Bild: Bild aus dem Video bei `instagram.thumb_offset` (Standard 0 ms). |
+| TikTok | Eigene Bilder erlaubt TikTok nicht. Es nimmt das Bild aus dem Video bei `tiktok.cover_timestamp_ms` (Standard 0 ms, dort ist unser Cover). |
+
+Klappt das Vorschaubild nicht, bleibt der Post trotzdem gepostet. In `state/posted.json`
+steht dann `"thumbnail": "failed"` mit `"thumbnail_error"`.
+
+**Für schon gepostete YouTube-Videos:** Actions → **YouTube-Vorschaubild setzen** →
+**Run workflow** → Video-ID (z. B. `piU4u2PtT3M`) und Bilddatei (z. B.
+`videos/2026-12-12-mosquito-bite.jpg`) eintragen. Instagram und TikTok erlauben kein
+nachträgliches Ändern über die Schnittstelle.
+
 Lokal prüfen:
 
 ```bash
