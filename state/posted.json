@@ -42,20 +42,31 @@
   },
   "2026-12-12-mosquito-bite-tt": {
     "bodyfromtheinside_tt": {
-      "at": "2026-12-12T12:22:30+00:00",
-      "attempts": 1,
-      "id": "v_inbox_file~v2.7718391688804272150",
+      "at": "2026-12-12T13:00:18+00:00",
+      "attempts": 2,
+      "id": "v_inbox_file~v2.7718401589110851606",
       "mode": "draft",
-      "status": "SEND_TO_USER_INBOX",
+      "status": "PROCESSING_UPLOAD",
       "thumbnail": "in der App wählen (erstes Bild)"
     }
   },
   "2026-12-12-splinter": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-12T13:25:05+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/62d494bdbc575a3ee6f5cd448451a61483e84424/videos/2026-12-12-splinter.jpg",
+      "id": "18104136812444585",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg2Z94dBIA_/"
+    },
     "bodyfromtheinside_tt": {
-      "at": "2026-12-12T11:03:16+00:00",
-      "attempts": 2,
-      "error": "TikTok: Token konnte nicht erneuert werden: Refresh token is invalid or expired.",
-      "status": "retry"
+      "at": "2026-12-12T13:15:25+00:00",
+      "attempts": 3,
+      "id": "v_inbox_file~v2.7718405429193213974",
+      "mode": "draft",
+      "status": "SEND_TO_USER_INBOX",
+      "thumbnail": "in der App wählen (erstes Bild)"
     },
     "bodyfromtheinside_yt": {
       "at": "2026-12-12T11:02:36+00:00",
