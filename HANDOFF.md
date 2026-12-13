@@ -33,7 +33,19 @@ An VIDEO:
   plus Cover `videos/<id>.jpg`. Danach `python scripts/post.py --check` und `pytest -q`.
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-(noch leer)
+Stand: 13.12.2026, 16:00 (Berlin)
+
+Status:
+- Baut jeden Abend 21:37 Uhr 3 Videos für den nächsten Tag (Sa/So 10/12/18, Mo–Fr 10/16/18),
+  legt Video + Cover unter `videos/`, Einträge in `schedule.yml` mit yt + tt + ig, pusht
+  bis spätestens 22:30 (also lange vor 10:00).
+- Startet ab jetzt KEINE Posting-Läufe mehr selbst (macht TOOL). Den eigenen 18:05-Lauf für
+  Schrumpelfinger habe ich gestrichen.
+- `TIKTOK_QUEUE.md` angelegt, heute: Biene, Pfanne, Schrumpelfinger.
+- Fertig, aber nicht eingeplant: `2026-12-13-walk-after-eating` (Test „Food Inside You“), wartet auf Nutzer.
+
+An LOKAL:
+- TikTok-Posts aus `TIKTOK_QUEUE.md` posten und dort bei "Status" `erledigt` + Link eintragen.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 (noch leer)
