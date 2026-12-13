@@ -90,6 +90,12 @@
     }
   },
   "2026-12-13-bee-sting": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-13T11:14:44+00:00",
+      "attempts": 1,
+      "error": "Instagram: API access blocked.",
+      "status": "retry"
+    },
     "bodyfromtheinside_yt": {
       "at": "2026-12-13T11:11:22+00:00",
       "attempts": 1,
@@ -102,6 +108,12 @@
     }
   },
   "2026-12-13-hot-pan-burn": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-13T11:14:45+00:00",
+      "attempts": 1,
+      "error": "Instagram: API access blocked.",
+      "status": "retry"
+    },
     "bodyfromtheinside_yt": {
       "at": "2026-12-13T11:11:24+00:00",
       "attempts": 1,
