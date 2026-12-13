@@ -63,8 +63,8 @@ Status:
   erledigt: piU4u2PtT3M (Mücke), _VpmW2lCa8c (Splitter), YhMBoYK2qmQ (Biene), EudE4eU3Qcw (Pfanne).
   nicht möglich: xBlTJhSDX1I (Gänsehaut) – YouTube bietet das Cover nicht als Frame an.
   offen: Schrumpelfinger und Walk After Eating (erst wenn auf YouTube online).
-- TikTok (Studio): Biene und Pfanne gepostet, Schrumpelfinger für 18:00 geplant (Links in TIKTOK_QUEUE.md).
-  offen: Walk After Eating (19:00).
+- TikTok (Studio): Biene und Pfanne gepostet, Schrumpelfinger 18:00 und Walk After Eating 19:00
+  in TikTok eingeplant (Links in TIKTOK_QUEUE.md). TikTok-Queue ist leer.
 - Mücke 2x als Entwurf in der TikTok-App: in TikTok Studio sind 0 Entwürfe sichtbar; die
   Inbox-Entwürfe liegen nur in der App und löscht der Nutzer selbst.
 

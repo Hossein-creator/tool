@@ -62,7 +62,7 @@ Doctors even use this as a nerve test. Which body reaction should be next? Comme
 - Zeit: 2026-12-13 19:00 (Berlin)
 - Video: `videos/2026-12-13-walk-after-eating.mp4`
 - Cover: `videos/2026-12-13-walk-after-eating.jpg` (in TikTok Studio als Titelbild hochladen)
-- Status: offen
+- Status: erledigt, in TikTok geplant für 13.12. 19:00 https://www.tiktok.com/@bodyfromtheinside/video/7718804909511970071
 - Beschreibung:
 
 ```
