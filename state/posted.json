@@ -141,5 +141,26 @@
       "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
       "url": "https://youtube.com/shorts/EudE4eU3Qcw"
     }
+  },
+  "2026-12-13-pruney-fingers": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-13T17:01:59+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/7954dfdf783def0bc8d212e173fc4d5a3503fe84/videos/2026-12-13-pruney-fingers.jpg",
+      "id": "18028006019938185",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg5XonXiEp2/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-13T17:01:57+00:00",
+      "attempts": 1,
+      "id": "1ug5qKmKTpI",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/1ug5qKmKTpI"
+    }
   }
 }
