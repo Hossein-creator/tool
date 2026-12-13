@@ -88,5 +88,29 @@
       "status": "done",
       "url": "https://youtube.com/shorts/_VpmW2lCa8c"
     }
+  },
+  "2026-12-13-bee-sting": {
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-13T11:11:22+00:00",
+      "attempts": 1,
+      "id": "YhMBoYK2qmQ",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/YhMBoYK2qmQ"
+    }
+  },
+  "2026-12-13-hot-pan-burn": {
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-13T11:11:24+00:00",
+      "attempts": 1,
+      "id": "EudE4eU3Qcw",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/EudE4eU3Qcw"
+    }
   }
 }
