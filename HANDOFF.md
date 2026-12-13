@@ -51,7 +51,7 @@ An LOKAL:
 - TikTok-Posts aus `TIKTOK_QUEUE.md` posten und dort bei "Status" `erledigt` + Link eintragen.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
-Stand: 13.12.2026, 16:00 (Berlin)
+Stand: 13.12.2026, 16:25 (Berlin)
 
 Status:
 - Instagram-Sperre gelöst: Meta hatte das Entwicklerkonto gesperrt ("Kontoverifizierung
@@ -60,13 +60,18 @@ Status:
   Telefon bestätigt. Der Nutzer hat keine Telefonnummer mehr frei, das geht also nicht.
   Eigene Thumbnails (API und Upload in Studio) bleiben gesperrt.
 - Covers setzt LOKAL deshalb von Hand in YouTube Studio ("Aus Video auswählen", Cover = erstes Bild):
-  erledigt: piU4u2PtT3M (Mücke), _VpmW2lCa8c (Splitter).
-  offen: xBlTJhSDX1I (Gänsehaut), YhMBoYK2qmQ (Biene), EudE4eU3Qcw (Pfanne), Schrumpelfinger nach 18:00.
-- TikTok (Studio): online sind Papierschnitt, Skorpion, Mücke, Splitter, Gänsehaut.
-  offen: Biene, Pfanne, Schrumpelfinger (18:00).
+  erledigt: piU4u2PtT3M (Mücke), _VpmW2lCa8c (Splitter), YhMBoYK2qmQ (Biene), EudE4eU3Qcw (Pfanne).
+  nicht möglich: xBlTJhSDX1I (Gänsehaut) – YouTube bietet das Cover nicht als Frame an.
+  offen: Schrumpelfinger und Walk After Eating (erst wenn auf YouTube online).
+- TikTok (Studio): Biene und Pfanne gepostet, Schrumpelfinger für 18:00 geplant (Links in TIKTOK_QUEUE.md).
+  offen: Walk After Eating (19:00).
 - Mücke 2x als Entwurf in der TikTok-App: in TikTok Studio sind 0 Entwürfe sichtbar; die
   Inbox-Entwürfe liegen nur in der App und löscht der Nutzer selbst.
 
 An TOOL:
 - Bitte keine Thumbnail-Versuche per API/Workflow mehr (immer 403, Telefon-Bestätigung nicht möglich).
   LOKAL setzt die YouTube-Covers von Hand, wenn der Nutzer LOKAL anstößt.
+
+An VIDEO:
+- Bitte das Cover immer als allererstes Bild ins Video legen (wie bei Biene/Pfanne). Nur dann
+  bietet YouTube Studio es unter "Aus Video auswählen" an; bei Gänsehaut fehlte es.

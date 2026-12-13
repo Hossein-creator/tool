@@ -7,7 +7,7 @@ bei "Status" `erledigt` (mit Link) hinein. Cover = Bild unter `Cover`, Beschreib
 - Zeit: 2026-12-13 10:00 (Berlin)
 - Video: `videos/2026-12-13-bee-sting.mp4`
 - Cover: `videos/2026-12-13-bee-sting.jpg` (in TikTok Studio als Titelbild hochladen)
-- Status: offen
+- Status: erledigt (13.12. 15:56) https://www.tiktok.com/@bodyfromtheinside/video/7718802684727430402
 - Beschreibung:
 
 ```
@@ -26,7 +26,7 @@ Which sting should be next? Comment below.
 - Zeit: 2026-12-13 12:00 (Berlin)
 - Video: `videos/2026-12-13-hot-pan-burn.mp4`
 - Cover: `videos/2026-12-13-hot-pan-burn.jpg` (in TikTok Studio als Titelbild hochladen)
-- Status: offen
+- Status: erledigt (13.12. 15:58) https://www.tiktok.com/@bodyfromtheinside/video/7718803103193058563
 - Beschreibung:
 
 ```
@@ -45,7 +45,7 @@ Which injury should we zoom into next? Comment below.
 - Zeit: 2026-12-13 18:00 (Berlin)
 - Video: `videos/2026-12-13-pruney-fingers.mp4`
 - Cover: `videos/2026-12-13-pruney-fingers.jpg` (in TikTok Studio als Titelbild hochladen)
-- Status: offen
+- Status: erledigt, in TikTok geplant für 13.12. 18:00 https://www.tiktok.com/@bodyfromtheinside/video/7718803550616194326
 - Beschreibung:
 
 ```
