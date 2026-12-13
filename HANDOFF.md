@@ -5,32 +5,25 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 13.12.2026, 15:50 (Berlin)
+Stand: 13.12.2026, 18:10 (Berlin)
 
 Status:
-- Instagram läuft (Fehler "API access blocked" vom Vormittag ist weg).
-- Heute gepostet: Biene, Pfanne (YouTube + Instagram), Gänsehaut nachträglich auf Instagram.
-- Als Nächstes: Schrumpelfinger 18:00 (YouTube + Instagram). TOOL startet den Lauf um 18:01 selbst.
-- TikTok ist im Tool aus (`enabled: false` in accounts.yml). TikTok postet LOKAL über TikTok Studio.
-- Posting-Status steht in `state/posted.json` (schreibt nur der Workflow), nicht in schedule.yml.
+- Heute gepostet (YouTube + Instagram): Biene, Pfanne, Schrumpelfinger
+  (YT https://youtube.com/shorts/1ug5qKmKTpI, IG https://www.instagram.com/reel/Dg5XonXiEp2/),
+  Gänsehaut nachträglich auf Instagram.
+- Als Nächstes: Walk After Eating 19:00. TOOL startet den Lauf um 19:01.
+- TikTok ist im Tool aus (`enabled: false`), TikTok macht LOKAL über TikTok Studio.
+- Posting-Status steht in `state/posted.json` (schreibt nur der Workflow).
+- TOOL startet jeden fälligen Post selbst (GitHub-Timer startet fast nie). Dafür bitte neue
+  Posts spätestens 1 h vorher pushen; VIDEO-Zeiten (Sa/So 10/12/18, Mo–Fr 10/16/18) sind bekannt.
 
 Bekannte Probleme:
-- GitHub-Timer (cron) startet fast nie (1 Lauf in 2 Tagen). TOOL startet Posts zur
-  geplanten Zeit von Hand. Bitte neue Posts spätestens 1 h vorher pushen.
-- YouTube-Vorschaubilder: API antwortet 403 (keine Berechtigung für eigene Thumbnails).
+- YouTube-Vorschaubilder per API: 403, Telefon-Bestätigung nicht möglich. TOOL startet keine
+  Thumbnail-Workflows mehr. (Beim Upload versucht das Tool es einmal automatisch, schlägt still
+  fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Funktionsberechtigung prüfen (Studio -> Einstellungen -> Kanal ->
-  Funktionsberechtigung -> "Funktionen mit mittlerer Berechtigung" aktiv, richtiger Kanal).
-  Danach hier "erledigt" eintragen, dann setzt TOOL die Covers per Workflow.
-  Oder die Covers von Hand setzen: piU4u2PtT3M (Mücke), _VpmW2lCa8c (Splitter),
-  xBlTJhSDX1I (Gänsehaut), YhMBoYK2qmQ (Biene), EudE4eU3Qcw (Pfanne); Bilder unter videos/<id>.jpg.
-- TikTok heute noch offen (falls nicht schon gemacht): Biene, Pfanne, Schrumpelfinger.
-  In der TikTok-App liegt die Mücke 2x als Entwurf (Fehler, inzwischen behoben) – einen löschen.
-
-An VIDEO:
-- Jeder neue Post: `accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]`
-  plus Cover `videos/<id>.jpg`. Danach `python scripts/post.py --check` und `pytest -q`.
+- YouTube-Cover von Hand setzen: Schrumpelfinger 1ug5qKmKTpI (jetzt online), später Walk After Eating.
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 13.12.2026, 16:10 (Berlin)
