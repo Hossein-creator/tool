@@ -162,5 +162,26 @@
       "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
       "url": "https://youtube.com/shorts/1ug5qKmKTpI"
     }
+  },
+  "2026-12-13-walk-after-eating": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-13T18:01:47+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/fbd4f0d6f9beec927e63c1570c67995422eb045c/videos/2026-12-13-walk-after-eating.jpg",
+      "id": "18119995097335934",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg5ebO_hLKn/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-13T18:01:45+00:00",
+      "attempts": 1,
+      "id": "z7Hds6v9-Fg",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/z7Hds6v9-Fg"
+    }
   }
 }
