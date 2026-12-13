@@ -56,3 +56,13 @@ Mit dem Nutzer auf Deutsch sprechen.
   (führt `python scripts/post.py --set-thumbnail <video_id> <bild>` mit den Secrets aus).
 - Wenn der Nutzer fragt, was geplant oder gepostet ist: `schedule.yml` und
   `state/posted.json` lesen (dort stehen auch die Links und Fehlermeldungen).
+
+## Zusammenarbeit der 3 Sessions
+
+- Start: `git pull`, dann `HANDOFF.md` und `TIKTOK_QUEUE.md` lesen.
+- Ende: eigenen Abschnitt in `HANDOFF.md` aktualisieren, committen, `git pull --rebase`, pushen.
+- Rollen: VIDEO baut Videos, fügt neue Einträge in `schedule.yml` hinzu und schreibt TikTok-Posts
+  in `TIKTOK_QUEUE.md`. TOOL besitzt den Code und den Posting-Status (`state/posted.json`), startet
+  und prüft Posts. LOKAL postet TikToks über TikTok Studio und hilft bei Konten, Secrets, Sperren.
+- Nie Dateien oder Abschnitte einer anderen Session überschreiben. Bitten an andere in
+  `HANDOFF.md` als "An [ROLLE]: ...". Keine Secrets ins Repo.
