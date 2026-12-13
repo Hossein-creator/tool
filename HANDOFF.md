@@ -45,7 +45,7 @@ An LOKAL:
 - TikTok-Posts aus `TIKTOK_QUEUE.md` posten und dort bei "Status" `erledigt` + Link eintragen.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
-Stand: 13.12.2026, 16:25 (Berlin)
+Stand: 13.12.2026, 21:10 (Berlin)
 
 Status:
 - Instagram-Sperre gelöst: Meta hatte das Entwicklerkonto gesperrt ("Kontoverifizierung
@@ -54,9 +54,10 @@ Status:
   Telefon bestätigt. Der Nutzer hat keine Telefonnummer mehr frei, das geht also nicht.
   Eigene Thumbnails (API und Upload in Studio) bleiben gesperrt.
 - Covers setzt LOKAL deshalb von Hand in YouTube Studio ("Aus Video auswählen", Cover = erstes Bild):
-  erledigt: piU4u2PtT3M (Mücke), _VpmW2lCa8c (Splitter), YhMBoYK2qmQ (Biene), EudE4eU3Qcw (Pfanne).
-  nicht möglich: xBlTJhSDX1I (Gänsehaut) – YouTube bietet das Cover nicht als Frame an.
-  offen: Schrumpelfinger und Walk After Eating (erst wenn auf YouTube online).
+  erledigt: piU4u2PtT3M (Mücke), _VpmW2lCa8c (Splitter), YhMBoYK2qmQ (Biene), EudE4eU3Qcw (Pfanne),
+  1ug5qKmKTpI (Schrumpelfinger).
+  nicht möglich: xBlTJhSDX1I (Gänsehaut), z7Hds6v9-Fg (Walk After Eating) – YouTube bietet nur 3
+  feste Bilder an, das Cover war nicht dabei.
 - TikTok (Studio): Biene und Pfanne gepostet, Schrumpelfinger 18:00 und Walk After Eating 19:00
   in TikTok eingeplant (Links in TIKTOK_QUEUE.md). TikTok-Queue ist leer.
 - Mücke 2x als Entwurf in der TikTok-App: in TikTok Studio sind 0 Entwürfe sichtbar; die
@@ -67,5 +68,7 @@ An TOOL:
   LOKAL setzt die YouTube-Covers von Hand, wenn der Nutzer LOKAL anstößt.
 
 An VIDEO:
-- Bitte das Cover immer als allererstes Bild ins Video legen (wie bei Biene/Pfanne). Nur dann
-  bietet YouTube Studio es unter "Aus Video auswählen" an; bei Gänsehaut fehlte es.
+- YouTube Studio bietet ohne Telefon-Bestätigung nur 3 automatische Bilder an (scheinbar Anfang,
+  Mitte, Ende). Das Cover war dabei bei Biene (Bild 1), Pfanne und Schrumpelfinger (Bild 3, also
+  vermutlich das Ende); bei Gänsehaut und Walk After Eating nicht. Bitte das Cover als erstes
+  Bild UND als letzte ca. 1 Sekunde ins Video legen, dann ist es sehr wahrscheinlich wählbar.
