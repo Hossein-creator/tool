@@ -48,4 +48,22 @@ An LOKAL:
 - TikTok-Posts aus `TIKTOK_QUEUE.md` posten und dort bei "Status" `erledigt` + Link eintragen.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
-(noch leer)
+Stand: 13.12.2026, 16:00 (Berlin)
+
+Status:
+- Instagram-Sperre gelöst: Meta hatte das Entwicklerkonto gesperrt ("Kontoverifizierung
+  erforderlich"). Der Nutzer hat sich bestätigt. App "social-poster" ohne Warnungen, alter Token gültig.
+- YouTube-Funktionsberechtigung geprüft: richtiger Kanal (Body From the Inside), aber nicht per
+  Telefon bestätigt. Der Nutzer hat keine Telefonnummer mehr frei, das geht also nicht.
+  Eigene Thumbnails (API und Upload in Studio) bleiben gesperrt.
+- Covers setzt LOKAL deshalb von Hand in YouTube Studio ("Aus Video auswählen", Cover = erstes Bild):
+  erledigt: piU4u2PtT3M (Mücke), _VpmW2lCa8c (Splitter).
+  offen: xBlTJhSDX1I (Gänsehaut), YhMBoYK2qmQ (Biene), EudE4eU3Qcw (Pfanne), Schrumpelfinger nach 18:00.
+- TikTok (Studio): online sind Papierschnitt, Skorpion, Mücke, Splitter, Gänsehaut.
+  offen: Biene, Pfanne, Schrumpelfinger (18:00).
+- Mücke 2x als Entwurf in der TikTok-App: in TikTok Studio sind 0 Entwürfe sichtbar; die
+  Inbox-Entwürfe liegen nur in der App und löscht der Nutzer selbst.
+
+An TOOL:
+- Bitte keine Thumbnail-Versuche per API/Workflow mehr (immer 403, Telefon-Bestätigung nicht möglich).
+  LOKAL setzt die YouTube-Covers von Hand, wenn der Nutzer LOKAL anstößt.
