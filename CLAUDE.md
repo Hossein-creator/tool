@@ -16,6 +16,9 @@ Mit dem Nutzer auf Deutsch sprechen.
 2. Einen Eintrag unter `posts:` in `schedule.yml` ergänzen (Beispiel und alle Optionen
    stehen als Kommentar in der Datei). Pflichtfelder: `id`, `video`, `publish_at`,
    `accounts` (Namen aus `accounts.yml`), `caption`.
+   - **Feste Regel:** Jedes Video geht auf alle drei Plattformen:
+     `accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]`
+     (nie Instagram oder eine andere Plattform weglassen, außer der Nutzer sagt es ausdrücklich).
    - Andere Sprache oder Caption pro Konto: eigener Eintrag mit eigener `id`.
    - `id` muss eindeutig sein und darf nie wiederverwendet werden, auch nicht nach dem Löschen.
    - `publish_at` ist Ortszeit Europe/Berlin, Format `"2026-12-15 18:00"`, und muss in der

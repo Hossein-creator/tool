@@ -120,11 +120,34 @@ posts:
       thumb_offset: 0
     tiktok:
       cover_timestamp_ms: 0
+  - id: 2026-12-12-goosebumps-ig
+    cover: videos/2026-12-12-goosebumps.jpg
+    video: videos/2026-12-12-goosebumps.mp4
+    publish_at: "2026-12-13 12:15"
+    accounts: [bodyfromtheinside_ig]
+    caption: |
+      Goosebumps are your body trying to grow a fur coat you don't have. We zoomed in x500 to see what happens inside your skin when it gets cold.
+
+      Stage 1, cold alarm: cold air hits your skin, tiny cold sensors fire and the alarm runs up to your brain. Your brain sends a signal straight back down. Stage 2, muscles pull: you have about 5 million hairs, and most of them have a tiny muscle called the arrector pili. In about 1 second they all pull tight. Stage 3, goosebumps: the hairs stand up and push the skin into little bumps. In 1872 Charles Darwin wrote that furry animals do this to trap a layer of warm air. Stage 4, relax: warm up and the muscles let go.
+
+      Fun fact: fear and a song you love can trigger goosebumps too, because adrenaline sends the same signal.
+
+      Which body reaction should we zoom into next? Comment below.
+
+      #goosebumps #humanbody #skin #biology #science
+    youtube:
+      title: "Why Your Skin Gets Goosebumps (Inside View) #shorts"
+      privacy: public
+      tags: [goosebumps, why do we get goosebumps, arrector pili, human body, skin, what happens inside your body, biology, science shorts]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
   - id: 2026-12-13-bee-sting
     video: videos/2026-12-13-bee-sting.mp4
     cover: videos/2026-12-13-bee-sting.jpg
     publish_at: "2026-12-13 10:00"
-    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
     caption: |
       Don't swat it. A honeybee leaves its stinger behind, and it keeps working without the bee. We zoomed in x500 to see what happens inside your skin.
 
@@ -147,7 +170,7 @@ posts:
     video: videos/2026-12-13-hot-pan-burn.mp4
     cover: videos/2026-12-13-hot-pan-burn.jpg
     publish_at: "2026-12-13 12:00"
-    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
     caption: |
       You touch a hot pan for 1 second. Here's what happens under your skin, zoomed in x400.
 
@@ -170,7 +193,7 @@ posts:
     video: videos/2026-12-13-pruney-fingers.mp4
     cover: videos/2026-12-13-pruney-fingers.jpg
     publish_at: "2026-12-13 18:00"
-    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt]
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
     caption: |
       Pruney fingers in the bath are not soggy skin. It's your nerves. We zoomed in x500 to see what happens.
 
