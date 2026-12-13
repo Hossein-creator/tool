@@ -1,80 +1,60 @@
-# TIKTOK_QUEUE – TikTok-Posts für LOKAL (TikTok Studio)
 
-VIDEO trägt neue Videos hier ein. LOKAL postet sie über TikTok Studio und schreibt dann
-bei "Status" `erledigt` (mit Link) hinein. Cover = Bild unter `Cover`, Beschreibung genau so übernehmen.
 
-## 2026-12-13-bee-sting
-- Zeit: 2026-12-13 10:00 (Berlin)
-- Video: `videos/2026-12-13-bee-sting.mp4`
-- Cover: `videos/2026-12-13-bee-sting.jpg` (in TikTok Studio als Titelbild hochladen)
-- Status: erledigt (13.12. 15:56) https://www.tiktok.com/@bodyfromtheinside/video/7718802684727430402
+## 2026-12-14-jellyfish-sting
+- Zeit: 2026-12-14 10:00 (Berlin)
+- Video: `videos/2026-12-14-jellyfish-sting.mp4`
+- Cover: `videos/2026-12-14-jellyfish-sting.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
 - Beschreibung:
 
 ```
-Don't swat it. A honeybee leaves its stinger behind, and it keeps working without the bee. We zoomed in x500 to see what happens inside your skin.
+Something brushed your arm in the sea, and now it burns. We zoomed in x500 to see what a jellyfish sting does inside your skin.
 
-Stage 1, stinger stuck: a honeybee stinger has about 10 tiny barbs, so it hooks into your skin and stays. The venom sac keeps pumping for up to 60 seconds. Stage 2, pain alarm: about 50% of bee venom is melittin. It punches holes in your cells and fires your pain nerves, and the signal runs up to your brain. Stage 3, red and swollen: mast cells dump histamine, so the spot turns red and puffs up. Stage 4, healing: within 1 or 2 days your body clears the venom and the swelling goes down.
+Stage 1, tentacle touch: 1 tentacle can carry thousands of stinging cells. Each one is a tiny capsule with a coiled thread inside. Stage 2, harpoons fire: touch one and the thread shoots out in about 700 nanoseconds. A 2006 study in Heidelberg, Germany measured over 5 million g. The barbed thread pierces your skin and pumps in venom. Stage 3, burning welts: pain nerves fire, mast cells dump histamine, and red welts pop up in lines where the tentacle lay. Stage 4, healing: over hours to days your body breaks the venom down and the welts fade.
 
-First aid: scrape the stinger out fast with a fingernail or card, cool the spot, and call for help right away if you can't breathe, your face swells, or you feel faint.
+First aid: rinse with sea water, not fresh water. Pick off tentacles with tweezers. Then soak in hot water, about 45 °C, for 30 minutes. Call for help right away if you can't breathe or feel faint.
 
-Which sting should be next? Comment below.
+Which sea creature should be next? Comment below.
 
-#beesting #firstaid #humanbody #biology #science
+#jellyfish #firstaid #humanbody #biology #science
 ```
 
-## 2026-12-13-hot-pan-burn
-- Zeit: 2026-12-13 12:00 (Berlin)
-- Video: `videos/2026-12-13-hot-pan-burn.mp4`
-- Cover: `videos/2026-12-13-hot-pan-burn.jpg` (in TikTok Studio als Titelbild hochladen)
-- Status: erledigt (13.12. 15:58) https://www.tiktok.com/@bodyfromtheinside/video/7718803103193058563
+## 2026-12-14-bruise
+- Zeit: 2026-12-14 16:00 (Berlin)
+- Video: `videos/2026-12-14-bruise.mp4`
+- Cover: `videos/2026-12-14-bruise.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
 - Beschreibung:
 
 ```
-You touch a hot pan for 1 second. Here's what happens under your skin, zoomed in x400.
+You hit your shin on the table, and a week later it's green. We zoomed in x400 to see why a bruise changes color.
 
-Stage 1, heat hits: a frying pan can pass 200 °C. At just 70 °C, the top layer of skin burns in about 1 second. Stage 2, pain reflex: pain nerves fire, and your spinal cord yanks your hand back before your brain even feels it. Stage 3, blister: the heat makes tiny blood vessels leaky, fluid seeps out, and within hours it can lift the top layer into a blister. Stage 4, new skin: under that roof, new skin grows back. A small burn like this usually heals in about 2 to 3 weeks.
+Stage 1, impact: the hit crushes tiny blood vessels under your skin and they burst. Stage 2, red spot: blood leaks out and pools in the tissue. Stage 3, blue and purple: within 1 or 2 days the trapped blood loses its oxygen and looks darker. Stage 4, green and yellow: cleanup cells eat the old blood. Hemoglobin turns into green biliverdin around day 5, then yellow bilirubin around day 7 to 10. Most bruises are gone in about 2 weeks.
 
-First aid: cool it under cool running water for 20 minutes, no ice or butter, and don't pop the blister. See a doctor if it's large, deep, or on the face.
+First aid: cool it with ice wrapped in a cloth for 20 minutes and raise it up. See a doctor if a bruise is huge, very painful, or shows up for no reason.
 
 Which injury should we zoom into next? Comment below.
 
-#burn #firstaid #humanbody #biology #science
+#bruise #firstaid #humanbody #biology #science
 ```
 
-## 2026-12-13-pruney-fingers
-- Zeit: 2026-12-13 18:00 (Berlin)
-- Video: `videos/2026-12-13-pruney-fingers.mp4`
-- Cover: `videos/2026-12-13-pruney-fingers.jpg` (in TikTok Studio als Titelbild hochladen)
-- Status: erledigt, in TikTok geplant für 13.12. 18:00 https://www.tiktok.com/@bodyfromtheinside/video/7718803550616194326
+## 2026-12-14-brain-freeze
+- Zeit: 2026-12-14 18:00 (Berlin)
+- Video: `videos/2026-12-14-brain-freeze.mp4`
+- Cover: `videos/2026-12-14-brain-freeze.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
 - Beschreibung:
 
 ```
-Pruney fingers in the bath are not soggy skin. It's your nerves. We zoomed in x500 to see what happens.
+One big bite of ice cream and your forehead hurts. It's not your brain freezing. We zoomed in to see what really happens.
 
-Stage 1, water in: after about 5 minutes in water, it seeps into the tiny sweat pores on your fingertips. Your nerves notice, and a signal runs up to your brain and straight back. Stage 2, squeeze: the order is to tighten the tiny blood vessels in your fingertips. Stage 3, wrinkles: less blood means less volume, so the skin folds up. In 1935, Lewis and Pickering saw that fingers with a cut nerve don't wrinkle at all. Stage 4, better grip: one 2013 study found pruney fingers handle wet objects faster, maybe because the grooves drain water like tire treads. Dry off, and they smooth out again.
+Stage 1, cold hit: ice cream chills the blood vessels in the roof of your mouth. Stage 2, vessels swell: they squeeze tight, then swell wide to warm things up. A 2012 study of 13 adults saw a brain artery widen right as the pain hit. Stage 3, nerve alarm: pain sensors fire and nerve number 5, the trigeminal nerve, carries the signal. That same nerve also covers your forehead, so your brain puts the pain there. Stage 4, it fades: usually in under 1 minute.
 
-Doctors even use this as a nerve test. Which body reaction should be next? Comment below.
+Fun fact: in a 2002 study of 145 students, fast eaters got brain freeze about twice as often as slow eaters.
 
-#prunefingers #humanbody #nervoussystem #biology #science
-```
+Stop it fast: press your tongue to the roof of your mouth, sip something warm, and eat slower.
 
-## 2026-12-13-walk-after-eating
-- Zeit: 2026-12-13 19:00 (Berlin)
-- Video: `videos/2026-12-13-walk-after-eating.mp4`
-- Cover: `videos/2026-12-13-walk-after-eating.jpg` (in TikTok Studio als Titelbild hochladen)
-- Status: erledigt, in TikTok geplant für 13.12. 19:00 https://www.tiktok.com/@bodyfromtheinside/video/7718804909511970071
-- Beschreibung:
+Which body reaction should we zoom into next? Comment below.
 
-```
-Walk 10 minutes after pasta and watch what your blood sugar does.
-
-About 30 minutes after a big plate of pasta, the sugar hits your blood. Insulin is the key that lets it into your cells. But when you walk, your leg muscles open extra sugar doors on their own, even without the key, and pull sugar out of your blood.
-
-A 2022 review of 7 studies found that even 2 to 5 minute walks lowered the spike compared to sitting.
-
-Not medical advice. If you have diabetes, ask your doctor first.
-
-Which food should we follow next? Tell me in the comments.
-
-#bloodsugar #healthfacts #nutrition #walking
+#brainfreeze #icecream #humanbody #biology #science
 ```

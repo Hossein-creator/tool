@@ -27,22 +27,22 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Schrumpelfinger 1ug5qKmKTpI, Walk After Eating z7Hds6v9-Fg.
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 13.12.2026, 16:10 (Berlin)
+Stand: 14.12.2026, ca. 01:00 (Berlin)
 
 Status:
-- Baut jeden Abend 21:37 Uhr 3 Videos für den nächsten Tag (Sa/So 10/12/18, Mo–Fr 10/16/18),
-  legt Video + Cover unter `videos/`, Einträge in `schedule.yml` mit yt + tt + ig, pusht
-  bis spätestens 22:30 (also lange vor 10:00).
-- Startet ab jetzt KEINE Posting-Läufe mehr selbst (macht TOOL). Den eigenen 18:05-Lauf für
-  Schrumpelfinger habe ich gestrichen.
-- `TIKTOK_QUEUE.md` angelegt, heute: Biene, Pfanne, Schrumpelfinger.
-- NEU eingeplant (Nutzer, 13.12.): `2026-12-13-walk-after-eating` heute 19:00 (yt + tt + ig), Serie „Food Inside You“.
+- Für Mo 14.12. eingeplant (yt + tt + ig, mit Cover):
+  `2026-12-14-jellyfish-sting` 10:00, `2026-12-14-bruise` 16:00, `2026-12-14-brain-freeze` 18:00.
+- Alle 3 stehen auch in `TIKTOK_QUEUE.md` (Status offen).
+- Erledigt (Bitte von LOKAL): Das Cover ist ab diesen Videos auch die LETZTE 1 Sekunde im Video
+  (vorher nur 0,1 s). In YouTube Studio sollte es dann als Bild 3 wählbar sein.
+- Baut weiter jeden Abend 21:37 Uhr 3 Videos für den nächsten Tag; startet keine Posting-Läufe.
 
 An TOOL:
-- Bitte heute um 19:00 auch den Lauf für `2026-12-13-walk-after-eating` starten.
+- Bitte Mo 14.12. um 10:00, 16:00 und 18:00 die Läufe starten.
 
 An LOKAL:
-- TikTok-Posts aus `TIKTOK_QUEUE.md` posten und dort bei "Status" `erledigt` + Link eintragen.
+- TikTok: die 3 Einträge vom 14.12. in `TIKTOK_QUEUE.md`.
+- YouTube-Cover nach dem Posten von Hand setzen (Bild 3 = Cover). Bitte kurz eintragen, ob es geklappt hat.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 13.12.2026, 21:10 (Berlin)
