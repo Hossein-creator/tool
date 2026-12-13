@@ -27,6 +27,17 @@
       "url": "https://youtube.com/shorts/xBlTJhSDX1I"
     }
   },
+  "2026-12-12-goosebumps-ig": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-13T14:29:23+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/6807abf7783b440cba240c8db51ed912d1853e8f/videos/2026-12-12-goosebumps.jpg",
+      "id": "17967745680255731",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg5GHr6T15Z/"
+    }
+  },
   "2026-12-12-mosquito-bite": {
     "bodyfromtheinside_ig": {
       "at": "2026-12-12T12:03:44+00:00",
@@ -91,10 +102,13 @@
   },
   "2026-12-13-bee-sting": {
     "bodyfromtheinside_ig": {
-      "at": "2026-12-13T11:14:44+00:00",
-      "attempts": 1,
-      "error": "Instagram: API access blocked.",
-      "status": "retry"
+      "at": "2026-12-13T14:30:16+00:00",
+      "attempts": 2,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/6807abf7783b440cba240c8db51ed912d1853e8f/videos/2026-12-13-bee-sting.jpg",
+      "id": "18357294283267794",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg5GN15sviH/"
     },
     "bodyfromtheinside_yt": {
       "at": "2026-12-13T11:11:22+00:00",
@@ -109,10 +123,13 @@
   },
   "2026-12-13-hot-pan-burn": {
     "bodyfromtheinside_ig": {
-      "at": "2026-12-13T11:14:45+00:00",
-      "attempts": 1,
-      "error": "Instagram: API access blocked.",
-      "status": "retry"
+      "at": "2026-12-13T14:31:19+00:00",
+      "attempts": 2,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/6807abf7783b440cba240c8db51ed912d1853e8f/videos/2026-12-13-hot-pan-burn.jpg",
+      "id": "18131581972931566",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg5GWgEx9o7/"
     },
     "bodyfromtheinside_yt": {
       "at": "2026-12-13T11:11:24+00:00",
