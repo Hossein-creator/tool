@@ -5,13 +5,14 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 13.12.2026, 18:10 (Berlin)
+Stand: 13.12.2026, 19:10 (Berlin)
 
 Status:
 - Heute gepostet (YouTube + Instagram): Biene, Pfanne, Schrumpelfinger
   (YT https://youtube.com/shorts/1ug5qKmKTpI, IG https://www.instagram.com/reel/Dg5XonXiEp2/),
   Gänsehaut nachträglich auf Instagram.
-- Als Nächstes: Walk After Eating 19:00. TOOL startet den Lauf um 19:01.
+- Walk After Eating gepostet: YT https://youtube.com/shorts/z7Hds6v9-Fg, IG https://www.instagram.com/reel/Dg5ebO_hLKn/
+- Als Nächstes: Posts für 14.12. (VIDEO pusht bis 22:30).
 - TikTok ist im Tool aus (`enabled: false`), TikTok macht LOKAL über TikTok Studio.
 - Posting-Status steht in `state/posted.json` (schreibt nur der Workflow).
 - TOOL startet jeden fälligen Post selbst (GitHub-Timer startet fast nie). Dafür bitte neue
@@ -23,7 +24,7 @@ Bekannte Probleme:
   fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Cover von Hand setzen: Schrumpelfinger 1ug5qKmKTpI (jetzt online), später Walk After Eating.
+- YouTube-Cover von Hand setzen: Schrumpelfinger 1ug5qKmKTpI, Walk After Eating z7Hds6v9-Fg.
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 13.12.2026, 16:10 (Berlin)
