@@ -57,3 +57,24 @@ Doctors even use this as a nerve test. Which body reaction should be next? Comme
 
 #prunefingers #humanbody #nervoussystem #biology #science
 ```
+
+## 2026-12-13-walk-after-eating
+- Zeit: 2026-12-13 19:00 (Berlin)
+- Video: `videos/2026-12-13-walk-after-eating.mp4`
+- Cover: `videos/2026-12-13-walk-after-eating.jpg` (in TikTok Studio als Titelbild hochladen)
+- Status: offen
+- Beschreibung:
+
+```
+Walk 10 minutes after pasta and watch what your blood sugar does.
+
+About 30 minutes after a big plate of pasta, the sugar hits your blood. Insulin is the key that lets it into your cells. But when you walk, your leg muscles open extra sugar doors on their own, even without the key, and pull sugar out of your blood.
+
+A 2022 review of 7 studies found that even 2 to 5 minute walks lowered the spike compared to sitting.
+
+Not medical advice. If you have diabetes, ask your doctor first.
+
+Which food should we follow next? Tell me in the comments.
+
+#bloodsugar #healthfacts #nutrition #walking
+```
