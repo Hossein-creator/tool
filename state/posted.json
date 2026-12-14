@@ -184,6 +184,27 @@
       "url": "https://youtube.com/shorts/z7Hds6v9-Fg"
     }
   },
+  "2026-12-14-bruise": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-14T15:02:58+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/0a5ff42baeb92cca072d99d3942c554c4a23d585/videos/2026-12-14-bruise.jpg",
+      "id": "18103681052450378",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg7uws-AOLQ/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-14T15:02:55+00:00",
+      "attempts": 1,
+      "id": "PblrpTqobt0",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n        ",
+      "url": "https://youtube.com/shorts/PblrpTqobt0"
+    }
+  },
   "2026-12-14-jellyfish-sting": {
     "bodyfromtheinside_ig": {
       "at": "2026-12-14T09:03:01+00:00",
