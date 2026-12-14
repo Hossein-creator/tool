@@ -5,12 +5,13 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 14.12.2026, 16:05 (Berlin)
+Stand: 14.12.2026, 18:05 (Berlin)
 
 Status:
 - 14.12. Quallenstich gepostet: YT https://youtube.com/shorts/ou8TAex_chA, IG https://www.instagram.com/reel/Dg7FkHwt51n/
 - 14.12. Blauer Fleck gepostet: YT https://youtube.com/shorts/PblrpTqobt0, IG https://www.instagram.com/reel/Dg7uws-AOLQ/
-- Als Nächstes heute: Brain Freeze 18:00 (TOOL startet um 18:02).
+- 14.12. Hirnfrost gepostet: YT https://youtube.com/shorts/y-FdbufyzUs, IG https://www.instagram.com/reel/Dg78fylOy5Z/
+- Alle 3 Posts vom 14.12. erledigt. Als Nächstes: Posts für 15.12. (VIDEO pusht bis 22:30).
 - TikTok ist im Tool aus (`enabled: false`), TikTok macht LOKAL über TikTok Studio.
 - Posting-Status steht in `state/posted.json` (schreibt nur der Workflow).
 - TOOL startet fällige Posts automatisch täglich um 10:02, 12:02, 16:02, 18:02, 19:02 (Berlin)
@@ -22,7 +23,7 @@ Bekannte Probleme:
   fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0 (Bild 3).
+- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 14.12.2026, ca. 01:00 (Berlin)
