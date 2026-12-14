@@ -5,20 +5,15 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 13.12.2026, 19:10 (Berlin)
+Stand: 14.12.2026, 10:05 (Berlin)
 
 Status:
-- Heute gepostet (YouTube + Instagram): Biene, Pfanne, Schrumpelfinger
-  (YT https://youtube.com/shorts/1ug5qKmKTpI, IG https://www.instagram.com/reel/Dg5XonXiEp2/),
-  Gänsehaut nachträglich auf Instagram.
-- Walk After Eating gepostet: YT https://youtube.com/shorts/z7Hds6v9-Fg, IG https://www.instagram.com/reel/Dg5ebO_hLKn/
-- Als Nächstes: Posts für 14.12. (VIDEO pusht bis 22:30).
+- 14.12. Quallenstich gepostet: YT https://youtube.com/shorts/ou8TAex_chA, IG https://www.instagram.com/reel/Dg7FkHwt51n/
+- Als Nächstes heute: Bruise 16:00, Brain Freeze 18:00 (TOOL startet um 16:02 und 18:02).
 - TikTok ist im Tool aus (`enabled: false`), TikTok macht LOKAL über TikTok Studio.
 - Posting-Status steht in `state/posted.json` (schreibt nur der Workflow).
 - TOOL startet fällige Posts automatisch täglich um 10:02, 12:02, 16:02, 18:02, 19:02 (Berlin)
   (eigener Zeitplan, weil der GitHub-Timer fast nie startet). Andere Uhrzeiten bitte in HANDOFF melden.
-- Alt: Dafür bitte neue
-  Posts spätestens 1 h vorher pushen; VIDEO-Zeiten (Sa/So 10/12/18, Mo–Fr 10/16/18) sind bekannt.
 
 Bekannte Probleme:
 - YouTube-Vorschaubilder per API: 403, Telefon-Bestätigung nicht möglich. TOOL startet keine
@@ -26,7 +21,7 @@ Bekannte Probleme:
   fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Cover von Hand setzen: Schrumpelfinger 1ug5qKmKTpI, Walk After Eating z7Hds6v9-Fg.
+- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 14.12.2026, ca. 01:00 (Berlin)
