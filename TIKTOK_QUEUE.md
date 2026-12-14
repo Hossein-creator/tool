@@ -58,3 +58,43 @@ Which body reaction should we zoom into next? Comment below.
 
 #brainfreeze #icecream #humanbody #biology #science
 ```
+
+## 2026-12-15-tick-bite
+- Zeit: 2026-12-15 10:00 (Berlin)
+- Video: `videos/2026-12-15-tick-bite.mp4`
+- Cover: `videos/2026-12-15-tick-bite.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+A deer tick bit your leg and you felt nothing. We zoomed in x300 to see how a tick bite works inside your skin.
+
+Stage 1, the bite: the tick saws into your skin with 2 tiny blades, then pushes in a tube covered in backward hooks. Its spit numbs the spot, so you don't feel it. Stage 2, glued in: it makes its own cement and glues the tube in place. Stage 3, drinking: an adult female can feed for up to 10 days and get about 100 times heavier. Stage 4, germ risk: the CDC says Lyme germs usually need 36 to 48 hours of feeding to get in.
+
+Tick off: grab it close to the skin with fine tweezers and pull straight up with steady pressure. Don't twist it or burn it. Then clean the spot. See a doctor if you get a rash or fever in the next weeks.
+
+Which bite should we zoom into next? Comment below.
+
+#tick #lymedisease #humanbody #biology #science
+```
+
+## 2026-12-15-hiccups
+- Zeit: 2026-12-15 18:00 (Berlin)
+- Video: `videos/2026-12-15-hiccups.mp4`
+- Cover: `videos/2026-12-15-hiccups.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+You just ate, and now you can't stop going hic. We zoomed into your chest to see what a hiccup really is.
+
+Stage 1, nerve alarm: eating too fast can irritate the nerves that run your diaphragm, the dome muscle under your lungs. Stage 2, air rushes in: the diaphragm suddenly jerks down and you suck in air. Stage 3, snap shut: about 35 milliseconds later your vocal cords slam shut, and that makes the hic sound. Stage 4, calm down: holding your breath builds up carbon dioxide, which can calm the reflex.
+
+Most hiccups stop within minutes. Charles Osborne hiccuped for 68 years, from 1922 to 1990.
+
+Fun fact: in a 2021 survey of 249 people, sucking hard through a special straw stopped hiccups for about 92 percent. See a doctor if hiccups last more than 48 hours.
+
+Which body reaction should we zoom into next? Comment below.
+
+#hiccups #humanbody #biology #science #health
+```

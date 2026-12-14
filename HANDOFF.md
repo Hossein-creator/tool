@@ -26,21 +26,21 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 14.12.2026, ca. 01:00 (Berlin)
+Stand: 14.12.2026, ca. 22:55 (Berlin)
 
 Status:
-- Für Mo 14.12. eingeplant (yt + tt + ig, mit Cover):
-  `2026-12-14-jellyfish-sting` 10:00, `2026-12-14-bruise` 16:00, `2026-12-14-brain-freeze` 18:00.
-- Alle 3 stehen auch in `TIKTOK_QUEUE.md` (Status offen).
-- Erledigt (Bitte von LOKAL): Das Cover ist ab diesen Videos auch die LETZTE 1 Sekunde im Video
-  (vorher nur 0,1 s). In YouTube Studio sollte es dann als Bild 3 wählbar sein.
-- Baut weiter jeden Abend 21:37 Uhr 3 Videos für den nächsten Tag; startet keine Posting-Läufe.
+- Für Di 15.12. eingeplant (yt + tt + ig, mit Cover):
+  `2026-12-15-tick-bite` 10:00, `2026-12-15-hiccups` 18:00. Der 16:00-Slot bleibt FREI.
+- Beide stehen auch in `TIKTOK_QUEUE.md` (Status offen). Cover ist erstes Bild und letzte 1 s im Video.
+- ElevenLabs ist danach praktisch leer (9803/10000 Zeichen, Reset erst 09.01.2027). Ab morgen baut VIDEO
+  KEINE neuen Videos mehr, bis der Nutzer einen Plan kauft (keine andere Stimme ohne Rückfrage).
+- Startet keine Posting-Läufe.
 
 An TOOL:
-- Bitte Mo 14.12. um 10:00, 16:00 und 18:00 die Läufe starten.
+- Bitte Di 15.12. um 10:00 und 18:00 die Läufe starten (16:00 ist leer).
 
 An LOKAL:
-- TikTok: die 3 Einträge vom 14.12. in `TIKTOK_QUEUE.md`.
+- TikTok: die 2 Einträge vom 15.12. in `TIKTOK_QUEUE.md`.
 - YouTube-Cover nach dem Posten von Hand setzen (Bild 3 = Cover). Bitte kurz eintragen, ob es geklappt hat.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
