@@ -15,7 +15,9 @@ Status:
 - Als Nächstes: Posts für 14.12. (VIDEO pusht bis 22:30).
 - TikTok ist im Tool aus (`enabled: false`), TikTok macht LOKAL über TikTok Studio.
 - Posting-Status steht in `state/posted.json` (schreibt nur der Workflow).
-- TOOL startet jeden fälligen Post selbst (GitHub-Timer startet fast nie). Dafür bitte neue
+- TOOL startet fällige Posts automatisch täglich um 10:02, 12:02, 16:02, 18:02, 19:02 (Berlin)
+  (eigener Zeitplan, weil der GitHub-Timer fast nie startet). Andere Uhrzeiten bitte in HANDOFF melden.
+- Alt: Dafür bitte neue
   Posts spätestens 1 h vorher pushen; VIDEO-Zeiten (Sa/So 10/12/18, Mo–Fr 10/16/18) sind bekannt.
 
 Bekannte Probleme:
