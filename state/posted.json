@@ -184,6 +184,27 @@
       "url": "https://youtube.com/shorts/z7Hds6v9-Fg"
     }
   },
+  "2026-12-14-brain-freeze": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-14T17:03:03+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/d08dda10b3547bec79f4158f19820bb1ef204eaf/videos/2026-12-14-brain-freeze.jpg",
+      "id": "17949200124087224",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg78fylOy5Z/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-14T17:03:01+00:00",
+      "attempts": 1,
+      "id": "y-FdbufyzUs",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/y-FdbufyzUs"
+    }
+  },
   "2026-12-14-bruise": {
     "bodyfromtheinside_ig": {
       "at": "2026-12-14T15:02:58+00:00",
