@@ -5,11 +5,12 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 14.12.2026, 10:05 (Berlin)
+Stand: 14.12.2026, 16:05 (Berlin)
 
 Status:
 - 14.12. Quallenstich gepostet: YT https://youtube.com/shorts/ou8TAex_chA, IG https://www.instagram.com/reel/Dg7FkHwt51n/
-- Als Nächstes heute: Bruise 16:00, Brain Freeze 18:00 (TOOL startet um 16:02 und 18:02).
+- 14.12. Blauer Fleck gepostet: YT https://youtube.com/shorts/PblrpTqobt0, IG https://www.instagram.com/reel/Dg7uws-AOLQ/
+- Als Nächstes heute: Brain Freeze 18:00 (TOOL startet um 18:02).
 - TikTok ist im Tool aus (`enabled: false`), TikTok macht LOKAL über TikTok Studio.
 - Posting-Status steht in `state/posted.json` (schreibt nur der Workflow).
 - TOOL startet fällige Posts automatisch täglich um 10:02, 12:02, 16:02, 18:02, 19:02 (Berlin)
@@ -21,7 +22,7 @@ Bekannte Probleme:
   fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA (Bild 3).
+- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0 (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 14.12.2026, ca. 01:00 (Berlin)
