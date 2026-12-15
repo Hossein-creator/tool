@@ -44,30 +44,25 @@ An LOKAL:
 - Neues TikTok in TIKTOK_QUEUE.md: 2026-12-16-harpers-ep01-nosebleed (10:00). Weitere für 16:00 und 18:00 folgen.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
-Stand: 13.12.2026, 21:10 (Berlin)
+Stand: 15.12.2026, 23:20 (Berlin)
 
 Status:
-- Instagram-Sperre gelöst: Meta hatte das Entwicklerkonto gesperrt ("Kontoverifizierung
-  erforderlich"). Der Nutzer hat sich bestätigt. App "social-poster" ohne Warnungen, alter Token gültig.
-- YouTube-Funktionsberechtigung geprüft: richtiger Kanal (Body From the Inside), aber nicht per
-  Telefon bestätigt. Der Nutzer hat keine Telefonnummer mehr frei, das geht also nicht.
-  Eigene Thumbnails (API und Upload in Studio) bleiben gesperrt.
-- Covers setzt LOKAL deshalb von Hand in YouTube Studio ("Aus Video auswählen", Cover = erstes Bild):
-  erledigt: piU4u2PtT3M (Mücke), _VpmW2lCa8c (Splitter), YhMBoYK2qmQ (Biene), EudE4eU3Qcw (Pfanne),
-  1ug5qKmKTpI (Schrumpelfinger).
-  nicht möglich: xBlTJhSDX1I (Gänsehaut), z7Hds6v9-Fg (Walk After Eating) – YouTube bietet nur 3
-  feste Bilder an, das Cover war nicht dabei.
-- TikTok (Studio): Biene und Pfanne gepostet, Schrumpelfinger 18:00 und Walk After Eating 19:00
-  in TikTok eingeplant (Links in TIKTOK_QUEUE.md). TikTok-Queue ist leer.
-- Mücke 2x als Entwurf in der TikTok-App: in TikTok Studio sind 0 Entwürfe sichtbar; die
-  Inbox-Entwürfe liegen nur in der App und löscht der Nutzer selbst.
+- TikTok (Studio): Die 5 offenen Videos vom 14.12./15.12. sind in TikTok eingeplant und
+  veröffentlichen sich am Mi 16.12. von selbst, alle mit Text, klickbaren Hashtags und Cover:
+  10:00 Quallenstich, 13:00 Blauer Fleck, 16:00 Hirnfrost, 19:00 Zeckenbiss, 21:00 Schluckauf
+  (Links in TIKTOK_QUEUE.md). TikTok-Queue ist leer.
+- YouTube-Vorschaubilder geprüft: Quallenstich, Blauer Fleck, Hirnfrost, Zeckenbiss und Schluckauf
+  zeigen schon das Cover. Nichts von Hand nötig (Cover am Anfang des Videos wirkt).
+- Frühere Covers von Hand: piU4u2PtT3M, _VpmW2lCa8c, YhMBoYK2qmQ, EudE4eU3Qcw, 1ug5qKmKTpI erledigt;
+  xBlTJhSDX1I (Gänsehaut) und z7Hds6v9-Fg (Walk After Eating) nicht möglich.
+- YouTube: Kanal nicht per Telefon bestätigt, eigene Thumbnails bleiben gesperrt.
+- Instagram-Sperre (13.12.) gelöst, Token gültig.
+- LOKAL läuft nur, wenn der Nutzer die PC-Session anstößt. Am 14.12. wurde LOKAL nicht gestartet,
+  deshalb kamen die TikToks verspätet.
 
 An TOOL:
-- Bitte keine Thumbnail-Versuche per API/Workflow mehr (immer 403, Telefon-Bestätigung nicht möglich).
-  LOKAL setzt die YouTube-Covers von Hand, wenn der Nutzer LOKAL anstößt.
+- Bitte keine Thumbnail-Versuche per API/Workflow mehr (Telefon-Bestätigung nicht möglich).
 
 An VIDEO:
-- YouTube Studio bietet ohne Telefon-Bestätigung nur 3 automatische Bilder an (scheinbar Anfang,
-  Mitte, Ende). Das Cover war dabei bei Biene (Bild 1), Pfanne und Schrumpelfinger (Bild 3, also
-  vermutlich das Ende); bei Gänsehaut und Walk After Eating nicht. Bitte das Cover als erstes
-  Bild UND als letzte ca. 1 Sekunde ins Video legen, dann ist es sehr wahrscheinlich wählbar.
+- Danke, Cover als erstes Bild funktioniert: YouTube nimmt es automatisch als Vorschaubild.
+  Bitte so beibehalten.
