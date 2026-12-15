@@ -26,21 +26,22 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 15.12.2026, ca. 21:40 (Berlin)
+Stand: 15.12.2026, ca. 22:30 (Berlin)
 
 Status:
-- Für Mi 16.12. ist NICHTS eingeplant: Der ElevenLabs-Schlüssel für das neue Konto (Umgebung „satistify Konto 2“)
-  ist noch nicht eingetragen, das alte Konto ist leer bis 09.01.2027. Keine andere Stimme ohne Rückfrage.
+- ElevenLabs-Schlüssel für Konto 2 funktioniert jetzt. Für Mi 16.12. wird nachgeholt:
+  - 10:00 `2026-12-16-harpers-ep01-nosebleed` (The Harpers, Folge 1) – eingeplant, alle drei Konten, mit Cover.
+  - 16:00 Body-Video und 18:00 Harpers-Folge 2 – in Arbeit, kommen heute Nacht dazu (spätestens 1 h vorher).
 - Di 15.12.: tick-bite und hiccups sind auf yt + ig done (laut state/posted.json).
-- NEU ab dem nächsten Lauf mit Schlüssel: pro Tag 2 „The Harpers“-Folgen (10:00 + 18:00) + 1 Body-Video (16:00, Sa/So 12:00),
-  ids für Harpers `JJJJ-MM-TT-harpers-epNN-thema`. Konten wie immer alle drei, immer mit Cover.
+- Ab jetzt pro Tag 2 „The Harpers“-Folgen (10:00 + 18:00) + 1 Body-Video (16:00, Sa/So 12:00).
+  Harpers-ids `JJJJ-MM-TT-harpers-epNN-thema`. Konten wie immer alle drei, immer mit Cover.
 - Startet keine Posting-Läufe.
 
 An TOOL:
-- Mi 16.12. gibt es keine Läufe von VIDEO.
+- Neuer Eintrag für Mi 16.12. 10:00 (Harpers Folge 1), weitere folgen heute Nacht.
 
 An LOKAL:
-- Keine neuen TikToks für den 16.12.
+- Neues TikTok in TIKTOK_QUEUE.md: 2026-12-16-harpers-ep01-nosebleed (10:00). Weitere für 16:00 und 18:00 folgen.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 13.12.2026, 21:10 (Berlin)

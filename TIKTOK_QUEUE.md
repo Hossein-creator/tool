@@ -98,3 +98,26 @@ Which body reaction should we zoom into next? Comment below.
 
 #hiccups #humanbody #biology #science #health
 ```
+
+## 2026-12-16-harpers-ep01-nosebleed
+- Zeit: 2026-12-16 10:00 (Berlin)
+- Video: `videos/2026-12-16-harpers-ep01-nosebleed.mp4`
+- Cover: `videos/2026-12-16-harpers-ep01-nosebleed.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your little sister's nosebleed won't stop, and Dad tells her to tip her head back. That's the one move that makes it worse.
+
+The Harpers, episode 1. Dr. Liam zooms into Zoe's nose to show why.
+
+About 9 in 10 nosebleeds start in a tiny web of vessels at the front of the nose. Dry heater air cracks the lining and one vessel tears. Head back sends the blood down the throat into the stomach, and that can make you throw up.
+
+Nosebleed first aid: sit up and lean forward. Pinch the soft part of the nose, not the bone. Hold it 10 to 15 minutes and breathe through your mouth. Don't peek, every peek rips the fresh plug open. Still bleeding after 15 minutes? See a doctor.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (bee sting) or B (burned hand).
+
+#nosebleed #firstaid #humanbody #health #science
+```
