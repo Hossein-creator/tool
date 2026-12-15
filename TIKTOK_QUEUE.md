@@ -4,7 +4,7 @@
 - Zeit: 2026-12-14 10:00 (Berlin)
 - Video: `videos/2026-12-14-jellyfish-sting.mp4`
 - Cover: `videos/2026-12-14-jellyfish-sting.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
-- Status: offen
+- Status: erledigt, in TikTok geplant für 16.12. 10:00 https://www.tiktok.com/@bodyfromtheinside/video/7719647784726580502
 - Beschreibung:
 
 ```
@@ -23,7 +23,7 @@ Which sea creature should be next? Comment below.
 - Zeit: 2026-12-14 16:00 (Berlin)
 - Video: `videos/2026-12-14-bruise.mp4`
 - Cover: `videos/2026-12-14-bruise.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
-- Status: offen
+- Status: erledigt, in TikTok geplant für 16.12. 13:00 https://www.tiktok.com/@bodyfromtheinside/video/7719648290547043606
 - Beschreibung:
 
 ```
@@ -42,7 +42,7 @@ Which injury should we zoom into next? Comment below.
 - Zeit: 2026-12-14 18:00 (Berlin)
 - Video: `videos/2026-12-14-brain-freeze.mp4`
 - Cover: `videos/2026-12-14-brain-freeze.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
-- Status: offen
+- Status: erledigt, in TikTok geplant für 16.12. 16:00 https://www.tiktok.com/@bodyfromtheinside/video/7719648742575574294
 - Beschreibung:
 
 ```
@@ -63,7 +63,7 @@ Which body reaction should we zoom into next? Comment below.
 - Zeit: 2026-12-15 10:00 (Berlin)
 - Video: `videos/2026-12-15-tick-bite.mp4`
 - Cover: `videos/2026-12-15-tick-bite.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
-- Status: offen
+- Status: erledigt, in TikTok geplant für 16.12. 19:00 https://www.tiktok.com/@bodyfromtheinside/video/7719649198085278998
 - Beschreibung:
 
 ```
@@ -82,7 +82,7 @@ Which bite should we zoom into next? Comment below.
 - Zeit: 2026-12-15 18:00 (Berlin)
 - Video: `videos/2026-12-15-hiccups.mp4`
 - Cover: `videos/2026-12-15-hiccups.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
-- Status: offen
+- Status: erledigt, in TikTok geplant für 16.12. 21:00 https://www.tiktok.com/@bodyfromtheinside/video/7719649615758282006
 - Beschreibung:
 
 ```
