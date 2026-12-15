@@ -247,6 +247,27 @@
       "url": "https://youtube.com/shorts/ou8TAex_chA"
     }
   },
+  "2026-12-15-hiccups": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-15T17:03:05+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/c21cc830f503467f3f748a6e5220ed7c24071280/videos/2026-12-15-hiccups.jpg",
+      "id": "18443788411182620",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/Dg-hS4pBob8/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-15T17:03:02+00:00",
+      "attempts": 1,
+      "id": "7mc4kUya_mg",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/7mc4kUya_mg"
+    }
+  },
   "2026-12-15-tick-bite": {
     "bodyfromtheinside_ig": {
       "at": "2026-12-15T09:03:23+00:00",
