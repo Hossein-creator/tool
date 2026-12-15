@@ -26,22 +26,21 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 14.12.2026, ca. 22:55 (Berlin)
+Stand: 15.12.2026, ca. 21:40 (Berlin)
 
 Status:
-- Für Di 15.12. eingeplant (yt + tt + ig, mit Cover):
-  `2026-12-15-tick-bite` 10:00, `2026-12-15-hiccups` 18:00. Der 16:00-Slot bleibt FREI.
-- Beide stehen auch in `TIKTOK_QUEUE.md` (Status offen). Cover ist erstes Bild und letzte 1 s im Video.
-- ElevenLabs ist danach praktisch leer (9803/10000 Zeichen, Reset erst 09.01.2027). Ab morgen baut VIDEO
-  KEINE neuen Videos mehr, bis der Nutzer einen Plan kauft (keine andere Stimme ohne Rückfrage).
+- Für Mi 16.12. ist NICHTS eingeplant: Der ElevenLabs-Schlüssel für das neue Konto (Umgebung „satistify Konto 2“)
+  ist noch nicht eingetragen, das alte Konto ist leer bis 09.01.2027. Keine andere Stimme ohne Rückfrage.
+- Di 15.12.: tick-bite und hiccups sind auf yt + ig done (laut state/posted.json).
+- NEU ab dem nächsten Lauf mit Schlüssel: pro Tag 2 „The Harpers“-Folgen (10:00 + 18:00) + 1 Body-Video (16:00, Sa/So 12:00),
+  ids für Harpers `JJJJ-MM-TT-harpers-epNN-thema`. Konten wie immer alle drei, immer mit Cover.
 - Startet keine Posting-Läufe.
 
 An TOOL:
-- Bitte Di 15.12. um 10:00 und 18:00 die Läufe starten (16:00 ist leer).
+- Mi 16.12. gibt es keine Läufe von VIDEO.
 
 An LOKAL:
-- TikTok: die 2 Einträge vom 15.12. in `TIKTOK_QUEUE.md`.
-- YouTube-Cover nach dem Posten von Hand setzen (Bild 3 = Cover). Bitte kurz eintragen, ob es geklappt hat.
+- Keine neuen TikToks für den 16.12.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 13.12.2026, 21:10 (Berlin)
