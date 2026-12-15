@@ -384,6 +384,34 @@ posts:
     tiktok:
       cover_timestamp_ms: 0
 
+  - id: 2026-12-16-snake-bite
+    video: videos/2026-12-16-snake-bite.mp4
+    cover: videos/2026-12-16-snake-bite.jpg
+    publish_at: "2026-12-16 16:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
+    caption: |
+      A Western diamondback rattlesnake strikes your ankle. We zoomed into your skin to see what its venom does in there.
+
+      Stage 1, fangs in: 2 hollow fangs push venom deep under your skin, like needles. But about 1 in 4 pit viper bites are dry, with no venom at all. Stage 2, swelling: venom enzymes eat at the walls of tiny blood vessels, so fluid leaks out and the ankle swells. Stage 3, bleeding: the venom stops your blood from clotting, so you bruise and bleed inside. Stage 4, spreading: it creeps up the leg through your lymph vessels, which is why staying still helps.
+
+      Antivenom locks onto the venom. In the US about 7,000 people get bitten each year and only about 5 die.
+
+      Snake bite first aid: call 911 right away, stay calm and still. Never cut the bite, suck out the venom, tie it off or put ice on it.
+
+      Not medical advice.
+
+      Which bite should we zoom into next? Comment below.
+
+      #snakebite #rattlesnake #humanbody #biology #science
+    youtube:
+      title: "What Snake Venom Does Inside Your Ankle #shorts"
+      privacy: public
+      tags: [snake bite, rattlesnake bite, snake venom, what snake venom does, snake bite first aid, human body, science shorts, biology]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
+
 # Beispiel (zum Benutzen die Zeilen ohne "# " unter "posts:" einfügen
 # und "posts: []" durch "posts:" ersetzen):
 #

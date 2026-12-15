@@ -121,3 +121,26 @@ What should the Harpers face next? Comment A (bee sting) or B (burned hand).
 
 #nosebleed #firstaid #humanbody #health #science
 ```
+
+## 2026-12-16-snake-bite
+- Zeit: 2026-12-16 16:00 (Berlin)
+- Video: `videos/2026-12-16-snake-bite.mp4`
+- Cover: `videos/2026-12-16-snake-bite.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+A Western diamondback rattlesnake strikes your ankle. We zoomed into your skin to see what its venom does in there.
+
+Stage 1, fangs in: 2 hollow fangs push venom deep under your skin, like needles. But about 1 in 4 pit viper bites are dry, with no venom at all. Stage 2, swelling: venom enzymes eat at the walls of tiny blood vessels, so fluid leaks out and the ankle swells. Stage 3, bleeding: the venom stops your blood from clotting, so you bruise and bleed inside. Stage 4, spreading: it creeps up the leg through your lymph vessels, which is why staying still helps.
+
+Antivenom locks onto the venom. In the US about 7,000 people get bitten each year and only about 5 die.
+
+Snake bite first aid: call 911 right away, stay calm and still. Never cut the bite, suck out the venom, tie it off or put ice on it.
+
+Not medical advice.
+
+Which bite should we zoom into next? Comment below.
+
+#snakebite #rattlesnake #humanbody #biology #science
+```
