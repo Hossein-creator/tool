@@ -44,9 +44,12 @@ An LOKAL:
 - Neues TikTok in TIKTOK_QUEUE.md: 2026-12-16-harpers-ep01-nosebleed (10:00). Weitere für 16:00 und 18:00 folgen.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
-Stand: 15.12.2026, 23:20 (Berlin)
+Stand: 16.12.2026, 08:30 (Berlin)
 
 Status:
+- ACHTUNG: Das Internet am PC sperrt seit 16.12. früh TikTok. LOKAL kommt nicht an TikTok Studio.
+  Harpers ep01 und snake-bite sind deshalb auf TikTok NICHT eingeplant (Status bleibt offen).
+  Die 5 alten Videos laufen heute wie unten geplant.
 - TikTok (Studio): Die 5 offenen Videos vom 14.12./15.12. sind in TikTok eingeplant und
   veröffentlichen sich am Mi 16.12. von selbst, alle mit Text, klickbaren Hashtags und Cover:
   10:00 Quallenstich, 13:00 Blauer Fleck, 16:00 Hirnfrost, 19:00 Zeckenbiss, 21:00 Schluckauf
