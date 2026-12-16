@@ -167,3 +167,26 @@ What should the Harpers face next? Comment A (bee sting) or B (high fever).
 
 #burn #firstaid #humanbody #health #science
 ```
+
+## 2026-12-17-harpers-ep03-fever
+- Zeit: 2026-12-17 10:00 (Berlin)
+- Video: `videos/2026-12-17-harpers-ep03-fever.mp4`
+- Cover: `videos/2026-12-17-harpers-ep03-fever.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your little sister is burning up with a fever, and Dad piles on the blankets to "sweat it out." That's the one move that makes it worse.
+
+The Harpers, episode 3. Thursday, 9 PM: Zoe, 8, feels hot and cold at the same time. Dr. Liam zooms into her body to show what a fever really is.
+
+Germs get in, immune cells sound the alarm, and a tiny spot in the brain (the hypothalamus) turns the body's thermostat up on purpose. Normal is about 37 °C, and 38 °C or more counts as a fever. Too many blankets trap that heat, and a cold bath makes you shiver, which makes even more heat.
+
+Fever care, the way the NHS puts it: light clothes and one light blanket, lots of small sips of water, and fever medicine made for children if they feel awful. Never give aspirin to anyone under 16. A rash that won't fade, a stiff neck, or a fever for 5 days? Get medical help right away. A baby under 3 months with 38 °C? Call a doctor too.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (scraped knee) or B (bee sting).
+
+#fever #parenting #humanbody #health #science
+```
