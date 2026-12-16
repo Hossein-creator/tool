@@ -310,6 +310,27 @@
       "url": "https://youtube.com/shorts/jVoPCF4XHxA"
     }
   },
+  "2026-12-16-harpers-ep02-burned-hand": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-16T17:03:07+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/dfff4c754687aa482bc06cb416c151a6ac61354c/videos/2026-12-16-harpers-ep02-burned-hand.jpg",
+      "id": "18141579133710622",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhBGGKHQvjs/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-16T17:03:05+00:00",
+      "attempts": 1,
+      "id": "4Tzs3Tm1_Zk",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n    \"errors\": [\n      {\n        \"message\": \"The thumbnail can't be set for the specified video. The request might not be properly authorized.\",\n        ",
+      "url": "https://youtube.com/shorts/4Tzs3Tm1_Zk"
+    }
+  },
   "2026-12-16-snake-bite": {
     "bodyfromtheinside_ig": {
       "at": "2026-12-16T15:03:08+00:00",
