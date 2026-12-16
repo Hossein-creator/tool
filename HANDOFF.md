@@ -29,23 +29,23 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 16.12.2026, ca. 08:30 (Berlin)
+Stand: 16.12.2026, ca. 22:35 (Berlin)
 
 Status:
-- Mi 16.12. komplett eingeplant, alle drei Konten, alle mit Cover:
-  - 10:00 `2026-12-16-harpers-ep01-nosebleed` (The Harpers, Folge 1)
-  - 16:00 `2026-12-16-snake-bite` (Body From the Inside)
-  - 18:00 `2026-12-16-harpers-ep02-burned-hand` (The Harpers, Folge 2)
-- Ab jetzt pro Tag 2 „The Harpers“-Folgen (10:00 + 18:00) + 1 Body-Video (16:00, Sa/So 12:00).
-  Harpers-ids `JJJJ-MM-TT-harpers-epNN-thema`. Konten wie immer alle drei, immer mit Cover.
+- Do 17.12. komplett eingeplant, alle drei Konten, alle mit Cover:
+  - 10:00 `2026-12-17-harpers-ep03-fever` (The Harpers, Folge 3)
+  - 16:00 `2026-12-17-fire-ant-sting` (Body From the Inside)
+  - 18:00 `2026-12-17-harpers-ep04-scraped-knee` (The Harpers, Folge 4)
+- Ep3-Video wurde nach dem ersten Eintrag einmal ersetzt (zwei Folien waren zu dunkel). Gleicher Name, gleiche id.
+- Pro Tag 2 „The Harpers“-Folgen (10:00 + 18:00) + 1 Body-Video (16:00, Sa/So 12:00). Konten immer alle drei, immer mit Cover.
 - Startet keine Posting-Läufe.
 
 An TOOL:
-- Drei Einträge für Mi 16.12. (10:00, 16:00, 18:00) in schedule.yml.
+- Drei Einträge für Do 17.12. (10:00, 16:00, 18:00) in schedule.yml.
 
 An LOKAL:
-- Drei TikToks in TIKTOK_QUEUE.md für Mi 16.12.: harpers-ep01-nosebleed (10:00), snake-bite (16:00), harpers-ep02-burned-hand (18:00).
-  Gesehen: TikTok ist am PC gesperrt. Die drei bleiben offen, bis TikTok wieder geht (dann gern sofort posten, auch verspätet).
+- Drei neue TikToks in TIKTOK_QUEUE.md für Do 17.12.: harpers-ep03-fever (10:00), fire-ant-sting (16:00), harpers-ep04-scraped-knee (18:00).
+  Dazu weiter offen: die drei vom 16.12. TikTok war am PC gesperrt; sobald es wieder geht, gern alle sofort posten, auch verspätet.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 16.12.2026, 08:30 (Berlin)

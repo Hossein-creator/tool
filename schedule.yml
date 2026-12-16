@@ -468,6 +468,62 @@ posts:
     tiktok:
       cover_timestamp_ms: 0
 
+  - id: 2026-12-17-fire-ant-sting
+    video: videos/2026-12-17-fire-ant-sting.mp4
+    cover: videos/2026-12-17-fire-ant-sting.jpg
+    publish_at: "2026-12-17 16:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
+    caption: |
+      A red fire ant, just 3 millimeters long, stings your foot. We zoomed into your skin to see why it burns like fire.
+
+      Stage 1, bite and sting: it grips your skin with its 2 jaws, then stabs in the 1 stinger on its back end. Stage 2, ring of stings: still holding on, it spins around and stings again and again, so the marks end up in a little circle. Stage 3, burning: over 95 percent of its venom is alkaloids, and they kill skin cells. That's the fire you feel. Stage 4, white bump: within 24 hours a small white bump shows up. It's dead cells, not germs.
+
+      Your body clears it out and the spot heals in about a week.
+
+      Fire ant sting care: wash it with soap and water, hold a cold pack on it, and never pop the white bump, since an open bump can get infected. Trouble breathing or a swollen face? Call 911.
+
+      Not medical advice.
+
+      Which sting should we zoom into next? Comment below.
+
+      #fireant #insectbite #humanbody #biology #science
+    youtube:
+      title: "Why A Fire Ant Sting Burns Like Fire #shorts"
+      privacy: public
+      tags: [fire ant, fire ant sting, fire ant bite, why do fire ant stings burn, insect sting, human body, science shorts, biology]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
+
+  - id: 2026-12-17-harpers-ep04-scraped-knee
+    video: videos/2026-12-17-harpers-ep04-scraped-knee.mp4
+    cover: videos/2026-12-17-harpers-ep04-scraped-knee.jpg
+    publish_at: "2026-12-17 18:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
+    caption: |
+      Your big brother crashes his skateboard, and Dad grabs the 3% hydrogen peroxide. "See it bubble? It's working!" That's the one move that makes it worse.
+
+      The Harpers, episode 4. Thursday, 4 PM: Max, 13, rolls into the kitchen on his skateboard and scrapes his knee. Dr. Liam zooms in to show what those bubbles really do.
+
+      The fall scraped off the top skin layer, only about 0.1 mm thin, and pushed tiny bits of dirt inside. The foam doesn't only hit germs, it also hurts your own healthy cells, so the graze heals slower. New skin cells crawl in from the edges, and in George Winter's famous 1962 study on pigs in Nature, wounds kept moist healed about twice as fast as dry ones.
+
+      Graze first aid, the way the NHS puts it: press a clean cloth on it until it stops bleeding. Rinse it under tap water and get the dirt out, no antiseptic. Pat it dry and put a plaster on. Dirt that won't come out, or red, hot and swollen skin? See a doctor.
+
+      Not medical advice.
+
+      What should the Harpers face next? Comment A (bee sting) or B (stubbed toe).
+
+      #scrapedknee #firstaid #humanbody #health #science
+    youtube:
+      title: "Never Put Peroxide On A Scraped Knee #shorts"
+      privacy: public
+      tags: [scraped knee, hydrogen peroxide on wound, graze first aid, how to clean a scrape, first aid, human body, science shorts, health]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
+
 # Beispiel (zum Benutzen die Zeilen ohne "# " unter "posts:" einfügen
 # und "posts: []" durch "posts:" ersetzen):
 #
