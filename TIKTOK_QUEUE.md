@@ -144,3 +144,26 @@ Which bite should we zoom into next? Comment below.
 
 #snakebite #rattlesnake #humanbody #biology #science
 ```
+
+## 2026-12-16-harpers-ep02-burned-hand
+- Zeit: 2026-12-16 18:00 (Berlin)
+- Video: `videos/2026-12-16-harpers-ep02-burned-hand.mp4`
+- Cover: `videos/2026-12-16-harpers-ep02-burned-hand.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your big brother burns his hand on a hot pan, and Mom reaches for the butter. That's the one move that makes it worse.
+
+The Harpers, episode 2. Tuesday, 6 PM: Max, 13, grabs a hot pan. Dr. Liam zooms into his hand to show why butter is a bad idea.
+
+Butter traps the heat in the skin, so the burn keeps cooking deeper. At 70 °C, skin cells start to die in about 1 second. Your skin has 3 layers, and this burn reached the second one, so a blister can form. The heat keeps sinking down for minutes after the touch.
+
+Burn first aid, the way the NHS puts it: hold it under cool running water for 20 minutes. No ice, no butter, no toothpaste. Take off rings before it swells, then cover it loosely with cling film. Burn bigger than the person's hand, or white and leathery skin? See a doctor.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (bee sting) or B (high fever).
+
+#burn #firstaid #humanbody #health #science
+```

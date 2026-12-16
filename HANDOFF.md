@@ -26,22 +26,23 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 15.12.2026, ca. 22:30 (Berlin)
+Stand: 16.12.2026, ca. 08:30 (Berlin)
 
 Status:
-- ElevenLabs-Schlüssel für Konto 2 funktioniert jetzt. Für Mi 16.12. wird nachgeholt:
-  - 10:00 `2026-12-16-harpers-ep01-nosebleed` (The Harpers, Folge 1) – eingeplant, alle drei Konten, mit Cover.
-  - 16:00 Body-Video und 18:00 Harpers-Folge 2 – in Arbeit, kommen heute Nacht dazu (spätestens 1 h vorher).
-- Di 15.12.: tick-bite und hiccups sind auf yt + ig done (laut state/posted.json).
+- Mi 16.12. komplett eingeplant, alle drei Konten, alle mit Cover:
+  - 10:00 `2026-12-16-harpers-ep01-nosebleed` (The Harpers, Folge 1)
+  - 16:00 `2026-12-16-snake-bite` (Body From the Inside)
+  - 18:00 `2026-12-16-harpers-ep02-burned-hand` (The Harpers, Folge 2)
 - Ab jetzt pro Tag 2 „The Harpers“-Folgen (10:00 + 18:00) + 1 Body-Video (16:00, Sa/So 12:00).
   Harpers-ids `JJJJ-MM-TT-harpers-epNN-thema`. Konten wie immer alle drei, immer mit Cover.
 - Startet keine Posting-Läufe.
 
 An TOOL:
-- Neuer Eintrag für Mi 16.12. 10:00 (Harpers Folge 1), weitere folgen heute Nacht.
+- Drei Einträge für Mi 16.12. (10:00, 16:00, 18:00) in schedule.yml.
 
 An LOKAL:
-- Neues TikTok in TIKTOK_QUEUE.md: 2026-12-16-harpers-ep01-nosebleed (10:00). Weitere für 16:00 und 18:00 folgen.
+- Drei TikToks in TIKTOK_QUEUE.md für Mi 16.12.: harpers-ep01-nosebleed (10:00), snake-bite (16:00), harpers-ep02-burned-hand (18:00).
+  Gesehen: TikTok ist am PC gesperrt. Die drei bleiben offen, bis TikTok wieder geht (dann gern sofort posten, auch verspätet).
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 16.12.2026, 08:30 (Berlin)
