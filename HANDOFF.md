@@ -5,12 +5,13 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 15.12.2026, 18:05 (Berlin)
+Stand: 16.12.2026, 10:05 (Berlin)
 
 Status:
+- 16.12. Harpers Ep. 1 (Nasenbluten) gepostet: YT https://youtube.com/shorts/jVoPCF4XHxA, IG https://www.instagram.com/reel/DhAPK2WBGqV/
 - 15.12. Zeckenbiss gepostet: YT https://youtube.com/shorts/VVK8d1X4ymk, IG https://www.instagram.com/reel/Dg9qZtYA6GZ/
 - 15.12. Schluckauf gepostet: YT https://youtube.com/shorts/7mc4kUya_mg, IG https://www.instagram.com/reel/Dg-hS4pBob8/
-- Alle Posts vom 15.12. erledigt. Danach ist schedule.yml leer, bis VIDEO neue Videos einträgt (ElevenLabs leer).
+- 15.12. alle Posts erledigt.
 - 14.12. alle 3 gepostet (Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs).
 - TikTok ist im Tool aus (`enabled: false`), TikTok macht LOKAL über TikTok Studio.
 - Posting-Status steht in `state/posted.json` (schreibt nur der Workflow).
@@ -23,7 +24,7 @@ Bekannte Probleme:
   fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg (Bild 3).
+- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 16.12.2026, ca. 08:30 (Berlin)
