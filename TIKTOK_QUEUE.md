@@ -236,3 +236,26 @@ What should the Harpers face next? Comment A (bee sting) or B (stubbed toe).
 
 #scrapedknee #firstaid #humanbody #health #science
 ```
+
+## 2026-12-18-harpers-ep05-stubbed-toe
+- Zeit: 2026-12-18 10:00 (Berlin)
+- Video: `videos/2026-12-18-harpers-ep05-stubbed-toe.mp4`
+- Cover: `videos/2026-12-18-harpers-ep05-stubbed-toe.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Dad stubs his toe on the table leg so hard it turns purple. Then he says "I can still wiggle it, so it's not broken!" That one is a myth.
+
+The Harpers, episode 5. Friday, 7 AM: Dad walks into the kitchen barefoot and meets the table leg. Zoe, 8, watches him hop around, and Dr. Liam zooms in to show why the pain comes in 2 waves.
+
+Your toe has 2 kinds of pain nerves. The fast ones (A-delta fibers) send the sharp zap at up to about 30 meters per second. The slow ones (C fibers) carry the deep ache at around 1 meter per second, so the ache shows up a moment later. Each small toe has 3 tiny bones and the big toe has 2. A hairline crack in one of them doesn't stop the toe from moving, so lots of people still wiggle, and even walk on, a broken toe.
+
+Stubbed toe first aid, the way the NHS puts it: rest and raise the foot. Hold an ice pack wrapped in a towel on it for up to 20 minutes. Wear wide, comfy shoes, and you can tape it to the next toe with padding between. Don't use Mom's hot water bottle for the first 2 to 3 days, heat can make swelling worse. Toe pointing the wrong way, it's the big toe, or no better after a few days? See a doctor.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (bee sting) or B (bitten tongue).
+
+#stubbedtoe #firstaid #humanbody #health #science
+```

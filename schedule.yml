@@ -524,6 +524,34 @@ posts:
     tiktok:
       cover_timestamp_ms: 0
 
+  - id: 2026-12-18-harpers-ep05-stubbed-toe
+    video: videos/2026-12-18-harpers-ep05-stubbed-toe.mp4
+    cover: videos/2026-12-18-harpers-ep05-stubbed-toe.jpg
+    publish_at: "2026-12-18 10:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
+    caption: |
+      Dad stubs his toe on the table leg so hard it turns purple. Then he says "I can still wiggle it, so it's not broken!" That one is a myth.
+
+      The Harpers, episode 5. Friday, 7 AM: Dad walks into the kitchen barefoot and meets the table leg. Zoe, 8, watches him hop around, and Dr. Liam zooms in to show why the pain comes in 2 waves.
+
+      Your toe has 2 kinds of pain nerves. The fast ones (A-delta fibers) send the sharp zap at up to about 30 meters per second. The slow ones (C fibers) carry the deep ache at around 1 meter per second, so the ache shows up a moment later. Each small toe has 3 tiny bones and the big toe has 2. A hairline crack in one of them doesn't stop the toe from moving, so lots of people still wiggle, and even walk on, a broken toe.
+
+      Stubbed toe first aid, the way the NHS puts it: rest and raise the foot. Hold an ice pack wrapped in a towel on it for up to 20 minutes. Wear wide, comfy shoes, and you can tape it to the next toe with padding between. Don't use Mom's hot water bottle for the first 2 to 3 days, heat can make swelling worse. Toe pointing the wrong way, it's the big toe, or no better after a few days? See a doctor.
+
+      Not medical advice.
+
+      What should the Harpers face next? Comment A (bee sting) or B (bitten tongue).
+
+      #stubbedtoe #firstaid #humanbody #health #science
+    youtube:
+      title: "Wiggling Your Toe Doesn't Mean It's Not Broken #shorts"
+      privacy: public
+      tags: [stubbed toe, broken toe, is my toe broken, toe injury first aid, ice or heat, first aid, human body, science shorts, health]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
+
 # Beispiel (zum Benutzen die Zeilen ohne "# " unter "posts:" einfügen
 # und "posts: []" durch "posts:" ersetzen):
 #
