@@ -259,3 +259,26 @@ What should the Harpers face next? Comment A (bee sting) or B (bitten tongue).
 
 #stubbedtoe #firstaid #humanbody #health #science
 ```
+
+## 2026-12-18-harpers-ep06-muscle-cramp
+- Zeit: 2026-12-18 18:00 (Berlin)
+- Video: `videos/2026-12-18-harpers-ep06-muscle-cramp.mp4`
+- Cover: `videos/2026-12-18-harpers-ep06-muscle-cramp.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your little sister's calf suddenly locks up after soccer, and Dad runs for a banana. "Your body needs potassium!" By the time it helps, the cramp is long gone.
+
+The Harpers, episode 6. Friday, 7 PM: Zoe, 8, comes home from a long soccer game and her calf turns rock hard. Max, 13, asks what to do, and Dr. Liam zooms in to show what a cramp really is.
+
+Your calf has 2 big muscles, the gastrocnemius and the soleus. When one gets tired, it gets too many squeeze signals from its nerve, so its fibers tighten all at once and won't let go. A medium banana has about 420 mg of potassium (USDA). It needs 30 minutes or more to reach your blood, but most cramps are over in a few seconds, or 10 minutes at the most. Stretching works faster: it pulls on a tiny sensor in the tendon, the Golgi tendon organ, and that sensor tells the muscle to relax.
+
+Cramp first aid, the way the NHS puts it: straighten the leg and pull your toes toward your knee for about 30 seconds. Gently rub the calf, then walk around a little once it lets go, like Zoe does in the Harpers' kitchen. Mom's painkiller won't help during the cramp, it's over before the pill starts working. Cramps that last over 10 minutes, keep coming back a lot, or come with numbness or swelling? See a doctor.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (sunburn) or B (brain freeze).
+
+#musclecramp #legcramp #humanbody #health #science
+```
