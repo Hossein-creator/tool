@@ -282,3 +282,26 @@ What should the Harpers face next? Comment A (sunburn) or B (brain freeze).
 
 #musclecramp #legcramp #humanbody #health #science
 ```
+
+## 2026-12-18-leech-bite
+- Zeit: 2026-12-18 16:00 (Berlin)
+- Video: `videos/2026-12-18-leech-bite.mp4`
+- Cover: `videos/2026-12-18-leech-bite.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+A leech, about 5 centimeters long, grabs your leg in a lake. We zoomed into your skin to see why the bite won't stop bleeding.
+
+Stage 1, jaws saw in: its sucker holds on, then 3 tiny jaws, each with about 100 teeth, saw back and forth. Stage 2, Y-shaped cut: from above, the cut looks like the letter Y, and its spit numbs the spot, so you often don't feel it. Stage 3, drinking: it can drink up to 10 times its own weight in blood, in about 30 minutes. Stage 4, still bleeding: its spit has hirudin, which stops your blood from clotting, so the bite can keep oozing for up to 10 hours.
+
+Then a clot finally forms and the little Y heals.
+
+Leech on you? Slide a fingernail under the sucker at the thin end and pop it off. Don't pull it, burn it or salt it, that can make it spit back into the bite. Wash the spot and press on it. Bleeding that won't stop, or red, hot skin later? See a doctor.
+
+Not medical advice.
+
+Which bite should we zoom into next? Comment below.
+
+#leech #animalbite #humanbody #biology #science
+```
