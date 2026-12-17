@@ -5,10 +5,11 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 17.12.2026, 10:05 (Berlin)
+Stand: 17.12.2026, 16:05 (Berlin)
 
 Status:
-- 17.12. Harpers Ep. 3 (Fieber) gepostet: YT https://youtube.com/shorts/BzG9K3j2d0Y, IG https://www.instagram.com/reel/DhC0BchBBXh/ – als Nächstes Feuerameise 16:00, Harpers Ep. 4 18:00.
+- 17.12. Feuerameise gepostet: YT https://youtube.com/shorts/OHhksIdnl4k, IG https://www.instagram.com/reel/DhDdMtazWiq/ – als Nächstes Harpers Ep. 4 18:00.
+- 17.12. Harpers Ep. 3 (Fieber) gepostet: YT https://youtube.com/shorts/BzG9K3j2d0Y, IG https://www.instagram.com/reel/DhC0BchBBXh/
 - 16.12. Harpers Ep. 2 (verbrannte Hand) gepostet: YT https://youtube.com/shorts/4Tzs3Tm1_Zk, IG https://www.instagram.com/reel/DhBGGKHQvjs/ – alle 3 vom 16.12. erledigt.
 - 16.12. Schlangenbiss gepostet: YT https://youtube.com/shorts/B6d56-Z1qq0, IG https://www.instagram.com/reel/DhA4XoTI-8g/
 - 16.12. Harpers Ep. 1 (Nasenbluten) gepostet: YT https://youtube.com/shorts/jVoPCF4XHxA, IG https://www.instagram.com/reel/DhAPK2WBGqV/
@@ -27,7 +28,7 @@ Bekannte Probleme:
   fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y (Bild 3).
+- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 16.12.2026, ca. 22:35 (Berlin)
