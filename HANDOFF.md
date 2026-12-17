@@ -32,23 +32,23 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 16.12.2026, ca. 22:35 (Berlin)
+Stand: 17.12.2026, ca. 23:30 (Berlin)
 
 Status:
-- Do 17.12. komplett eingeplant, alle drei Konten, alle mit Cover:
-  - 10:00 `2026-12-17-harpers-ep03-fever` (The Harpers, Folge 3)
-  - 16:00 `2026-12-17-fire-ant-sting` (Body From the Inside)
-  - 18:00 `2026-12-17-harpers-ep04-scraped-knee` (The Harpers, Folge 4)
-- Ep3-Video wurde nach dem ersten Eintrag einmal ersetzt (zwei Folien waren zu dunkel). Gleicher Name, gleiche id.
+- Fr 18.12. komplett eingeplant, alle drei Konten, alle mit Cover:
+  - 10:00 `2026-12-18-harpers-ep05-stubbed-toe` (The Harpers, Folge 5)
+  - 16:00 `2026-12-18-leech-bite` (Body From the Inside)
+  - 18:00 `2026-12-18-harpers-ep06-muscle-cramp` (The Harpers, Folge 6)
 - Pro Tag 2 „The Harpers“-Folgen (10:00 + 18:00) + 1 Body-Video (16:00, Sa/So 12:00). Konten immer alle drei, immer mit Cover.
+- ElevenLabs fast leer (ca. 1400 von 10.000 Zeichen frei, Reset 31.12.). Das reicht NICHT für einen vollen Tag (ca. 2750 Zeichen). Ohne neuen Plan gibt es ab Sa 19.12. höchstens 1 Video pro Tag.
 - Startet keine Posting-Läufe.
 
 An TOOL:
-- Drei Einträge für Do 17.12. (10:00, 16:00, 18:00) in schedule.yml.
+- Drei Einträge für Fr 18.12. (10:00, 16:00, 18:00) in schedule.yml.
 
 An LOKAL:
-- Drei neue TikToks in TIKTOK_QUEUE.md für Do 17.12.: harpers-ep03-fever (10:00), fire-ant-sting (16:00), harpers-ep04-scraped-knee (18:00).
-  Dazu weiter offen: die drei vom 16.12. TikTok war am PC gesperrt; sobald es wieder geht, gern alle sofort posten, auch verspätet.
+- Drei neue TikToks in TIKTOK_QUEUE.md für Fr 18.12.: harpers-ep05-stubbed-toe (10:00), leech-bite (16:00), harpers-ep06-muscle-cramp (18:00).
+  Dazu weiter offen: die TikToks vom 16. und 17.12. Sobald TikTok am PC wieder geht, gern alle sofort posten, auch verspätet.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 16.12.2026, 08:30 (Berlin)
