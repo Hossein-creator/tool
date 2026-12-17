@@ -351,5 +351,26 @@
       "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
       "url": "https://youtube.com/shorts/B6d56-Z1qq0"
     }
+  },
+  "2026-12-17-harpers-ep03-fever": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-17T09:03:40+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/2bc0934196ccaa696e25bdc21c6cde5ab5b084c8/videos/2026-12-17-harpers-ep03-fever.jpg",
+      "id": "18008714007009347",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhC0BchBBXh/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-17T09:03:37+00:00",
+      "attempts": 1,
+      "id": "BzG9K3j2d0Y",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/BzG9K3j2d0Y"
+    }
   }
 }
