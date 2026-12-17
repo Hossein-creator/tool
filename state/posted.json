@@ -352,6 +352,27 @@
       "url": "https://youtube.com/shorts/B6d56-Z1qq0"
     }
   },
+  "2026-12-17-fire-ant-sting": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-17T15:03:28+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/fdc3995d6f3b872825f76389c0f67149baf35011/videos/2026-12-17-fire-ant-sting.jpg",
+      "id": "17904274188615324",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhDdMtazWiq/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-17T15:03:26+00:00",
+      "attempts": 1,
+      "id": "OHhksIdnl4k",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/OHhksIdnl4k"
+    }
+  },
   "2026-12-17-harpers-ep03-fever": {
     "bodyfromtheinside_ig": {
       "at": "2026-12-17T09:03:40+00:00",
