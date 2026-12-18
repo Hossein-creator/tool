@@ -414,5 +414,26 @@
       "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
       "url": "https://youtube.com/shorts/33UZAhQNWMI"
     }
+  },
+  "2026-12-18-harpers-ep05-stubbed-toe": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-18T09:03:56+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/55fca892180c3ccc19e850d7832af4e8df72733e/videos/2026-12-18-harpers-ep05-stubbed-toe.jpg",
+      "id": "18128200352286111",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhFY2W-OH0x/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-18T09:03:54+00:00",
+      "attempts": 1,
+      "id": "OPfnq_PzAxY",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/OPfnq_PzAxY"
+    }
   }
 }
