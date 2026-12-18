@@ -435,5 +435,26 @@
       "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
       "url": "https://youtube.com/shorts/OPfnq_PzAxY"
     }
+  },
+  "2026-12-18-leech-bite": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-18T15:03:43+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/7d5003d141c8f65da132e5b7a50e7d4a58b21f16/videos/2026-12-18-leech-bite.jpg",
+      "id": "18131507428667860",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhGCBSsyRAc/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-18T15:03:41+00:00",
+      "attempts": 1,
+      "id": "75BhHCZdPqI",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/75BhHCZdPqI"
+    }
   }
 }
