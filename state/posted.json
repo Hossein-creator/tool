@@ -436,6 +436,27 @@
       "url": "https://youtube.com/shorts/OPfnq_PzAxY"
     }
   },
+  "2026-12-18-harpers-ep06-muscle-cramp": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-18T17:03:37+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/505292a4cf41a8886796fc5490d28a3647f224e3/videos/2026-12-18-harpers-ep06-muscle-cramp.jpg",
+      "id": "18106997714450923",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhGPvoGoCWf/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-18T17:03:34+00:00",
+      "attempts": 1,
+      "id": "-7ZK_8lmnPc",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/-7ZK_8lmnPc"
+    }
+  },
   "2026-12-18-leech-bite": {
     "bodyfromtheinside_ig": {
       "at": "2026-12-18T15:03:43+00:00",
