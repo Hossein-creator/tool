@@ -305,3 +305,26 @@ Which bite should we zoom into next? Comment below.
 
 #leech #animalbite #humanbody #biology #science
 ```
+
+## 2026-12-19-harpers-ep07-bitten-tongue
+- Zeit: 2026-12-19 10:00 (Berlin)
+- Video: `videos/2026-12-19-harpers-ep07-bitten-tongue.mp4`
+- Cover: `videos/2026-12-19-harpers-ep07-bitten-tongue.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your big brother bites his tongue at lunch and his mouth fills with red. Dad grabs the car keys, then Mom hands him the worst snack: salty chips.
+
+The Harpers, episode 7. Saturday, noon: Max, 13, wolfs down a sandwich and bites his tongue. Zoe, 8, asks what to do, and Dr. Liam zooms in to show why a tiny cut bleeds so much.
+
+Your tongue is made of 8 muscles, 4 that change its shape and 4 that move it around, and they're full of blood vessels. That's why even a small cut bleeds a lot. And spit mixes with the blood, so a few drops look like a whole mouthful. Good news: spit has a protein called histatin that helps new cells close the cut (Oudhoff, 2008), and in a 2003 study mouth wounds closed faster than skin wounds. It doesn't take weeks, it's usually a few days.
+
+Bitten tongue first aid, the way St John Ambulance puts it: sit up, lean forward and spit out the blood. Press a clean cloth on the cut for 10 minutes. Suck on an ice cube to calm the swelling. Skip salty, spicy or crunchy food for a couple of days, it stings and rubs the cut open. Still bleeding after 15 minutes, a deep gaping cut, or fever and pus later? See a doctor.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (bee sting) or B (pins and needles).
+
+#bittentongue #firstaid #humanbody #health #science
+```

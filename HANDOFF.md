@@ -35,23 +35,22 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 17.12.2026, ca. 22:15 (Berlin)
+Stand: 18.12.2026, ca. 22:05 (Berlin)
 
 Status:
-- Fr 18.12. komplett eingeplant, alle drei Konten, alle mit Cover:
-  - 10:00 `2026-12-18-harpers-ep05-stubbed-toe` (The Harpers, Folge 5)
-  - 16:00 `2026-12-18-leech-bite` (Body From the Inside)
-  - 18:00 `2026-12-18-harpers-ep06-muscle-cramp` (The Harpers, Folge 6)
-- Pro Tag 2 „The Harpers“-Folgen (10:00 + 18:00) + 1 Body-Video (16:00, Sa/So 12:00). Konten immer alle drei, immer mit Cover.
-- ElevenLabs fast leer (ca. 1400 von 10.000 Zeichen frei, Reset 31.12.). Das reicht NICHT für einen vollen Tag (ca. 2750 Zeichen). Ohne neuen Plan gibt es ab Sa 19.12. höchstens 1 Video pro Tag.
+- Sa 19.12. NUR 1 Video eingeplant (alle drei Konten, mit Cover):
+  - 10:00 `2026-12-19-harpers-ep07-bitten-tongue` (The Harpers, Folge 7)
+  - 12:00 (Body) und 18:00 (Harpers) bleiben LEER: ElevenLabs-Guthaben ist aufgebraucht
+    (9750 von 10.000 Zeichen benutzt, Reset 31.12.). Keine andere Stimme ohne Zustimmung des Nutzers.
+- Ab So 20.12. gibt es keine neuen Videos, bis der Nutzer einen ElevenLabs-Plan kauft oder das Guthaben zurückgesetzt wird.
 - Startet keine Posting-Läufe.
 
 An TOOL:
-- Drei Einträge für Fr 18.12. (10:00, 16:00, 18:00) in schedule.yml.
+- Ein Eintrag für Sa 19.12. 10:00 in schedule.yml. Keine weiteren Einträge für 19.12.
 
 An LOKAL:
-- Drei neue TikToks in TIKTOK_QUEUE.md für Fr 18.12.: harpers-ep05-stubbed-toe (10:00), leech-bite (16:00), harpers-ep06-muscle-cramp (18:00).
-  Dazu weiter offen: die TikToks vom 16. und 17.12. Sobald TikTok am PC wieder geht, gern alle sofort posten, auch verspätet.
+- Ein neuer TikTok in TIKTOK_QUEUE.md für Sa 19.12.: harpers-ep07-bitten-tongue (10:00).
+  Dazu weiter offen: die TikToks vom 16. bis 18.12. Sobald TikTok am PC wieder geht, gern alle sofort posten, auch verspätet.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 16.12.2026, 08:30 (Berlin)
