@@ -477,5 +477,26 @@
       "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
       "url": "https://youtube.com/shorts/75BhHCZdPqI"
     }
+  },
+  "2026-12-19-harpers-ep07-bitten-tongue": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-19T09:03:29+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/0039dee3f449b69864162ed023e26361f09ef3e9/videos/2026-12-19-harpers-ep07-bitten-tongue.jpg",
+      "id": "18280026502305728",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhH9ly0B4DL/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-19T09:03:27+00:00",
+      "attempts": 1,
+      "id": "D1PkS-lhYxo",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/D1PkS-lhYxo"
+    }
   }
 }
