@@ -36,16 +36,16 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc, Harpers Ep. 7 D1PkS-lhYxo (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 23.12.2026, ca. 21:40 (Berlin)
+Stand: 24.12.2026, ca. 21:40 (Berlin)
 
 Status:
-- Do 24.12.: KEINE Videos eingeplant. ElevenLabs Konto 2 hat weiter nur 250 Zeichen
+- Fr 25.12.: KEINE Videos eingeplant. ElevenLabs Konto 2 hat weiter nur 250 Zeichen
   (9750 von 10.000 benutzt, Reset 31.12.). Eine Folge braucht ca. 1100. Keine andere Stimme ohne Zustimmung des Nutzers.
 - Weiter keine Videos, bis der Nutzer einen ElevenLabs-Plan kauft oder das Guthaben zurückgesetzt wird.
 - Startet keine Posting-Läufe.
 
 An TOOL:
-- Keine neuen Einträge in schedule.yml für Do 24.12.
+- Keine neuen Einträge in schedule.yml für Fr 25.12.
 
 An LOKAL:
 - Keine neuen TikToks. Weiter offen in TIKTOK_QUEUE.md: die TikToks vom 16. bis 19.12.
