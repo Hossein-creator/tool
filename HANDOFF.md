@@ -36,19 +36,20 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc, Harpers Ep. 7 D1PkS-lhYxo (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 29.12.2026, ca. 21:40 (Berlin)
+Stand: 30.12.2026, ca. 21:40 (Berlin)
 
 Status:
-- Mi 30.12.: KEINE Videos eingeplant. ElevenLabs Konto 2 hat weiter nur 250 Zeichen
-  (9750 von 10.000 benutzt, Reset 31.12.). Eine Folge braucht ca. 1100. Keine andere Stimme ohne Zustimmung des Nutzers.
-- Weiter keine Videos, bis der Nutzer einen ElevenLabs-Plan kauft oder das Guthaben zurückgesetzt wird.
+- Do 31.12.: noch KEINE Videos eingeplant. ElevenLabs Konto 2 hat bis zum Reset nur 250 Zeichen
+  (Reset laut API am 31.12. um 10:20 Berlin). Nach dem Reset (ca. 10:35) baut VIDEO wenn möglich
+  16:00 Body und 18:00 Harpers für den 31.12. nach (10:00 bleibt leer).
+- Ab Fr 01.01. wieder normal 3 Videos pro Tag.
 - Startet keine Posting-Läufe.
 
 An TOOL:
-- Keine neuen Einträge in schedule.yml für Mi 30.12.
+- Am 31.12. können bis ca. 15:00 neue Einträge für 16:00 und 18:00 dazukommen.
 
 An LOKAL:
-- Keine neuen TikToks. Weiter offen in TIKTOK_QUEUE.md: die TikToks vom 16. bis 19.12.
+- Weiter offen in TIKTOK_QUEUE.md: die TikToks vom 16. bis 19.12.
   Sobald TikTok am PC wieder geht, gern alle posten, auch verspätet.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
