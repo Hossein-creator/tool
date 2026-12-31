@@ -389,3 +389,26 @@ Which sting should we zoom into next? Comment below.
 
 #stingingnettle #firstaid #humanbody #biology #science
 ```
+
+## 2027-01-01-harpers-ep10-blister
+- Zeit: 2027-01-01 18:00 (Berlin)
+- Video: `videos/2027-01-01-harpers-ep10-blister.mp4`
+- Cover: `videos/2027-01-01-harpers-ep10-blister.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your mom walks home in brand-new shoes and gets a huge blister. Then your brother Max, 13, grabs a needle to pop it, just like in a TikTok he saw.
+
+The Harpers, episode 10. Friday, 5 PM: Mom walks 3 miles home from the New Year's sale. Zoe, 8, asks what to do, and Dr. Liam zooms in X100, then X500.
+
+When a shoe rubs, the epidermis splits: its top layer tears away from the layer below. Clear fluid called serum fills the gap like a cushion, and new skin grows underneath it. The NHS says most blisters heal on their own in about 7 days.
+
+What helps: leave it closed and don't peel the skin, it's a free bandage. Cover it with a soft plaster or a hydrocolloid blister pad. If it pops by itself, wash it gently and cover it again. Skip those new shoes for 1 week and wear old sneakers. Red, hot, swollen skin, pus or a fever? That can be infection, so see a doctor or call NHS 111 in the UK.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (paper cut) or B (splinter).
+
+#blister #firstaid #humanbody #health #science
+```
