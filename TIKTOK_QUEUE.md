@@ -370,3 +370,22 @@ What should the Harpers face next? Comment A (brain freeze) or B (hiccups).
 
 #pinsandneedles #firstaid #humanbody #health #science
 ```
+
+## 2027-01-01-stinging-nettle
+- Zeit: 2027-01-01 16:00 (Berlin)
+- Video: `videos/2027-01-01-stinging-nettle.mp4`
+- Cover: `videos/2027-01-01-stinging-nettle.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Don't rub a nettle sting. Every nettle hair has a tip made of silica, the stuff in glass, and it snaps off like a tiny needle. We zoomed in x400 to see what happens inside your skin.
+
+Stage 1, glass tip snaps: touch the hair and the tip breaks off in 1 second. Stage 2, the needle injects: histamine and acetylcholine go straight into your skin. Stage 3, acids burn on: a 2006 study in Annals of Botany found oxalic and tartaric acid in nettle hairs and linked them to the burn that lasts for hours. Stage 4, white bumps: mast cells dump more histamine, so you get white bumps and red skin. Most of it fades within 24 hours.
+
+First aid: hands off, wash the spot with soap and water, then pull the tiny hairs out with sticky tape. Can't breathe, face swelling, feeling faint? Call 911 right away.
+
+Which sting should we zoom into next? Comment below.
+
+#stingingnettle #firstaid #humanbody #biology #science
+```
