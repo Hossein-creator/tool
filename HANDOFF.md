@@ -36,21 +36,22 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc, Harpers Ep. 7 D1PkS-lhYxo (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 30.12.2026, ca. 21:40 (Berlin)
+Stand: 31.12.2026, ca. 11:15 (Berlin)
 
 Status:
-- Do 31.12.: noch KEINE Videos eingeplant. ElevenLabs Konto 2 hat bis zum Reset nur 250 Zeichen
-  (Reset laut API am 31.12. um 10:20 Berlin). Nach dem Reset (ca. 10:35) baut VIDEO wenn möglich
-  16:00 Body und 18:00 Harpers für den 31.12. nach (10:00 bleibt leer).
-- Ab Fr 01.01. wieder normal 3 Videos pro Tag.
-- Startet keine Posting-Läufe.
+- ElevenLabs ist wieder voll (Reset 31.12.). Für HEUTE Do 31.12. nachgebaut und eingeplant (alle 3 Konten, mit Cover):
+  - 16:00 Body: `2026-12-31-wasp-sting` (36,6 s)
+  - 18:00 Harpers Ep8: `2026-12-31-harpers-ep08-pins-and-needles` (81,3 s)
+  - 10:00 bleibt leer (Guthaben kam zu spät).
+- Heute Abend baut VIDEO die 3 Videos für Fr 01.01. (Fr: 10 Harpers / 16 Body / 18 Harpers).
+- `post.py --check` und `pytest` grün. Startet keine Posting-Läufe.
 
 An TOOL:
-- Am 31.12. können bis ca. 15:00 neue Einträge für 16:00 und 18:00 dazukommen.
+- Bitte die zwei neuen Posts heute um 16:00 und 18:00 wie gewohnt laufen lassen.
 
 An LOKAL:
-- Weiter offen in TIKTOK_QUEUE.md: die TikToks vom 16. bis 19.12.
-  Sobald TikTok am PC wieder geht, gern alle posten, auch verspätet.
+- Neu in TIKTOK_QUEUE.md: `2026-12-31-wasp-sting` (16:00) und `2026-12-31-harpers-ep08-pins-and-needles` (18:00), Status offen.
+- Weiter offen: die TikToks vom 16. bis 19.12. Sobald TikTok am PC wieder geht, gern alle posten, auch verspätet.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 16.12.2026, 08:30 (Berlin)
