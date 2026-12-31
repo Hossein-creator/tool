@@ -347,3 +347,26 @@ Which sting should we zoom into next? Comment below.
 
 #waspsting #firstaid #humanbody #biology #science
 ```
+
+## 2026-12-31-harpers-ep08-pins-and-needles
+- Zeit: 2026-12-31 18:00 (Berlin)
+- Video: `videos/2026-12-31-harpers-ep08-pins-and-needles.mp4`
+- Cover: `videos/2026-12-31-harpers-ep08-pins-and-needles.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your little sister's foot falls asleep and she can't feel it. Dad yells the advice his old soccer coach gave him in 1995: stomp on it!
+
+The Harpers, episode 8. Thursday, 3 PM: Zoe, 8, sits on her foot for 40 minutes. Max, 13, asks what to do, and Dr. Liam zooms in X100.
+
+Doctors call it paresthesia. Nerves send signals at up to 120 meters per second, about 270 mph. Sitting squeezes the nerve and its blood vessel, so the foot goes numb. When the pressure stops, the nerve fires random signals at once: that's the tingle. Stomping is risky, because a numb foot can't feel the floor and an ankle twists easily.
+
+What the NHS says to do: sit down, take the weight off, stretch the leg and wiggle the toes. It usually fades in a few minutes. Don't sit on the same spot again. Won't go away or keeps coming back? See a doctor. Sudden numbness on 1 side, like a stroke? Call 911 (999 in the UK).
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (brain freeze) or B (hiccups).
+
+#pinsandneedles #firstaid #humanbody #health #science
+```
