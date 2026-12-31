@@ -498,5 +498,26 @@
       "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
       "url": "https://youtube.com/shorts/D1PkS-lhYxo"
     }
+  },
+  "2026-12-31-wasp-sting": {
+    "bodyfromtheinside_ig": {
+      "at": "2026-12-31T15:03:34+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/40454997af6e5cc7b27b511f0fa0514a5c8fa565/videos/2026-12-31-wasp-sting.jpg",
+      "id": "17959877142346417",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhngVjoFTLq/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2026-12-31T15:03:32+00:00",
+      "attempts": 1,
+      "id": "0RBGs9pF-Xk",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/0RBGs9pF-Xk"
+    }
   }
 }
