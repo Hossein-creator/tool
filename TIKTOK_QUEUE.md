@@ -412,3 +412,26 @@ What should the Harpers face next? Comment A (paper cut) or B (splinter).
 
 #blister #firstaid #humanbody #health #science
 ```
+
+## 2027-01-01-harpers-ep09-too-spicy
+- Zeit: 2027-01-01 10:00 (Berlin)
+- Video: `videos/2027-01-01-harpers-ep09-too-spicy.mp4`
+- Cover: `videos/2027-01-01-harpers-ep09-too-spicy.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your big brother drowns his taco in hot sauce, and Dad runs over with the worst drink there is: ice water.
+
+The Harpers, episode 9. Friday, 1 PM: Max, 13, tries Dad's new hot sauce. Zoe asks what he should drink, and Dr. Liam zooms in X100.
+
+The heat comes from capsaicin, and capsaicin is an oil. Water and oil don't mix, so water just washes it around your mouth. Capsaicin locks onto TRPV1, the sensor that normally fires above 109 degrees Fahrenheit (43 C), so your brain thinks your mouth is really burning. Nothing is burned. It's a false alarm.
+
+What helps: a glass of cold milk, because the protein casein grabs the capsaicin. Bread or rice soaks up the oil. Then wait about 10 minutes. Don't rub your eyes with hot sauce on your fingers, wash your hands with soap first. Trouble breathing, chest pain or vomiting that won't stop? Call 911 (999 in the UK).
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (sunburn) or B (bee sting).
+
+#spicyfood #firstaid #humanbody #health #science
+```
