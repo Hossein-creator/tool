@@ -328,3 +328,22 @@ What should the Harpers face next? Comment A (bee sting) or B (pins and needles)
 
 #bittentongue #firstaid #humanbody #health #science
 ```
+
+## 2026-12-31-wasp-sting
+- Zeit: 2026-12-31 16:00 (Berlin)
+- Video: `videos/2026-12-31-wasp-sting.mp4`
+- Cover: `videos/2026-12-31-wasp-sting.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Don't swat it. A bee's stinger gets stuck, but a wasp's stinger is smooth, so one yellowjacket can sting you again and again. We zoomed in x300 to see what happens inside your skin.
+
+Stage 1, smooth stinger: a bee's stinger has about 10 barbs and stays in. A wasp's slides back out and stabs again. Stage 2, cells break: wasp venom has phospholipase, an enzyme that breaks open your skin cells, and that's the burn. Stage 3, venom spreads: hyaluronidase cuts the glue between your cells, so the venom moves wider. Stage 4, red and swollen: mast cells dump histamine. Most of it fades in a few hours to 2 days.
+
+First aid: walk away instead of swatting, wash the spot with soap and water, and cool it for 10 minutes. Can't breathe, face swelling, feeling faint? Call 911 right away.
+
+Which sting should we zoom into next? Comment below.
+
+#waspsting #firstaid #humanbody #biology #science
+```

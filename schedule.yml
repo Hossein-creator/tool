@@ -636,6 +636,30 @@ posts:
     tiktok:
       cover_timestamp_ms: 0
 
+  - id: 2026-12-31-wasp-sting
+    video: videos/2026-12-31-wasp-sting.mp4
+    cover: videos/2026-12-31-wasp-sting.jpg
+    publish_at: "2026-12-31 16:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
+    caption: |
+      Don't swat it. A bee's stinger gets stuck, but a wasp's stinger is smooth, so one yellowjacket can sting you again and again. We zoomed in x300 to see what happens inside your skin.
+
+      Stage 1, smooth stinger: a bee's stinger has about 10 barbs and stays in. A wasp's slides back out and stabs again. Stage 2, cells break: wasp venom has phospholipase, an enzyme that breaks open your skin cells, and that's the burn. Stage 3, venom spreads: hyaluronidase cuts the glue between your cells, so the venom moves wider. Stage 4, red and swollen: mast cells dump histamine. Most of it fades in a few hours to 2 days.
+
+      First aid: walk away instead of swatting, wash the spot with soap and water, and cool it for 10 minutes. Can't breathe, face swelling, feeling faint? Call 911 right away.
+
+      Which sting should we zoom into next? Comment below.
+
+      #waspsting #firstaid #humanbody #biology #science
+    youtube:
+      title: "Why A Wasp Can Sting You Again And Again #shorts"
+      privacy: public
+      tags: [wasp sting, yellowjacket sting, why can wasps sting multiple times, bee vs wasp, wasp venom, histamine, first aid, human body, science shorts]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
+
 # Beispiel (zum Benutzen die Zeilen ohne "# " unter "posts:" einfügen
 # und "posts: []" durch "posts:" ersetzen):
 #
