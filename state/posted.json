@@ -562,6 +562,27 @@
       "url": "https://youtube.com/shorts/fHljgUIVZiQ"
     }
   },
+  "2027-01-01-harpers-ep10-blister": {
+    "bodyfromtheinside_ig": {
+      "at": "2027-01-01T17:03:32+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/7226f150de0604ba511a4b75c51b1a200575b02a/videos/2027-01-01-harpers-ep10-blister.jpg",
+      "id": "17993715798096076",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhqS3LLBmG4/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2027-01-01T17:03:30+00:00",
+      "attempts": 1,
+      "id": "-ZEBehwMkNA",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/-ZEBehwMkNA"
+    }
+  },
   "2027-01-01-stinging-nettle": {
     "bodyfromtheinside_ig": {
       "at": "2027-01-01T15:03:22+00:00",
