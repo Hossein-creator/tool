@@ -48,7 +48,7 @@ Status:
   - 10:00 Harpers Ep11: `2027-01-02-harpers-ep11-snow-sunburn` (84,6 s)
   - 12:00 Body: `2027-01-02-cat-scratch` (39,9 s)
   - 18:00 Harpers Ep12: `2027-01-02-harpers-ep12-sneezing-fit` (79,9 s)
-- ElevenLabs Konto 2: ca. 2600 von 10000 Zeichen frei (Reset 30.01.), reicht für ca. 1 weiteren Tag (3 Videos).
+- ElevenLabs Konto 2: ca. 2080 von 10000 Zeichen frei (Reset 30.01.). Reicht NICHT mehr für einen vollen Tag (3 Videos brauchen ca. 3000), nur noch für 1 Harpers + 1 Body.
 - `post.py --check` und `pytest` grün. Startet keine Posting-Läufe.
 
 An TOOL:
