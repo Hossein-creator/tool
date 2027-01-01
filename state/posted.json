@@ -561,5 +561,26 @@
       "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
       "url": "https://youtube.com/shorts/fHljgUIVZiQ"
     }
+  },
+  "2027-01-01-stinging-nettle": {
+    "bodyfromtheinside_ig": {
+      "at": "2027-01-01T15:03:22+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/65976226228cc6d633f6c4a5ba840c3023aa087c/videos/2027-01-01-stinging-nettle.jpg",
+      "id": "18207150922389555",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhqFHAxFKG_/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2027-01-01T15:03:20+00:00",
+      "attempts": 1,
+      "id": "zp1bGCL2RMo",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/zp1bGCL2RMo"
+    }
   }
 }
