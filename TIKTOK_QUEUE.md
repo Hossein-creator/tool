@@ -458,3 +458,26 @@ What should the Harpers face next? Comment A (bump on the head) or B (dog bite).
 
 #sunburn #skincare #humanbody #health #science
 ```
+
+## 2027-01-02-harpers-ep12-sneezing-fit
+- Zeit: 2027-01-02 18:00 (Berlin)
+- Video: `videos/2027-01-02-harpers-ep12-sneezing-fit.mp4`
+- Cover: `videos/2027-01-02-harpers-ep12-sneezing-fit.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your sister Zoe sneezes 7 times in a row. Then your brother Max, 13, tries to hold one in by pinching his nose shut.
+
+The Harpers, episode 12. Saturday, 11 AM: Dad carries 4 dusty Christmas boxes down from the attic. Max asks what to do, and Dr. Liam zooms in X500.
+
+Dust lands on tiny nerve endings inside your nose, and they send an alarm to the sneeze center in your brain stem. Your chest squeezes, your eyes shut, and air blasts out. An MIT study in JAMA (2020) found the spray can travel up to 26 feet.
+
+Holding it in is a bad idea: it pushes pressure into your ears and throat, and BMJ Case Reports (2018) described a man who tore his throat that way. Let it out into a tissue or your elbow, open a window, wear a mask for dusty jobs, and wash your hands for 20 seconds. And no, your heart doesn't stop when you sneeze. Sneezing for weeks, itchy eyes or trouble breathing? See a doctor.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (choking on water) or B (frostbite).
+
+#sneeze #allergies #humanbody #health #science
+```
