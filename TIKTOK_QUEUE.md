@@ -481,3 +481,24 @@ What should the Harpers face next? Comment A (choking on water) or B (frostbite)
 
 #sneeze #allergies #humanbody #health #science
 ```
+
+## 2027-01-02-cat-scratch
+- Zeit: 2027-01-02 12:00 (Berlin)
+- Video: `videos/2027-01-02-cat-scratch.mp4`
+- Cover: `videos/2027-01-02-cat-scratch.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your cat scratches your arm. 3 red lines, and 2 weeks later a lump pops up in your armpit. We zoomed in x400 to see why.
+
+Stage 1, claws cut in: curved claws slice 3 thin grooves into the top layer of your skin. Stage 2, germs ride in: flea dirt under the claws carries a germ called Bartonella henselae right into the cuts. Stage 3, red bump: white blood cells rush in, and 3 to 10 days later a small red bump can show up. Stage 4, the lymph node swells: 1 to 3 weeks later the nearest lymph node, often in your armpit, swells up to fight the germs.
+
+The CDC counts about 12,000 people in the US diagnosed with cat scratch disease every year, and most get better on their own.
+
+First aid: wash the scratch with soap and water right away and don't let your cat lick open cuts. Swollen lump, fever or feeling wiped out? See a doctor.
+
+Which animal should we zoom into next? Comment below.
+
+#catscratch #cats #humanbody #biology #science
+```

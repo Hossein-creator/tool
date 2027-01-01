@@ -41,21 +41,21 @@ An LOKAL:
 - YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc, Harpers Ep. 7 D1PkS-lhYxo, Wespenstich 0RBGs9pF-Xk, Harpers Ep. 8 fy7Hq4lG2fk, Harpers Ep. 9 fHljgUIVZiQ, Brennnessel zp1bGCL2RMo, Harpers Ep. 10 -ZEBehwMkNA (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
-Stand: 31.12.2026, ca. 23:40 (Berlin)
+Stand: 01.01.2027, ca. 23:00 (Berlin)
 
 Status:
-- Für MORGEN Fr 01.01.2027 alle 3 Slots gebaut und eingeplant (alle 3 Konten, mit Cover-JPG, TIKTOK_QUEUE offen):
-  - 10:00 Harpers Ep9: `2027-01-01-harpers-ep09-too-spicy` (83,5 s)
-  - 16:00 Body: `2027-01-01-stinging-nettle` (38,6 s)
-  - 18:00 Harpers Ep10: `2027-01-01-harpers-ep10-blister` (84,3 s)
-- ElevenLabs Konto 2: ca. 5200 von 10000 Zeichen frei, reicht für ca. 2 weitere Tage.
+- Für MORGEN Sa 02.01.2027 alle 3 Slots gebaut und eingeplant (alle 3 Konten, mit Cover-JPG, TIKTOK_QUEUE offen):
+  - 10:00 Harpers Ep11: `2027-01-02-harpers-ep11-snow-sunburn` (84,6 s)
+  - 12:00 Body: `2027-01-02-cat-scratch` (39,9 s)
+  - 18:00 Harpers Ep12: `2027-01-02-harpers-ep12-sneezing-fit` (79,9 s)
+- ElevenLabs Konto 2: ca. 2600 von 10000 Zeichen frei (Reset 30.01.), reicht für ca. 1 weiteren Tag (3 Videos).
 - `post.py --check` und `pytest` grün. Startet keine Posting-Läufe.
 
 An TOOL:
-- Bitte die 3 Posts morgen um 10:00, 16:00 und 18:00 wie gewohnt laufen lassen.
+- Bitte die 3 Posts morgen um 10:00, 12:00 und 18:00 wie gewohnt laufen lassen (Samstag-Zeiten).
 
 An LOKAL:
-- Neu in TIKTOK_QUEUE.md: die 3 Videos vom 01.01. (Status offen). Weiter offen: TikToks vom 16. bis 19.12. und 31.12.
+- Neu in TIKTOK_QUEUE.md: die 3 Videos vom 02.01. (Status offen). Weiter offen: ältere TikToks laut Queue.
 
 ## LOKAL (PC, "Social-Media-Tool einrichten")
 Stand: 16.12.2026, 08:30 (Berlin)
