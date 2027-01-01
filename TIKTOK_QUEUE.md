@@ -435,3 +435,26 @@ What should the Harpers face next? Comment A (sunburn) or B (bee sting).
 
 #spicyfood #firstaid #humanbody #health #science
 ```
+
+## 2027-01-02-harpers-ep11-snow-sunburn
+- Zeit: 2027-01-02 10:00 (Berlin)
+- Video: `videos/2027-01-02-harpers-ep11-snow-sunburn.mp4`
+- Cover: `videos/2027-01-02-harpers-ep11-snow-sunburn.jpg` (in TikTok Studio als Titelbild hochladen; Cover ist auch die letzte Sekunde im Video)
+- Status: offen
+- Beschreibung:
+
+```
+Your dad goes sledding all day with no sunscreen and comes home with a bright red face and 2 white rings around his eyes. Then your brother Max, 13, runs in with a snowball to rub on it.
+
+The Harpers, episode 11. Saturday, 4 PM, after 5 hours on the sledding hill. Zoe, 8, asks what to do, and Dr. Liam zooms in X100, then X500.
+
+The World Health Organization says fresh snow reflects up to 80% of UV rays, so Dad got hit from the sky and from the ground. UV breaks the DNA in skin cells, damaged cells shut down, and blood rushes in to clean up. That's the red, hot skin.
+
+What helps: a cool shower or a damp, cool towel, not ice. Then aloe vera or a gentle moisturizer, and lots of water, because a burn pulls fluid to the skin. Clouds don't save you: most UV gets through them. Blisters, fever, chills or feeling dizzy? See a doctor. Next time: SPF 30 and goggles, even in winter.
+
+Not medical advice.
+
+What should the Harpers face next? Comment A (bump on the head) or B (dog bite).
+
+#sunburn #skincare #humanbody #health #science
+```

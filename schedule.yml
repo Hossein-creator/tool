@@ -768,6 +768,34 @@ posts:
     tiktok:
       cover_timestamp_ms: 0
 
+  - id: 2027-01-02-harpers-ep11-snow-sunburn
+    video: videos/2027-01-02-harpers-ep11-snow-sunburn.mp4
+    cover: videos/2027-01-02-harpers-ep11-snow-sunburn.jpg
+    publish_at: "2027-01-02 10:00"
+    accounts: [bodyfromtheinside_yt, bodyfromtheinside_tt, bodyfromtheinside_ig]
+    caption: |
+      Your dad goes sledding all day with no sunscreen and comes home with a bright red face and 2 white rings around his eyes. Then your brother Max, 13, runs in with a snowball to rub on it.
+
+      The Harpers, episode 11. Saturday, 4 PM, after 5 hours on the sledding hill. Zoe, 8, asks what to do, and Dr. Liam zooms in X100, then X500.
+
+      The World Health Organization says fresh snow reflects up to 80% of UV rays, so Dad got hit from the sky and from the ground. UV breaks the DNA in skin cells, damaged cells shut down, and blood rushes in to clean up. That's the red, hot skin.
+
+      What helps: a cool shower or a damp, cool towel, not ice. Then aloe vera or a gentle moisturizer, and lots of water, because a burn pulls fluid to the skin. Clouds don't save you: most UV gets through them. Blisters, fever, chills or feeling dizzy? See a doctor. Next time: SPF 30 and goggles, even in winter.
+
+      Not medical advice.
+
+      What should the Harpers face next? Comment A (bump on the head) or B (dog bite).
+
+      #sunburn #skincare #humanbody #health #science
+    youtube:
+      title: "Why You Get Sunburned In The Snow #shorts"
+      privacy: public
+      tags: [sunburn, snow sunburn, winter sunburn, uv rays snow, sunburn treatment, ice on sunburn, human body, science shorts, health]
+    instagram:
+      thumb_offset: 0
+    tiktok:
+      cover_timestamp_ms: 0
+
 # Beispiel (zum Benutzen die Zeilen ohne "# " unter "posts:" einfügen
 # und "posts: []" durch "posts:" ersetzen):
 #
