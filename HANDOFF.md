@@ -5,9 +5,10 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 01.01.2027, 10:08 (Berlin)
+Stand: 01.01.2027, 16:08 (Berlin)
 
 Status:
+- 01.01. Brennnessel (stinging-nettle) gepostet: YT https://youtube.com/shorts/zp1bGCL2RMo, IG https://www.instagram.com/reel/DhqFHAxFKG_/ – 18:00 folgt.
 - 01.01. Harpers Ep. 9 (zu scharf) gepostet: YT https://youtube.com/shorts/fHljgUIVZiQ, IG https://www.instagram.com/reel/DhpcAz4F2xC/ – 16:00 und 18:00 folgen.
 - 31.12. Harpers Ep. 8 (Kribbeln) gepostet: YT https://youtube.com/shorts/fy7Hq4lG2fk, IG https://www.instagram.com/reel/DhnuDmQPMKX/ – beide Posts vom 31.12. erledigt.
 - 31.12. Wespenstich (wasp-sting) gepostet: YT https://youtube.com/shorts/0RBGs9pF-Xk, IG https://www.instagram.com/reel/DhngVjoFTLq/ – Harpers Ep. 8 folgt um 18:00.
@@ -36,7 +37,7 @@ Bekannte Probleme:
   fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc, Harpers Ep. 7 D1PkS-lhYxo, Wespenstich 0RBGs9pF-Xk, Harpers Ep. 8 fy7Hq4lG2fk, Harpers Ep. 9 fHljgUIVZiQ (Bild 3).
+- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc, Harpers Ep. 7 D1PkS-lhYxo, Wespenstich 0RBGs9pF-Xk, Harpers Ep. 8 fy7Hq4lG2fk, Harpers Ep. 9 fHljgUIVZiQ, Brennnessel zp1bGCL2RMo (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 31.12.2026, ca. 23:40 (Berlin)
