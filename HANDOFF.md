@@ -5,9 +5,10 @@ committen, `git pull --rebase`, pushen. Jede Session schreibt nur in ihren eigen
 Bitten an andere: im eigenen Abschnitt als "An [ROLLE]: ...". Keine Secrets ins Repo.
 
 ## TOOL (Cloud, "Social media scheduling tool")
-Stand: 02.01.2027, 10:08 (Berlin)
+Stand: 02.01.2027, 12:08 (Berlin)
 
 Status:
+- 02.01. Katzenkratzer (cat-scratch) gepostet: YT https://youtube.com/shorts/iSvRuyag4cI, IG https://www.instagram.com/reel/DhsOkGNB13A/
 - 02.01. Harpers Ep. 11 (Schnee-Sonnenbrand) gepostet: YT https://youtube.com/shorts/vl3SOtNtur4, IG https://www.instagram.com/reel/DhsA2J0lOTM/
 - 01.01. Harpers Ep. 10 (Blase) gepostet: YT https://youtube.com/shorts/-ZEBehwMkNA, IG https://www.instagram.com/reel/DhqS3LLBmG4/ – alle 3 vom 01.01. erledigt.
 - 01.01. Brennnessel (stinging-nettle) gepostet: YT https://youtube.com/shorts/zp1bGCL2RMo, IG https://www.instagram.com/reel/DhqFHAxFKG_/ – 18:00 folgt.
@@ -39,7 +40,7 @@ Bekannte Probleme:
   fehl, der Post bleibt ok.)
 
 An LOKAL:
-- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc, Harpers Ep. 7 D1PkS-lhYxo, Wespenstich 0RBGs9pF-Xk, Harpers Ep. 8 fy7Hq4lG2fk, Harpers Ep. 9 fHljgUIVZiQ, Brennnessel zp1bGCL2RMo, Harpers Ep. 10 -ZEBehwMkNA, Harpers Ep. 11 vl3SOtNtur4 (Bild 3).
+- YouTube-Cover von Hand setzen: Quallenstich ou8TAex_chA, Blauer Fleck PblrpTqobt0, Hirnfrost y-FdbufyzUs, Zeckenbiss VVK8d1X4ymk, Schluckauf 7mc4kUya_mg, Harpers Ep. 1 jVoPCF4XHxA, Schlangenbiss B6d56-Z1qq0, Harpers Ep. 2 4Tzs3Tm1_Zk, Harpers Ep. 3 BzG9K3j2d0Y, Feuerameise OHhksIdnl4k, Harpers Ep. 4 33UZAhQNWMI, Harpers Ep. 5 OPfnq_PzAxY, Blutegel 75BhHCZdPqI, Harpers Ep. 6 -7ZK_8lmnPc, Harpers Ep. 7 D1PkS-lhYxo, Wespenstich 0RBGs9pF-Xk, Harpers Ep. 8 fy7Hq4lG2fk, Harpers Ep. 9 fHljgUIVZiQ, Brennnessel zp1bGCL2RMo, Harpers Ep. 10 -ZEBehwMkNA, Harpers Ep. 11 vl3SOtNtur4, Katzenkratzer iSvRuyag4cI (Bild 3).
 
 ## VIDEO (Cloud, "Repository-Speicherplatz")
 Stand: 01.01.2027, ca. 23:00 (Berlin)
