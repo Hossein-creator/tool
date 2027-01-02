@@ -604,6 +604,27 @@
       "url": "https://youtube.com/shorts/zp1bGCL2RMo"
     }
   },
+  "2027-01-02-cat-scratch": {
+    "bodyfromtheinside_ig": {
+      "at": "2027-01-02T11:03:45+00:00",
+      "attempts": 1,
+      "cover_url": "https://raw.githubusercontent.com/Hossein-creator/tool/7bd9665914c5b51e96c1ce2fee7ae1e2d01eb6c0/videos/2027-01-02-cat-scratch.jpg",
+      "id": "18437362177159796",
+      "status": "done",
+      "thumbnail": "done",
+      "url": "https://www.instagram.com/reel/DhsOkGNB13A/"
+    },
+    "bodyfromtheinside_yt": {
+      "at": "2027-01-02T11:03:43+00:00",
+      "attempts": 1,
+      "id": "iSvRuyag4cI",
+      "privacy": "public",
+      "status": "done",
+      "thumbnail": "failed",
+      "thumbnail_error": "YouTube-Vorschaubild (403) (Kanal unter youtube.com/verify per Telefon bestätigen): {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"you",
+      "url": "https://youtube.com/shorts/iSvRuyag4cI"
+    }
+  },
   "2027-01-02-harpers-ep11-snow-sunburn": {
     "bodyfromtheinside_ig": {
       "at": "2027-01-02T09:03:41+00:00",
